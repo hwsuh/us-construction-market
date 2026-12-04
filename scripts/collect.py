@@ -31,6 +31,7 @@ NEWS_KEEP_DAYS = 120          # 이 기간보다 오래된 자동 수집 기사�
 NEWS_PER_COMPANY = 6          # 기업별로 남기는 최대 기사 수
 TX_NEWS_PER_KEY = 6
 RSS_WINDOW = "when:45d"       # Google News 검색 기간
+NOISE = r"증시|특징주|주가|목표가|stock:|stock price|shares (rose|fell|jump|drop)|Most Read"  # 주식 · 모음 기사 거르기
 
 # ---------------------------------------------------------------------------
 # 뉴스 검색 정의
@@ -193,6 +194,8 @@ def fetch_news(queries: list[tuple[str, str]], must: str, exclude: str | None, n
         for n in items:
             if not re.search(must, n["title"], re.I):
                 continue
+            if re.search(NOISE, n["title"], re.I):
+                continue
             if name and not re.search(name, n["title"], re.I):  # 회사 이름이 제목에 있어야 함 (다른 회사 기사 거르기)
                 continue
             if exclude and re.search(exclude, n["title"], re.I):
@@ -239,7 +242,7 @@ def collect_updates(prev: list[dict], cutoff_ms: int) -> list[dict]:
     specs = {c["company"]: c for c in COMPANIES}
     def still_valid(u: dict) -> bool:  # 이전 수집분도 지금 거르기 규칙을 다시 적용
         sp = specs.get(u.get("company"))
-        return bool(sp) and bool(re.search(sp["name"], u.get("text", ""), re.I)) and bool(re.search(sp["must"], u.get("text", ""), re.I))
+        return bool(sp) and not re.search(NOISE, u.get("text", ""), re.I) and bool(re.search(sp["name"], u.get("text", ""), re.I)) and bool(re.search(sp["must"], u.get("text", ""), re.I))
     merged, seen = [], set()
     for u in fresh + [x for x in prev if still_valid(x)]:
         k = norm_title(u.get("text", ""))
