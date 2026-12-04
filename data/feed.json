@@ -1,0 +1,3863 @@
+{
+ "version": 1,
+ "at": "2026-12-04 09:49",
+ "tz": "America/Chicago",
+ "errs": [],
+ "updates": [
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-04",
+   "text": "TSMC Arizona expansion groundbreaking: Dec. 4, 2026 (NeoTeo)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUNxR29ONUlUWjlhVlpBd3UtUUNxaVA4N3IzU2hsSXdqSWNQU1duYkNPNGxkNUxzUjkwZnFrU3phZF9BMVllVkRjTHdXcHdTQ2kzdktkV0RKYVlockpoaEc2U2lsZlY5ZjdIWDJxZDRPS1dYNW9BVlAzYWV3a2V1d05DekJpN2tLbnBKLUlLZw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796394375000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-04",
+   "text": "'완판' 테일러 팹, 감가상각 본격화…삼성 파운드리 흑자 2028년부터 (머니투데이)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VURDaGFfeHZINzBxTzVpa1poUWliNkU2TUtpWTY1YTZVOVpTREJkTVE4aDZMeThOT2xBel9aTERfMV92SWlDR19qM1ZwSjlWOEF2ZW14QnlmYXdWZmxPcm9sMVE3cVR1UktFRNIBckFVX3lxTFBCQ280WTNSY19ONmxMY0tTY3JwaVN0endqM3lmeHd0bWhZdTRxeXhTOHh1dGtvNE1QY0c1X2VkdWJKbVNOX0NTVURpdEQwZkhkb1lwV3ZtSGprV1NmaVBWZjRna21qeUdhMFRTR1BhYkR0QQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796394274000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-04",
+   "text": "TSMC stock: Trump set to break ground on Arizona expansion (AD HOC NEWS)",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMWd3Yl9LVTJoYjNkNXhhM2gya0RwODdWWmRRSi1uby10blQzOTBiNU5hdmxmMVdnNUZMRDlydHVMSzd0X3pWaDN2WHh0MnN3NW1QUU5lc2tVOG03NDZmc3hpZnFXTV92N1JCWmEyeDJsOE9pSjJVMXVZS1luMVF6S2s4X3d0bUphanJXdWYtd29ONGZLSUxXMFJ6RGpKOFZ3ZndEMWUtNGhQVG5JT2hzZUxDWnAzRk9TUjg5Qg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796393979000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-04",
+   "text": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796393551000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-04",
+   "text": "[빅테크칼럼] 테슬라·스페이스X '테라팹', 첫 삽 뜨기도 전에 삐걱…EUV 장비 반입 2027년으로 (뉴스스페이스)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZ0t0NzNIclV3ekFXMHRvR2pTcndFX3Jid0hITTYxR2tQUGdxN3VUbjFDcmdIN1lkN0h2ZHoxQ29PWS1CbHBET3g4RU1KTzNNVFdnVFlSUTUtVjJwMDk2YQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "장비 반입",
+   "ts": 1796389908000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-04",
+   "text": "SK하이닉스 자회사 솔리다임, 뉴욕 450억 달러 반도체 공장 계획 철회 (Investing.com 한국어)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jU3ROcmxFWWxudXBSRVQ5Y1JObF9rcFRtbGJ3d1ZlTE1IY09jbG5KcmlrR0c3ZTVVSnBJMEFuaV84REtQcE10ZGh5Wm5oMXNZZlVqWXlURWNzY1hKTUhvWWNfQm0xM1ExSS1Qd2NIVF8?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796389800000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-04",
+   "text": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics (Electronics Weekly)",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY0htbEdNclFVQnlLcHppMERaS25tdzY3S0tiZ0RxTkVqYjk4U0oyQl9DQm5KNDdmZjg2X3ZrT0JENUJ2VHhwXzZDam1QQkU0dXlsd095MU1wWXhzWFZlSzlkRXZVYktvREM1ekllQk5MNGhYdW1zMl9YN21RdklDN3IwbHE3cXE1R1B3QmozQVlnbmVKTi04MlI5UVJLMnBqSU5aOUtRXzhyZDF1bmxlV09sSnl1TjNDaVBOVzY5S0RzZkw0MDRGY1lqNElJU1E?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796379225000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-04",
+   "text": "트럼프, 4일 애리조나 TSMC 공장 5단계 기공식 참석 (뉴시스)",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fOGRZc3pGVTY0MFVaZ0VOaU9hOC1PWGRWS0drVzlheGJHZmFvei12WlZvT3EtdUdTSGFzM1BaWFRkOTUtMm1TMXZJdXVqcG9KaDRTRzN1STVRek91U050SmFpaVhzVU5qS1pUYS1mN0xQR19QMUViZtIBeEFVX3lxTE1fOGRZc3pGVTY0MFVaZ0VOaU9hOC1PWGRWS0drVzlheGJHZmFvei12WlZvT3EtdUdTSGFzM1BaWFRkOTUtMm1TMXZJdXVqcG9KaDRTRzN1STVRek91U050SmFpaVhzVU5qS1pUYS1mN0xQR19QMUViZg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796373725000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "Fab 1",
+   "date": "2026-12-03",
+   "text": "Samsung Taylor Fab 1 Set to Begin Operations by End of 2026 (www.tokenpost.com)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3VEI0S2dqaXZMTEFYcmRUNktPQW11Vl9KSlB1dXMwV1FJY0taRWtzUUhDX0c0QVJJLTVaT1BBSTFfeWJCUEZJbWEwelA0R242SlpocTJ6YkQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1796357400000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Tesla says first test chip expected around June 2027, details Terafab timeline (Drive Tesla Canada)",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREQ3TGR1MnRMeEJkQ0dSU1E0aFl3bU5sTDVsSGRQd2hZWHlXS1AtUGd3RU5JY3ZwSEtZeEt5b2lJeFRDTXQ1eWloSzBvekZFcGpWTHFWbVh4a3VSMWNPTlg0LTdDTkhFb216WndXaGlGM0R4YlFfX2g5QWdZemhyTW1R?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796344064000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "머스크 테라팹, AI 반도체 독자 생산 승부수…ASML 장비 400억달러 주문 검토 (알파경제)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zak9XUmVaTTEzMkVqVHdCdUxnenNsUGRoT2JEY0tPUHM1TWJzX254NEJTOEdaSExyUVYzVFFJNHNfWU9vaUl4MmdhdWJtX0QyUFBlSTd0Q21oMG1oc2pWaGRpX2l0SFphMmI5SGVB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "장비 반입",
+   "ts": 1796340117000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Tesla Starts Early Construction on Texas Terafab AI Chip Plant (www.tokenpost.com)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rOEhjc2VURkdjaGlTY1BEZHVzR05HV21NRWphbWhfUTlCcnc5M0FGb2FCUURPWTdLVWR0eGdyWmFFdXFNam9BWG11Vk9GSGRDdTgxQVZ4ellvcVE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796335919000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Tesla begins early construction on Terafab chip plant in Texas (Crypto Briefing)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XSGJOU2hBZ1RtakZrMTJCRU5mLUJyN3pSYlFSSUdvTVF3b044SmxUVEF0a3hZMDdrV2FSOE1hSVFSM3kwZDRuMUlMTUstT2UtMXZZdzJtNlJMN2ZIaExxMlprWXVBSF9UMWFiT1hpUElpMHZIZTR2SFlOMA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796335441000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Tesla and SpaceX Plan Terafab AI Chip Fab in Texas Costing Up to $119 Billion (PrimeXBT)",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzhfYUxMbmlGZmFsUFRGZTJvT0ZydS1oYVhYZ0pGdGs4ZXNrUUlLQ1llYWdSSmNmeFZMbXgtT1J1SlVpdTNKMEJxVnVlQnkzaUwxR0RkdmlBTVE0SHJnRk80X0FveUhrNy1malhwV08xcmlnUElpZEpnT0xzNmV5R1phblZBWDVyQVpTU2l6LXpSZHozZ00yNW1aSzNBZGdUeFNOcWNB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796335338000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Tesla and SpaceX’s Terafab Project Could Cost Up to $119 Billion (www.tokenpost.com)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uOVFmZTF3ZEsxSG1qNVlucFZ0SFpnSDdRVEJqYVpVaFBkNER1X0FmUGpuWXJfRmRzdGtZeXpOekJkbkJtXzhvT0dFQVhGbFByUUFSTGRycWh0V2c?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796332261000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Tesla and SpaceX are building Terafab, a chip f... (Pluang)",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEdOUE95bENsZ29UNDdwM1NQREc1RW9Qa01qZWFWOW1wUm1PR3pRMU5Ya1dpdkc2RkEtemJMU2Q4djFxaHdISktlTW5OR3g2OHF5VDZrNjJLV2hRMFZvTVhzUEdIeDVLWGdydG93UG9xOUNBODRHaWVyUkdHb3ZmLXgzekNkaWtibFczOQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796331959000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
+   "text": "Terafab: Tesla and SpaceX plan an AI chip fab costing up to $119 billion (Crypto Briefing)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSVHlZMzU4a0lEVmFMU0RXMUNsQnE3anVQbEwyM09iTV9MdTI5V3ZOZEdwMVFDME5vOGFFV1JOOTBjdHgwNWlQOUhEQkN3cUNxME5fSmhyUVVodXdLTnFTaWtid2hEclE3SjhoSg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796331748000
+  },
+  {
+   "company": "앰코 (Amkor)",
+   "phase": "",
+   "date": "2026-12-03",
+   "text": "Unforeseen growth spurred $700M in freeway work in and near Peoria (Sacramento Bee)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40UEFaODZnbWpBckxwbThrekVaZi1vcC1DNUtud1duWkRwNnFJUFB1QldwZWllcF9xd04zNTc3ZzJOUWpNYl9PVllzUU1xcmQ4Z0V3NFdvbG9IaFpERzBlYUxLRjRsVHlCWkkydzFjdFNGTjVxcV9YbGllbw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796302447000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-03",
+   "text": "Samsung Ramps Taylor Texas Chip Plant (Wisevoter)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbm1LbDRkVzFpaU9KNUsybUNMZ0hBLU1QS1czVk95QW1PV0lhUjZVSm9MdmpCVWN0TGJqYmRDS3ZST3o2SlRndlRTQmE4SWdGZkRRbGV1aFhsTk43RzhaNV9wRnE2R09iY0hBU21jYWtYYWJZaTgwU3FGZFEtYXY5XzZmelFmc2hi?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796299832000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-03",
+   "text": "Why President Trump is visiting TSMC’s massive Arizona chip project (azcentral.com and The Arizona Republic)",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMjE3MWI3Y2g3cVdBWmN2a3BFR05jVjlGTjBzc2hZcXlXTFFmMnJXSXVyaFh5S3RNSVYxekdNaDVhczJjWHlMZEJJMXRsVjNvUFN1NTBveFZZelNSU0Z2cmZyNFJsZkhwUW4wUnhMZmphYUNFOWNRMDFOajZZbnkxTmtDOGVsc3JuVGtMZDdvOTZrSTFvazkxY0JjSl9fRlFDVmFod1d2UXZUOE04dk1wclRNMnJhVktEUFpMQVpPWXQ1c1k?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796299320000
+  },
+  {
+   "company": "앰코 (Amkor)",
+   "phase": "",
+   "date": "2026-12-03",
+   "text": "Peoria moves to recoup $8M in power upgrades from future bidders on state-owned land (The Business Journals)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUM1cGhLbXNDNk80YTdBdHJ5M3VVY1gtQXpDOWxCcUZHc1dTSjJBRmZpNUdzWmNnQVkyc2dSQm1lSXVScnFBbTVSUlJrNllPQzg3NE1OemhFalVaTkVJelpWUU5HN1dBU21EUUtpTlhjTy10OC1wS25RUGVQS3RwM0lwSXotYXBfZks5SnpYV0J4UXBwZGtrX2pucUV1UTJ0R0dpRA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796299200000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-02",
+   "text": "Samsung Foundry Tripped Up by Taylor Fab Depreciation; Break-Even Pushed to 2028 (BigGo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84WmkxRk9sX2luZkVBOTduLUNFcWN2cG5HcUNfck85MV9CYUNlSkZ5cGtPb2ZvWTVZd2l6MHNnZU9SMHl2ckN3NXl4TjJxbkU0N0VSZ1RxQnNOTTNJc3haODZMOVVBYVhrLVZjTTVvQjVESWw4Qmc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796245500000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-02",
+   "text": "Samsung foundry business seen turning profitable in 2028 as Taylor fab depreciation begins (머니투데이)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tbnlGWG1ZVXU1N0Noa2lndUtIMDN4SldFXzB0SS1ENmVhRm16T3g2RGkxN3NBM0gwRnJpUUhtRlFNSDFqdmhrazI0VVdGQjFJTmRicEkxbWFsay01V0t0YXpDSG5MZFpsYTlSbktEMWc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796243400000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-12-02",
+   "text": "SK hynix West Lafayette Invests $55,000 in Scholarships for Ivy Tech Lafayette Students (Clinton County Daily News)",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmp5QklaU0JYZGx2eEpUY1g0VkhmLWp2aUpRaHhHTVRNRUN3Z2JGRTlQMHAyV2QyN3dOa3FLR0Mwa3I5OWFYazZGQ01LSFJ5RTM2UzdFbU9lZWZESGpETEtZNlBrc1VHNDZwc0t3ZFQ1Ylk5UW84LU9nRFFLS0hpelFOR0ZBU2g0MWg2QVJSWXVpZjZHU0FpT0c3Vl9lcEM5MFo2ckJOSFQ3RUozUllhcVVDdG4zYzFJRTA2cndB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796242925000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-02",
+   "text": "Trump says Taiwan to double Arizona chip fab scale; Taiwan minister defers to TSMC (Rti 中央廣播電臺)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZkFUaE9LSmlMVzZjSkF1ODQ2c3BFNnYwU3M5cFJaMWxaSS10dU5FUk9mXy1yUTdsWmNyR1Z1Y3FFQkczYUhEWmZ1VnBuNmJZYkNRVmpGUnNmS0U?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796208016000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-12-02",
+   "text": "美 인디애나 시대 여는 SK하이닉스…미주총괄 안현 사장 역할은 (Daum)",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5meHktQS0zSjVNbTdCOG9fOEFqUm9ad2NUTTM4QXBVMElXS0ZHdXVJOUNvMjhJQzFqOVNBd21SY2NvUzdTUGhjR2NSQQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796201722000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-02",
+   "text": "[단독] 삼성전자, 美 텍사스 테일러 반도체 프로젝트 '투명 공개' 예고…'끝장 소통' 현황 공유 (더구루)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVUVtenFZNkxDaDk4SDlnaUVfWm9WYVdWYzZfM0pleTE5bEkwbG9MTU9ibWVkaTdOWnFiYXZaZEQ5ZVU4UGxmNGNEUktSZXZxclJNUjV3Q0RQRTg4bFJVWDB2MA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796194809000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-12-01",
+   "text": "하이닉스, 美 오하이오 D램 공장설 '부인'...투자 가능성은 열어둬 (OBC 뉴스)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yVF9yV2tjWG1KR2NPMDMyU29BeGgtckNrejJfbzdHeXNLV1NlamtVSXpQTXQ5UWxtd1QtRlc0eXNYajN1azhYbzE4T2RhQ3I4ZThNVWFZNjd1ZHU0NkNFSzFMbVNNUnJ4LXc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796185644000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-12-01",
+   "text": "SK하이닉스, 美 오하이오 D램 공장 연내 착공설 부인 (www.ebn.co.kr)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TTZqckx2azB5ZC1ucmFCSEJCQ28tNmZ2Tk1zeVZQSlpIWkotUWxLUHI0TVpxWHNNNE91TkNqNER1Y1Zaa0VobXpySmZzY3JxY3A0ZGNxVzNtc2lvbHpiUDFpblcyR1Fk?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796117724000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-12-01",
+   "text": "SK하이닉스 \"美 오하이오 D램 팹 연내 착공 추진 사실 없다\" (포쓰저널)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55c0Z0ZHFfaHRCd1p3S01CSzB1WUk0X1NhR1JNR0tHUTh4Y1lqR202X25ZdjNkeWUwbDZNdlEyelVKSUNwQ05TRDNxUWFLWi1HQ2FGSHFZWlQ5b2ZPRmJaUGpFaGE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796114961000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-12-01",
+   "text": "SK하이닉스 \"美 오하이오 D램 공장 연내 착공 결정 안 해\" (ER 이코노믹리뷰)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xczhvTXRWWi1kTnpJaW4yVy1YMGcxNXBsOFQ4MGFMODdxcHdmVnRaMW9ZM3BMczhlYTZTTFdSb1ZLbkhWcWpwWS15MUw5TlpsdnBMbjFreEhnU1FtXzQxTlNJeGN1ZnFLRm1NcQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796114266000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-30",
+   "text": "삼성SDI 인디애나 두 공장 ESS로 돌린다 (중소기업신문)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xaDRzenFLRE1sdVZRNk1aVGJ3LUNYeXRrUGM0b1VidS1RdGlycTlCNktzdGo5Q1FTNUVxVEV4VnVrNnRQYnBLcjZTMWxzem1NRTd0YXZKWGFKRERSR0QzSE15X205b1lyQkhyQVNn?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796104278000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-11-30",
+   "text": "[종목 포커스] 솔브레인, 美 테일러 공장으로 고객사 다각화…주가 동력 얻을까 (데일리인베스트)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sQkJZM205TmNtMXdzODFJQmwweHVVTU5SSnVuanRIdHJpZFFGakhwZks5aXVTNDJtbElTdFE0XzFqMU9GVU1FN29yek1hMUlIVUZIMm5XWEFaUUNKaWxfc0QxRVY4a1BLQzMw0gFvQVVfeXFMTktkVlBoMFlzOXRXeEgzejFVOE9xWFJTUmZuX2RuNDg5OWVVc0dRWXpmY0dXRFlYZlpYZjFrZnVYQ1RzTmJNS0F4MW9RZ08xX0tpRGhFQUNoUjJKTkxoQXN4UTlES3RnMWJ6MVdnM1ZZ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796082000000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-30",
+   "text": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report (Yahoo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFVJeUtxQkUzaGdiS3FXY25UMDRkS0VDS0F0M1R3bEVkRHo4UTVnS2Y0cWlFekdSdk1TSGVjVFRPbkhNNVdfZ3ZicHVnVlo3S0d1a3hCQ094WWpucUdDVlBJVEJMbHl4di0zY2ZndWpjcm55dGFvQ0tLWnJCajAyZkVjZzVsTzZFeVFQaE5B?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "일정 변경",
+   "ts": 1796041222000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-30",
+   "text": "SK Hynix Eyes Intel’s Delayed Ohio Site for Its First US DRAM Plant: Report (Stocktwits)",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNDlfaXZOT1RZOEJhRjlIZURvaE1IRHlXLTR2Ty1GS1ZETXdwR25qMHJLdVhWb2dWXzNGZUJOWU9ZaHF1bXlsMHh5LTlwV1lTVzhHTU44UzFOTDl2ZFh0eUVDRE5kVEZQSk9xM1ViSjViZ1JVWm1LTmgtTWJCcTlJb293elFUOThEZjBnN1pTekVOVDZJcU85MjBZU0dhaDVJejJjNDdGYkczTXFhVlVxb1lsUm5XbWgxQk10NW5DT3VKdDdsRk1qZ3VYS3FKUDIxblFzend0Yw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "일정 변경",
+   "ts": 1796041200000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-30",
+   "text": "SK Hynix eyes year-end start for Ohio DRAM fab (digitimes)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY1M4LWw2a244bmtmbGJRTndqRnpNd1duci02TzgwQWE0ZUF6Nml5V241R1JLQXJoLTlHOGdKbE1SUzY0aU0tYVFwLVEyWEc5QVVCTWdFQjdUNGFuQklaOFVQNHhoS1ZwWmRyU29IUWFoN0hCUDFEZ1ItQWhEU25oekphNXJlUEhZdER4d2lpcw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796036619000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-30",
+   "text": "SK Hynix breaks ground on US memory packaging facility in Indiana (Crypto Briefing)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16NEF2S2t5RXlBV19EMFNYZUlwdzZnNm9jTnpmVU9RaWlZT2dKYlVNbjFlV2JQaHZwMkJUWlFjTjdka2xuZENVRWp2Qkp6cjIweFBob2JPSGxKNjVnb0xIMWcyblBDSDRGTXJNNGpB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796027071000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-30",
+   "text": "SK하이닉스, 美 오하이오 D램 팹 연내 착공 추진 (매일경제)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PS1dWamo4YlplUS1FV2tsUEZOcmR5UXRtdlM0bHRERmt2Z1lDMjhJUFNia3pUNndVTjNHc2JyaDZNdlIxU1FDUy05bzJqdkpOQ1dXcW1B?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796025660000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "Fab 2",
+   "date": "2026-11-29",
+   "text": "삼성, 美 테일러 2공장 양산 4년 앞당긴다…AI 반도체 수주에 증설 속도 (뉴스핌)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vS2p1LUdHNFlkN0FkdHJSeDJ5bXVlWnByU3BlRnc1STZpbGh5Y0ZNSW94dGczRWlYMUdiMzNqWlhhWlc4MTRTZjVLSTd0ZDNkcEJJU29rSmJxRkxq?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1796005980000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-11-29",
+   "text": "TSMC’s $265 Billion US Chip Push: 21,000 Arizona Jobs and a Groundbreaking That Redraws the AI Supply Map (BBN Times)",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcHdkbllvdTk3UFVsOWg1YjlQcnZxODhpYS1lNWx1QUtWdUZ5V1A1SVVrb0FwLWJHSXhrbTR0SURjbXl1YkdtbmNUZTlHVFBtNl93MmswaGpiYXRSbWtnV2pqdFY2enV0UEstMUdmTnBBM3c0QmtPei1Pa0xEWE1zRTRIdXZLWjZaRXZnVVJtZlhTeHpUeFc5d1ZybHlLSXB4VGJpZjZCLWVrc0lObjJuQjN5LUpRbTRCYmlSYUFVVF9OVjF2SzdxU3lKUXhNaVE0SlVMZUdR?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1795998833000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-29",
+   "text": "GlobalFoundries Expands Spot Robots to Malta, NY Fab (Hoodline)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFNjcnhvaVF0dHRQaE1QYWNhS1RJaVp2R0cyTk15YXNpcEFtX0lhNXR4dDVvYm4xeVpQNkF6UVUtdEItVlo4YlpFOUxIUU9VSzZUdXVCajZpLUlWQ01VYTI2T01WTTRHQ3dBNk82RHAxWjhJeWVrcmlSWXU0OEdER1dndnFpTWNSdmptUmVkbVdFc0Z1U0NlMk1fa1JkQTZMYUxpRg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1795978575000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-11-29",
+   "text": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push (The News International)",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVJYZF84WWQ3MDFkLWdvRVlaMTJwOGlPYnFta294TVlMTXBkakY2aXN2bDlBZHFLVGJHRmwxdjF4el9EN0llUVA2Q0ltQmYtVXo1dG9SdzdyNUpFR01QSXozVWFoR0lKT0RvYmNFSnRhWjdZQ3JxN0xWM185RFBfVTdKTmh2RG1lZ3djZmtUN2dhNnBiM3J6V2tHYU1JcG41TWRrbnh3WmtMd2dCN2hVdGV2dUJ5Rjd3QXRPdUk2bkRRN1lHbjJ5QU1R0gHGAUFVX3lxTE51d3lEZk9FY05fNS1XVFBxUWh2NGZJQzBFVjF0ZEh0OExzaGRaUlZQQzNMX0hMcW9CR0FJRUVmX1Bqejl2NUE1WV96cjlsQTMzcFFmenlCNHpKd2lja3BlYllvdkFHRF94Q1NFYlVvdjQ1U3I1dW9qMVFvQnVpcUhxcDZWcThzTTRsZmludmZFM2gxZHBkYUhHbFNaVUdLRlFjOE5DbHkwbFNDc3p6RlNORWxsY18zZDBHTDg3MXFnbDM3N2hnZw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1795941720000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-11-28",
+   "text": "TSMC Plans Fifth Arizona Expansion as U.S. Investment Reaches $265 Billion (www.tokenpost.com)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QSHZIN1liVllUaUpSNEtBbnpab05Uem9PY0hhMkFRZ2pqSkt6RTZpclBNWS10b2loRzhaZ1A4MTdTcjE2UGlYOFZkOXRtY0FmdHRYWGRib19JZzA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1795925640000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-11-28",
+   "text": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs (New York Post)",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1795895820000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-27",
+   "text": "Is Malta Fab Expansion Altering The Investment Case For GlobalFoundries (GFS)? (Simply Wall St)",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNlYybkxZenBIZG1SVTl5S3Fya3ZUSFpQUk1kUnNxOHVtQWVFV1kwdi1uWGdtUTY0QmQ4T3JCN1ZKLW9Wb2pNOGhoYkZiQ2t3UTc3VUFmWEVqeXRxTlJqQUt5UmhVWENqLWtNNVdjc2wxLU1OVXJNTFMwSkp1anFuenBGYVpoUjFuN0tVMVByUVRxQmFKZzZUQ3g1U05TNl9WMGlPS2RtWDNYYTRaSXA3cXJVZlJ1YVhhR1RrN1pGQTFpYlVWWmN6Z2R0aEtSR0lycmIteEFB0gHbAUFVX3lxTFB1Vm5GTThJekJzeGJEQUhyQ1pYeUdTUnIwV0hDOElaQ3IxZ0twQnc1RGVkTnd0aVZpT191Yl9nQmppeWJTMWVOQjVmbjBQVF9wek9XcGNjNVVBcGVxZXlpQ2NYQm9GR0hiaHo0cDRLeTFkNTFXdFRpdUFRbHo3MktZT1E2SkxsT2FqWGRvRnpVdEM2a1QzZm9Ic0JRT0libzNSM3I0d1pCYTJvV2F4RHB5WUg3aFl3SmU5V09XbGxIejBjZmdzRmdXN3JQQWUwckliZEFBaFVFUGFhSQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1795774266000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-26",
+   "text": "[분석] SK하이닉스 해외 보증 95%가 '인디애나'…북미 패키징 거점 힘 싣는다 (파이낸셜포스트)",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nOVAyMjdndlliallRSHRjb0pOVlBxTW5GZWJKQXpHdzA0SUx2Z2t3ckktOGt1X0o1OVNBVC1PZDZzaGZ1RUlYanFSN3c0M05oRVNDeWtQeEdLSHBoMHc2cnJRUEcySmJOVk13V2xqREdJREhT?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1795755869000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-26",
+   "text": "How is Intel’s $28B Ohio One Chip Plant: On Track or Derailed? (Construction Review)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEpHWERhcHhOUzBkUXQzX2Vlanp4QzIxRmlZeTNxNnktQUR5OEhqbkZVemFtRGxjc09nSGZRVlJQWmc0SEU1WHMydndFdm95RVJ0OFlGdlVJdkkyejVGQTNPLXo1WnNMRDRTbVhGSXlLeS1uOThxRVFMeHpBT3EtdlE2engtUEFZNVZkd0tMdHhoVUxkcGkycEdTVQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1795680000000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-21",
+   "text": "GlobalFoundries Breaks Ground on New York 300mm Chip Fab (CASRAI)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWxoQ01MTDBKdGctQldzaXB1cHEyeXM0ZHlmUHktQ0xSd0Z2Y1p2aWw5RDZOeUVreXpjV3FNNEgwbm1tekNHLXVTd2NRYmFYZFk0ZHgzc3BzU0NScmhhRnp3bVliVVdwNDNyN3pHZ0JjTldueUxFZEI2TTJlcm41X2Q5Q0k?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1795248000000
+  },
+  {
+   "company": "앰코 (Amkor)",
+   "phase": "",
+   "date": "2026-11-20",
+   "text": "Greater Phoenix chips draw $200B; Amkor lifts Arizona bet to $12B (Dealroom)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQME51LXRBVjJFbnJTeldPT1pTNlNiVDJuenN3RFRnRW1RQWpMbFBRTXVQdXk3QUhaSjVQaXljWHNrRFlQRUs3aG15QV82a3MxWndHYlBUenozU042RjUxUHA3ZWxvdHBYNm54WFdvZHVTdkU4ZElxUi15WnlzaGhCUDJSV1FNbkk3Q2Q4WlRGdmJqQjM3bVZjMmowYkE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1795212837000
+  },
+  {
+   "company": "앰코 (Amkor)",
+   "phase": "",
+   "date": "2026-11-20",
+   "text": "아이에스티이, 앰코 美 애리조나에 FOUP 복합장비 공급 (뉴스핌)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBS3hKZ0ZzOEtYb1kyV2FRYXBPd2FJUWVhZUxmakNaMlNqVTE4MUdYbnI2ejRZU2lkWjFlRmpnQkwzc0FmZ0U5dUx5cEMxOEZLZUNzVkFfcHRPSDF2?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "장비 반입",
+   "ts": 1795161600000
+  },
+  {
+   "company": "앰코 (Amkor)",
+   "phase": "",
+   "date": "2026-11-20",
+   "text": "아이에스티이, 미국 Amkor Technology Arizona와 19억5672만원 규모 FOUP Cleaner 장비 판매계약 (디지털투데이)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hczRDSjBkVHRMYnZnYnVZUkl6MWVYSXF5bkhGcVVGWnlqVjVhQTNSUUtQaTBJSm9GWXpjNk5OYzZIUFpFUmx5dWpQWnFJY1laMVdKTXA3OWhoTTJHQmhuQWNoQjRXaHJiU0ZXeWJwajk5RURiRE1lZ09sSQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "장비 반입",
+   "ts": 1795161600000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-19",
+   "text": "West Lafayette reaches settlement with residents who sued over SK Hynix project (The Indiana Lawyer)",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHk5U1hmemxrS2VhMFZpdWFZejdUUmpsbm53T1VQYlp0aHVxZWo4aEc2TGhwLUJNbHRHOEo2NmVoRHAtVkZ4bDZlaXI2WEZMa2Y1R0k0eTlNcGNjNjZtVExhajFnZXR1ZU80U2RhemlYRWVDOHZzTHJ3ZkhlV0dJTFpXTm9PRWRqcmdrb1p0eVkzUVREX1ZtODd1NDRzd3kyRWpnTFlFcVlncGoyMzZsZmpTVGgzLWlsNFEtVmJB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1795075200000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-18",
+   "text": "솔리스, SK하이닉스 인디애나 수주 발판···북미 반도체 시장 진출 (뉴스웨이)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEellKdHk4NmV6cEdoUFJhMFcxU0pFTlFZQUh1U09KczFGcVp0Z1VYUm5sZnZUVWRHZTNEMzhsOXJSLUJCVFN0TW5RdFd4ZkpfWkswN01BNVhhWC1vWWZYQkRBNktWVnFtN0E?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1795063330000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-18",
+   "text": "GlobalFoundries Breaks Ground on $10B New York Fab (Construction Owners)",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0hUdjFRTmNpY2pLOFdIYmVCQlg4ZzdfekIyUmd5NklkVlVhZ2ZqVlFwRG82MWVSVWgwQVdSOXhWU2szclNBWUtObW1UOWR2TjdhcDFkOVpoT2pNZDdzaFVtVkJIUWZTcVZmRkhyRkx4V29ZUWdwUVZMS25iSFg4QUZka1h4alhyTTJkY1VFdXlCUjZlSWtjRGpjcXBFYnBzbUFRNG43ZDBTcFRkdFhiNUE2aw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1794988800000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-17",
+   "text": "GlobalFoundries Makes Headway on its $21B Japan-Funded Fab in Malta, New York in Latest Updates (Construction Review)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlFHaVdRYmJVZWNYalQ0SkhzcS1FekFHbmdpLVlnTm1qYnhWdlZnakZLazJLTWJTRjQ5ZnFNVzY3MEZrLU9QWmR6NUh5djlXWEd3QmFjSnA3akw5M0tvMGFTWVN1MHB4ZFJZMndtNm9USEMtODEtdk1HRUJNX0Ntbl9vcmdrZFRRNjVMSmM4bGNPRWZibWJ5ellzNkJiQWVLWWo4VE1QaktPSmZDQXhWcTBPTWRaWXZCXzd1ZGxjRk9QZVJUTWFWQ1h4RQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1794907192000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-11-17",
+   "text": "삼성전자, 2027년 파운드리 반등 승부수…2나노·미국 테일러 공장에 기대 (뉴스저널리즘)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Mjk0NGpvN3NYWFZPaDNvbllGSmZhRzhqZXROdWZ2NWpWN3lRQjQwdDdueUxKcFdKZTJtVTRPdEIxTE9TSEZGVklObHdCNlRXd3ptdWFSX3VvSWx2bFRPS0VZbHdGU0stQlJz?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1794902400000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-11-17",
+   "text": "[실적+] 삼성전자, 美 파운드리 법인 1~3분기 적자전환…테일러팹 양산 전 비용 부담↑ (녹색경제신문)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWUw1dmswMzY1VzZJYjBMcGo1c1pYVDY2SEI2MVJIWnpBSThjeEJBRGV0bFZnT0ludlZ5cWpZV2tBemhJa25IZENQQ2ZrMHRXc2taWGg3RXNSLXR3UEo3cVFaNkdPYUln?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1794902400000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-17",
+   "text": "GlobalFoundries to test using humanoid robots at its semiconductor fabs - Albany Business Review (The Business Journals)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUE0MjlmS1NKNmVkTUJ0WG81NzJUa3l5aGhBNjhkNGM0bFVQRjZSU2RIdm11OHpJbHpEVl9FLTlpS2tSdVNocEJEd2NKNU5GM284cnZxcDRBQkFaYmc2ZDRtRVk4Q2FaU0d5ZnZjWGNmNjFBbzcxcGtQZzlLenBIdVY0a21nMmVkX3RqSmVmNWl0MlZXX29JUWhR?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1794902400000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-16",
+   "text": "GlobalFoundries breaks ground on $10bn New York semiconductor factory (The Manufacturer)",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWlE4elY2VndtRWJoWndUemFzam1jenM1elBhdV9XdTZnSHI2MEZkb2VHdmkzc3FoSkpwZEM1VEZoUV9RbVo4SWM2QlpHVXNCUS1udlY0MGVvWm1LV19OSUlfb191UVJBZFdQVXVLYk9tZnpOUFlrZjhWcjJhVWJKcXZEVHBTQTMtNlVrejg2cktOTnpseFVsQTNNeERmdEFfZ1VxOUtxY25raEF0eGRJ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1794816000000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-16",
+   "text": "GlobalFoundries breaks ground on first Japan-funded fab in New York (Evertiq)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW56ZXJ4Wm5GRkZiV0xlVXBZQjVIbkFvUmpOdFg2Z2o1Q1VNNnBpcXh3eFJMYTg3cHItbWFDaXd4ZHIwMjdIZmhUd0twZTA3M3N4UjQ3aFJ4SWJLVWpDWWdpNHM0SGdSclNFcU1MdXZXRl92ak1pcEdDN1hYRzdJbzhaNzl1RzJZMG1CYmFMWkMwYUpjYVBSV1A4RXdlaHJUSXdkYnJmbnc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1794816000000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-13",
+   "text": "GlobalFoundries starts New York expansion with U.S.-Japan fab (Spectrum News)",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLTJyaXphS1dnR083alppT0hQWS1MN0ZqUi1naUZGUTB6OHZVN2N3ZEtOeVhGclM3dEdRbHZYdHJvSWM4NzdCQ1V5WlhCUmRWVGlaWFNZb3o3ZElpU3lZN3FkMWlicjVCVEFSNHlwR0hoR1k0YmVLbHpXbk12TXpkSEdzY1VGUkZNdTN1dFdJSjZDOGZSUnoxNjhOV1B0S191bGl2ekE3T1c5d3BEUlhlN1JGWDIzUTI5SmNJ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1794556800000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-11-13",
+   "text": "'I brag about this': Hochul touts GlobalFoundries expansion in Malta (The Business Journals)",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVHNFVRbExkZU81d3hPVWN2bnVfNElFbUJQT2NlSko4aDFsYTZLWm42OU9NOC1kQmJJMndaT0NuT1ZEdEVQTWFtZjNMbDlUS2twNG1YV3BvLVc5YU9GUVNzSU90OW9YUFFUZXpTZXZKT3J6YWQ5MENBMkh5em5ncW9JbHdxMThaSXdROE85aHpNWjZObmRtOWRwSE9SOVk?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1794556800000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-10",
+   "text": "SK Hynix donates over $250k to STEM education in West Lafayette (starcitytv.com)",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPXzNsMUVuR0pYVWswcWJ4eE13d2FTTi1NMnJQZTk2b3RabWtMMld6Qk4tVU05Q0RfUng2SFNVcmR2V0g4Sk5pOFpGSUo2aGRSLWtMdW90VkJ2aDAzTUZiSmdvWG1OaHFXTVY2U0RVaEVUT0RpY3pJRnFsOTRwemxCaFc4X0Z1N3dlYmZHVmNDM2F2SURPOGtENXY3UlUzU0FsOFAyZkxrQmYtbWgtSndENm9YRnhQRm1pS2N6Q3RCandTSklwN3V1R3BCNDNKUHlYajFjVmZoZnhMZlBzZ2I1Mjl2R2c?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1794338843000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-08",
+   "text": "텍사스·인디애나 '블루 웨이브'...삼성·SK 美 보조금·데이터센터 변수 (펜앤마이크)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHZ3NqUTZNU2tXRHlJWDBBWi00dlZ5OVlSbEJEZVl2UlBndkVGYUZTbEpMdXNLZlFGcHVxNUxLTldnMjR1WmItbFhwUjM1S095YXQ3QUZGdzZVS2FIdEkxb1RqYW5MMDBXVzVB0gFvQVVfeXFMTjJtcnhldGxFNnpaZVI1ZHhuaHBQQlRLUmJITV92WDBsSG9JaVJLOV82VDF1RmxueGNhal9hQkRhWTFGNjIwUkUwN05TNzZ6ay1GU3ZlUGhxWTd6ekQ4T190dlJiS214OFRlMDQ1dG1n?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1794124800000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-11-07",
+   "text": "[On Air & Off Script] HBM 공장이 인디애나로 갈 때, 누가 베이스다이를 설계하는가 (파이낸셜포스트)",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhTTI1NWV0RmZzaFhFTjZ3WkFpd0JsbENLZUZiRWZVNlhNNnN0b1Z5cTdvSmVNY1hIYWhNVS0tWVBTRzBqdHE5MlY1MllXU00yS21lMjRjeTNPai00WWw1bmdUUTJrenNzenR2ZG9ObE4zaVNm?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1794038400000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-11-05",
+   "text": "New Clay supervisor David Capria to take over (WSYR)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORThpWkFtZ250Z19GWlRNTE1GQXlpRUllQlN5dWJEaUhHX21aajRITnI5TXdXeFhFWm1qUGpXSktBZlhsNERVcGZpeDJQYVhoU2wxSl9QYUJWRkpoeDFxZ0lTaE1zTElFV1JrWV9lQnJOTE5GVU9sS3RZZV9vYk9WMG40cDlYekJTVnFseVV1ajlmcnVBb3o1WUpkZEdBc0Fi0gGmAUFVX3lxTE9NbzgyaGM5MEM3Ym53WU1YU21XYUZMTXFoMmJ5dmppUzRJYzVHWjVtdjE1X09uaWdvYjZ0NERncWJ0eVQxbTZZOHUxR1JKeTBQNjdsRVlEeXJOM1BDdDhXaUtfXzRubHBObnJYRXJENGdvN2tSajZLdzhFNTE4NHJrNEJ6UG5teFhiTXJEWnFkMVZuZFdfaXFaNGtDNm5GOURwUExjbkE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793865600000
+  },
+  {
+   "company": "앰코 (Amkor)",
+   "phase": "",
+   "date": "2026-11-05",
+   "text": "Miller concedes to Finn in Peoria mayoral race (Your Valley)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkVWTkZ6OTFLa2ZKb09NeF9QcWp1ZkJhblFOWUtwRlNMRWNwV3dxb2dSM3VFOHFVZDhZRUtHdkxwY3pMNC1NM0VpS0VmTVIxLXBrdmVOX2VxTlM5dDlaSU9CNHdncDBxcnM1VG5Sdi0xVC0zX2tmWHQ5RFd0cDlGdVcxM3RIQ19mWjBRQTdrTHJfQQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793865600000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-11-04",
+   "text": "美 ‘러브콜’ 받고도 발목 잡힌 SK하이닉스 뉴욕 공장 (에너지경제신문)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42eTFtaVQ4ZEE2ZVBhV1dmMF9ReFFnY19YWDhjR2JpN3d5THpISzFGZjRsX010LXlYTHBkZHc1TGlKLXdnV1ZCUmNOWDlPSzNiOGdNMmJZNTBQN2c?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793779200000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-11-03",
+   "text": "SK하이닉스, 美 첫 낸드 팹 뉴욕주 ‘마시나노센터’ 유력…AI 메모리 새판 짠다[biz-플러스] (서울경제)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2UERLNFE0YVprT25fU3JrWGpxRkhISGRydkhTTUpMbzhXMHZremo3ZmliUW15ejNLSzd0N004YWhOWUM5bENJbXhrQzdUOWhUS1HSAVNBVV95cUxQN3FUbzdEcWh5N2xxNXpDZHN1b3YtbGFfTzdOUHRHZU1zdDlkZG51ZXpCYllkakF0UkNmdXZ4aGtUT2IxOExIU2JoV0wxZUhtQ0NLSQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793692800000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-03",
+   "text": "SK hynix Weighs DRAM Output at Intel's Ohio Fab (Seoul Economic Daily)",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRThTQ1RwRWlZSl9qdXd2ei13YXFUZE9wZzZ3eGozd3o0OXcycDV4dWRpUWJUaEY5cjZCNi1WQmg1aUJmVFNJNnRMRmV3azdibEJlaWdyQW5yeGtsTE1lM096TWhOOGdMS3hfemYySWJzcGFWODhhOXNoUFlybGxwSl9qd21UdlJtbXBBVEszclZNTUE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793692800000
+  },
+  {
+   "company": "텍사스 인스트루먼트 (TI)",
+   "phase": "SM1 ~ SM4",
+   "date": "2026-11-02",
+   "text": "[News] TSMC Reportedly Eyes Potential US$45B Fab Expansion in Sherman, Texas, Raising Stakes for Samsung (TrendForce)",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOHozWmpTNDZEQ1g2dWp6T3M2Wkt1Tk56cG1fRVE2cmhVVkk1emdBd1M0S1huQzJkNTlVRHlhbjZKdGNCMzZVUkV1anRsaDE4aGYxSms3MVVMOUtzV0U5LVozcUd6bDc4LW55NjA3WTgtUnVCTlpPM1FFRmNSQl9qSTROUmhmTEVaNFlnNWhmN2pFd3lpRUNiOWtiSmQ0WllSZnBvOFNYTWZXSjZHVDg2dTVKTXhINm5yRUt1Y1FucThGc3VnZWNMcnRtU3BaVG9qUnBfMl95RW5lQ1k?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1793606400000
+  },
+  {
+   "company": "텍사스 인스트루먼트 (TI)",
+   "phase": "SM1 ~ SM4",
+   "date": "2026-11-02",
+   "text": "Sherman Seen for TSMC as Texas Papers Show $45B Two-Fab Plan (FourWeekMBA)",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlQtbF8wWkloYS1sVmxHeGxiZEZqYUpiem9iQ2lWMU96V2pnX2xLTHVidFJYVEwxbGkxclpsbnk1MHFuY3lNWDFad0RDd1d4eERBbmVoSnJCdlVtelFWbG1HNlpUYTJ1NE9UaDM2eGFjRDV4aXpPUFA3TFVsbVg0X1NIcFcxVVRlVlJuZk14aTE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1793606400000
+  },
+  {
+   "company": "텍사스 인스트루먼트 (TI)",
+   "phase": "SM1 ~ SM4",
+   "date": "2026-10-30",
+   "text": "TSMC’s eyes Sherman for $45B Texas expansion, potentially adding to North Texas semiconductor hub (The Real Deal)",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDNZdVY4QXNUZy1faHBucmhpN1BJZDBpek1WOElOS3hWM090ODEySDdHZ0JWRTVZUHhpWjNYX1NYTHoyUUVPTzZXdWdnSURjanZsX3JwU2E4UHNjLVhUREtSRnNtM0Y3VE1rSm0xWVAzR01Gdk1JdUdVREFWVXFQc0FmVWNlOWVWdThldTJzS3F6NzhGN2ZhWQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1793343600000
+  },
+  {
+   "company": "텍사스 인스트루먼트 (TI)",
+   "phase": "SM1 ~ SM4",
+   "date": "2026-10-30",
+   "text": "Sherman Is Likely Contender For TSMC Semiconductor Expansion (Bisnow)",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcnMtd3plNlNYdEVhSXNnMFFyS2xCZlZTOFhxSFRCNF9wSkZ1TEJIVXpiLWdzRkROVWtXXzQwRjRZQzdyVjdiTWJ3bVF4eWs5V1Nmakhvd0g1UHJTM3d0MTJwc3R1eWpGX1k2dXdGTm02UHUyV2dybHNzb2c2elRCUkdpRTViNVpaUERFcWxvMTViS0tfQlZMYV9GRVRLQjYzNU9xUnZLUU5HMGpnSWhfSUtZaWZMdmlxWVlreQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793343600000
+  },
+  {
+   "company": "텍사스 인스트루먼트 (TI)",
+   "phase": "SM1 ~ SM4",
+   "date": "2026-10-29",
+   "text": "For huge TSMC investment in Texas, all signs point to Sherman (The Business Journals)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXFFeFlhOGdMS3BtU0pNdzJDZmFZRmZvMGd0elR2TVJoRUJzTnlzbFFlRGk0RkhaZnduUXFNZWJZb1RrcFdycU52eEJ4TFpqZGxuTEN2VmxZVXAxMWVEa2NwS3R2UGp3SWRuNTc0R1h4R1RmTUdOYVZHVkI0NlowY0h2SVB1OEZRVGxKTS0zb3dmQm1HdWJ2cjdFbUpuN2wzYlVhZVJxdw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1793257200000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-10-28",
+   "text": "AI가 끌어올린 뉴욕증시, 빅테크 실적·연준 결정 주목 (네이버페이 머니스토리)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0UnU2ZXhvdzgzZkhBWnFyNFFTNXJPblN5NjZoc3RjN0xDNWg2eGFqRmd3OG5oektWYTExSGU5b3RnQTN2YXphbU82eVczUUZYTVVKcG1nN3g?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1793170800000
+  },
+  {
+   "company": "마이크론",
+   "phase": "ID1·ID2",
+   "date": "2026-10-27",
+   "text": "'How do we make it successful:' Micron details housing, transit programs as $50 billion Boise expansion set to ramp up (Boise Dev)",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPamFvZlduSXBLVXVENl9HdVBtbktLQzZyWTlPMUxVVlh2NnVmdUdZTVdQYUJyS2ZGUUxzaHBjb2VHbjdtSWZGSXhRb0psMldVN1FEeTJSR0lSMksxX05halpmOElhbU1mVDctaUt2WjRkSm9uSFlHM1RVT1pqRXd5REptRnBrUFhBbElLaW1mV3E2eFlwbE54Ylk1NVR5Q3dlUnZZWjFoS3VlUXJiZklEZ3NjUENvUUxBc2JtYThGOUtEY21Mc2pkX2x5VTNTTUVJRzVxdGR0ZzFOWkp2QUx2STdob1V5b3FqbkN1LXN2Q0J1QQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1793084400000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-10-22",
+   "text": "SK하이닉스 솔리다임 '뉴욕 반도체 공장 투자' 보도 이어져, 중국 의식한 국가안보 우려도 제기 (비즈니스포스트)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1odC13QmUyWF9RR1B1OGgwQUx4VEFKUkwwc2Q2YTl0T3BDaC1zcmlTRjNfQ05zNkJyNXpTay1nODBKTlZkTmJCejJqLW90SzBCSEVMQWEtWElrWEMyOUFjYkIxbGdla2ttT2NkQkRvajFTMXM?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1792652400000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-10-21",
+   "text": "현지 매체 \"SK하이닉스의 솔리다임 미국 뉴욕에 반도체 투자 논의 진전, 오하이오와 별개\" (비즈니스포스트)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42UHBjZ3AtbFdHWGR3NG9FWmJKeEFlc2RqdVl4Z2ZPc3AwRjJyX2c1a0k3UnIydXg2RUh5N0V3cFRYbXAyYllYUm1PZFZJX1cyTlg3S0ZLVk5iTEhRMVN6WWRqbnEySmlpVGk3ZjNEUGNlWEE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1792566000000
+  }
+ ],
+ "tx_news": {
+  "asof": "2026-12-04",
+  "items": {
+   "tf": [
+    {
+     "ts": 1796389908000,
+     "d": "12/4",
+     "tag": "장비 반입",
+     "title": "[빅테크칼럼] 테슬라·스페이스X '테라팹', 첫 삽 뜨기도 전에 삐걱…EUV 장비 반입 2027년으로",
+     "src": "뉴스스페이스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZ0t0NzNIclV3ekFXMHRvR2pTcndFX3Jid0hITTYxR2tQUGdxN3VUbjFDcmdIN1lkN0h2ZHoxQ29PWS1CbHBET3g4RU1KTzNNVFdnVFlSUTUtVjJwMDk2YQ?oc=5"
+    },
+    {
+     "ts": 1796363900000,
+     "d": "12/4",
+     "tag": "동향",
+     "title": "SpaceX Terafab permits: Grimes County review",
+     "src": "NeoTeo",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NcUFiQWFxU1hEaGxHdU0xSnRxVWxpcUJ0WmR1cXA1RmhtNTRtMThhanlzYi0ydXBlVUFJNktBR2lSSXUtODlOTHlmYnJDWG9rdE1KSnpTVWltZnlWRHpNTDBkYm1oTWJvM2pxd2RBc0dwMjhjNmtaQQ?oc=5"
+    },
+    {
+     "ts": 1796344064000,
+     "d": "12/4",
+     "tag": "동향",
+     "title": "Tesla says first test chip expected around June 2027, details Terafab timeline",
+     "src": "Drive Tesla Canada",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREQ3TGR1MnRMeEJkQ0dSU1E0aFl3bU5sTDVsSGRQd2hZWHlXS1AtUGd3RU5JY3ZwSEtZeEt5b2lJeFRDTXQ1eWloSzBvekZFcGpWTHFWbVh4a3VSMWNPTlg0LTdDTkhFb216WndXaGlGM0R4YlFfX2g5QWdZemhyTW1R?oc=5"
+    },
+    {
+     "ts": 1796343594000,
+     "d": "12/4",
+     "tag": "착공",
+     "title": "SpaceX TeraFab breaks ground in Grimes County as construction permits advance for major project",
+     "src": "KXXV",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0xXTnpqa3pwN2VyZmlicHY1ZHA4QllJbjVRZWtuSFpWQ0ZkV3lOMmJpV2dhaEhUYnZHT3lHM2FXdWd3RUYxdXpoaW1XVmxZYjJ3bTFDOXZxTmZ0Vi10Zjg2ck52UzI2anVfLWNMQy1zVm9Pb3IwRGM3aC1hYS05aGtsbjNrMWZiUXNfdlBOVzV0cWgyMnFIQVAxaVo1dmRvdHFPbndZVG1DUEtBX3BVZThPZjVkbURlVVJWUGFUT0J6Q0NxaFFHdElpbC1qNzhtNGZIT3hWSFh3TEhqYWpDSGFZcG5VakRRWkNwalpkZGJEbmN2UzlXZjFGZw?oc=5"
+    },
+    {
+     "ts": 1796340117000,
+     "d": "12/3",
+     "tag": "장비 반입",
+     "title": "머스크 테라팹, AI 반도체 독자 생산 승부수…ASML 장비 400억달러 주문 검토",
+     "src": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zak9XUmVaTTEzMkVqVHdCdUxnenNsUGRoT2JEY0tPUHM1TWJzX254NEJTOEdaSExyUVYzVFFJNHNfWU9vaUl4MmdhdWJtX0QyUFBlSTd0Q21oMG1oc2pWaGRpX2l0SFphMmI5SGVB?oc=5"
+    },
+    {
+     "ts": 1796335919000,
+     "d": "12/3",
+     "tag": "동향",
+     "title": "Tesla Starts Early Construction on Texas Terafab AI Chip Plant",
+     "src": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rOEhjc2VURkdjaGlTY1BEZHVzR05HV21NRWphbWhfUTlCcnc5M0FGb2FCUURPWTdLVWR0eGdyWmFFdXFNam9BWG11Vk9GSGRDdTgxQVZ4ellvcVE?oc=5"
+    }
+   ],
+   "rf": [
+    {
+     "ts": 1792566000000,
+     "d": "10/21",
+     "tag": "동향",
+     "title": "Terafab at Giga Texas: 6 Details That Matter",
+     "src": "BASENOR - Tesla Accessories",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWd2U1RReU5VbTBHTV9ZaXo1Q0tzQVNvLWx3cVZRUG51VTB6cGN4VXJRVkltRDBURTlScldSNTVyNHBvcWJXREdVN2xEbFVaTmN1cTdzekl3dkZmdzBPQTc3ZjRTa3pmeFlZSlplVXFLV0hSUi1kcnhXMGtUUG5LZUxIM05xVDQ?oc=5"
+    }
+   ],
+   "ti": [
+    {
+     "ts": 1796342100000,
+     "d": "12/3",
+     "tag": "동향",
+     "title": "Jamestown Square in Sherman takes shape as new phases move forward",
+     "src": "KXII",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEVRcDBEa3dXUE02VFMzMURzWHdMTmtneXhhNDVVQWx4dXVGRkVlTC15aDY4X1RYdGhfWnlDcmhVMG1NUHluX3ZuZi1uVnhGVU1iNWp1d05zZU5vZVNjM0RLZndyNkZmd3Y1UnF4Y1N0RWdYOVo3YUIzakRWNnJfWDlFTDd2a3FPa0xkRzNzVGV1NG1vZ20xQg?oc=5"
+    },
+    {
+     "ts": 1796225582000,
+     "d": "12/2",
+     "tag": "동향",
+     "title": "Austin College Hosts Semiconductor Career Day for Sherman High School",
+     "src": "Herald Democrat",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMi1DQUJ6M1VYb1k3SFpLbEFHRk5wWUpLOWI1RkJRV29HdXhMM0VKdHhrSk05NVlOSlpXblRCMm9nakw0RmFMVmJ2bjlqVWFpRVFMbFdQYVA2UVRmWFF5N05nZUZtajJ0RVUzSkVILUR4bWxKTTB2WWE0Y1d0TlJJSURyR3Y1UG9RbGJwV05uTGlpbzlSRlBMVm1FVGp6d1M2YlpHdzVfay1rVlVMRXh3bkxHRWMyamlY?oc=5"
+    },
+    {
+     "ts": 1796201302000,
+     "d": "12/2",
+     "tag": "동향",
+     "title": "Amy Marie Hernandez Obituary (2026) - Sherman, TX - Waldo Funeral Home - Sherman",
+     "src": "Legacy obituary",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVhLZUlsclJ0YU9paHVlMUFaR0pRQ3dIb3ZhRVpESTVTZ3BOTXYzX1NrZE11TDJ1WjZtZ0c0b1BoVm1hVnZqVVJtZ2o1V2RvT3ZnSzFfQXlBOEdFOFhlYUNDem14X2JvdzNYbnRCb3E5SEd0Mzd0TGd1RFpTd1lSWFhn?oc=5"
+    },
+    {
+     "ts": 1794038400000,
+     "d": "11/7",
+     "tag": "동향",
+     "title": "Carol Sue Jones Morris Obituary (1947 - 2026) - Sherman, TX - The Herald Democrat",
+     "src": "Legacy obituary",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYV92UGg1aERYMjh2dWFHX3QtTDc4QUp2TmNoN3phMUsyVE9xdjJCXzQxMy1hUHJLN2cwb3ZpMnNHdklpaXBMT1I2RG12ZmlOZ2pJd3EyV2Y0VkkyQUttR0xxeTVVVGREMkFYZjFkdHNLSXFoS2RLWmstWHpQbFhOdjFUWTNCVVVmUm0zN3hCUjZYQi13ZWNVZVN5eTRtaEhZYkE?oc=5"
+    },
+    {
+     "ts": 1793952000000,
+     "d": "11/6",
+     "tag": "동향",
+     "title": "Salsa Tex-Mex announced for Sherman as more restaurants come, starting with Bubba’s 33",
+     "src": "KXII",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGFQRG1zbms3aGUxclpjMFJjNDVxWHMwVXo2OTF6NXFQZzZRU3FPbkV1MFdCTjI4ME56YlpXRmptdWlrc211TTR6Y2Z3blo2R2FwUHdGdTNvTUJfa3FOb2duakNxaU5JaHNscEpNUTZTTUVlbmE5Smgyc2wwcTAyc2FPbXh4TTFXQk5MQVNsdXFtWFB6a3lrQ3Y3cGlYQ0RwVEc1OFdLUGZ5S0FaYjRv0gHDAUFVX3lxTE9aSEFOVzFXSUR4Z0RVa3I5R0lmeDlLTEJfVEZVTXlxbXJVZjd5dDZjTGxCeDVNaE1RaTQweVJFVElHRXpCSFotVE5OSzVFb0pkUG9xRW5URXp5a3ZwNWhFVmluV0VfeGFLcURYcDZlcU5nUXc2dlNVSmNtWE9vZlFaNWY4N18zREdSSHBhMmR0RDJVWnNtYV9uRFNrS0t4UDgydEJHYW1ob2dXcG51M3k3aktSUVoyeGM3RzdmU2lxc1RaTQ?oc=5"
+    },
+    {
+     "ts": 1793865600000,
+     "d": "11/5",
+     "tag": "동향",
+     "title": "Debra Lynn Brownlow DeHorney Obituary | Cravens Funeral Home | Sherman, TX",
+     "src": "Tribute Archive",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tNzJxVlY2ZUttYkxkS0phMmdQTGZTZHNLRVJfcUtnWm15Skw3RTlvTmFzajhqa1hYeU9QZkpyR2VyQUVBanpIQzlnaVQyT0FkZ2lWZ1NkSUZwWXh4enF1NzYtR0I2WG92TGtORkU5djYwNl82aTZJNWRPNTF2eEU?oc=5"
+    }
+   ]
+  }
+ },
+ "bls": {
+  "CES2000000008": [
+   {
+    "ym": "2023-01",
+    "v": 33.35,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 33.57,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 33.71,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 33.87,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 34.07,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 34.17,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 34.35,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 34.54,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 34.57,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 34.63,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 34.95,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 34.9,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 35.21,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 35.14,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 35.32,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 35.38,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 35.47,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 35.56,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 35.76,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 35.86,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 36.08,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 36.22,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 36.21,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 36.42,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 36.53,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 36.65,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 36.77,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 36.96,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 37.1,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 37.26,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 37.31,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 37.5,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 37.57,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 37.74,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 37.92,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 38.12,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 38.29,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 38.44,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 38.62,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 38.76,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 38.95,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 39.09,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 39.16,
+    "pre": false
+   },
+   {
+    "ym": "2026-08",
+    "v": 39.28,
+    "pre": false
+   },
+   {
+    "ym": "2026-09",
+    "v": 39.21,
+    "pre": false
+   },
+   {
+    "ym": "2026-10",
+    "v": 39.65,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 39.89,
+    "pre": true
+   }
+  ],
+  "CUSR0000SA0": [
+   {
+    "ym": "2023-01",
+    "v": 300.42,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 301.45,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 301.821,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 302.845,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 303.334,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 304.014,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 304.609,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 306.082,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 307.276,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 307.696,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 308.148,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 308.741,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 309.698,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 310.967,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 312.345,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 313.023,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 313.175,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 313.044,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 313.569,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 314.062,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 314.732,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 315.631,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 316.528,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 317.604,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 318.961,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 319.679,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 319.785,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 320.302,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 320.62,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 321.435,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 322.169,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 323.291,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 324.245,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 325.063,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 326.031,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 326.588,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 327.46,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 330.293,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 332.407,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 333.979,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 332.568,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 332.813,
+    "pre": false
+   },
+   {
+    "ym": "2026-08",
+    "v": 334.131,
+    "pre": false
+   },
+   {
+    "ym": "2026-09",
+    "v": 336.298,
+    "pre": false
+   },
+   {
+    "ym": "2026-10",
+    "v": 337.476,
+    "pre": false
+   }
+  ],
+  "CUUR0000SA0": [
+   {
+    "ym": "2023-01",
+    "v": 299.17,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 300.84,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 301.836,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 303.363,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 304.127,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 305.109,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 305.691,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 307.026,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 307.789,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 307.671,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 307.051,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 306.746,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 308.417,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 310.326,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 312.332,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 313.548,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 314.069,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 314.175,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 314.54,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 314.796,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 315.301,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 315.664,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 315.493,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 315.605,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 317.671,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 319.082,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 319.799,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 320.795,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 321.465,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 322.561,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 323.048,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 323.976,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 324.8,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 324.122,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 324.054,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 325.252,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 326.785,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 330.213,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 333.02,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 335.123,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 333.952,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 333.918,
+    "pre": false
+   },
+   {
+    "ym": "2026-08",
+    "v": 334.98,
+    "pre": false
+   },
+   {
+    "ym": "2026-09",
+    "v": 336.94,
+    "pre": false
+   },
+   {
+    "ym": "2026-10",
+    "v": 337.511,
+    "pre": false
+   }
+  ],
+  "SMU48000002000000003": [
+   {
+    "ym": "2023-01",
+    "v": 31.42,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 31.75,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 31.69,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 32.03,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 32.18,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 32.22,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 32.87,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 32.89,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 33.33,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 33.64,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 33.48,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 33.86,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 34.16,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 33.84,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 33.68,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 34.0,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 34.07,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 34.04,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 34.89,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 34.27,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 35.15,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 34.87,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 35.59,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 35.99,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 36.35,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 36.95,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 36.75,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 36.63,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 36.2,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 36.64,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 36.23,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 36.15,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 36.89,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 36.91,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 37.14,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 36.99,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 36.6,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 37.29,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 37.15,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 37.11,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 36.99,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 37.07,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 37.37,
+    "pre": false
+   },
+   {
+    "ym": "2026-08",
+    "v": 37.64,
+    "pre": false
+   },
+   {
+    "ym": "2026-09",
+    "v": 38.25,
+    "pre": false
+   },
+   {
+    "ym": "2026-10",
+    "v": 38.56,
+    "pre": true
+   }
+  ],
+  "LNU04032231": [
+   {
+    "ym": "2023-01",
+    "v": 6.9,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 6.6,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 5.6,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 4.1,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 3.5,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 3.6,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 3.9,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 3.9,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 3.8,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 4.0,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 4.8,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 4.4,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 6.9,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 7.0,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 5.4,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 5.2,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 3.9,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 3.3,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 3.9,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 3.2,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 3.7,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 4.2,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 4.6,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 5.2,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 6.5,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 7.2,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 5.4,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 5.6,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 3.5,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 3.4,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 3.4,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 3.2,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 3.8,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 4.1,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 5.0,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 7.1,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 6.9,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 6.7,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 3.8,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 4.1,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 4.7,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 3.7,
+    "pre": false
+   },
+   {
+    "ym": "2026-08",
+    "v": 3.1,
+    "pre": false
+   },
+   {
+    "ym": "2026-09",
+    "v": 3.5,
+    "pre": false
+   },
+   {
+    "ym": "2026-10",
+    "v": 3.6,
+    "pre": false
+   },
+   {
+    "ym": "2026-11",
+    "v": 3.2,
+    "pre": false
+   }
+  ],
+  "WPUIP231200": [
+   {
+    "ym": "2023-01",
+    "v": 148.931,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 149.301,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 149.781,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 150.316,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 148.967,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 149.062,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 149.483,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 151.097,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 151.584,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 150.378,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 150.053,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 149.536,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 150.878,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 151.409,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 151.16,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 151.788,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 150.777,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 150.565,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 150.93,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 151.05,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 149.996,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 150.301,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 149.963,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 149.922,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 151.824,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 152.485,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 153.654,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 153.365,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 153.709,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 154.248,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 154.705,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 154.551,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 154.84,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 154.692,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 155.47,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 155.038,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 156.429,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 157.803,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 160.839,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 163.575,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 166.359,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 166.038,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 166.692,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 169.433,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 173.979,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 175.212,
+    "pre": true
+   }
+  ],
+  "WPU1017": [
+   {
+    "ym": "2023-01",
+    "v": 308.022,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 315.255,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 318.19,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 329.705,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 347.224,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 345.801,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 329.45,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 322.94,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 311.522,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 304.112,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 297.967,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 305.125,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 321.392,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 332.52,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 305.677,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 297.573,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 298.564,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 293.269,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 283.09,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 275.28,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 270.97,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 273.422,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 278.339,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 266.511,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 261.563,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 268.865,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 287.362,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 303.829,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 326.743,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 309.231,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 305.538,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 308.772,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 304.579,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 300.665,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 291.556,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 312.41,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 315.369,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 325.105,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 331.357,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 341.57,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 349.997,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 359.945,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 374.679,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 381.212,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 389.05,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 399.645,
+    "pre": true
+   }
+  ],
+  "PCU331420331420A": [
+   {
+    "ym": "2023-01",
+    "v": 287.107,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 293.764,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 290.213,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 287.509,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 272.462,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 273.342,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 273.854,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 272.543,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 270.79,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 267.832,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 268.605,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 273.63,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 275.052,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 278.014,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 281.009,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 298.454,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 330.454,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 324.831,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 311.155,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 296.498,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 297.557,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 306.242,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 300.077,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 295.722,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 298.867,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 304.266,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 323.96,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 340.606,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 330.63,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 336.071,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 353.152,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 339.588,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 333.353,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 349.587,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 351.022,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 368.83,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 383.16,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 387.44,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 387.827,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 385.427,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 409.032,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 418.199,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 418.922,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 436.654,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 440.439,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 442.766,
+    "pre": true
+   }
+  ],
+  "WPU10250162": [
+   {
+    "ym": "2023-01",
+    "v": 163.458,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 169.191,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 168.568,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 165.168,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 165.275,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 163.901,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 161.88,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 159.915,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 158.44,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 157.862,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 157.355,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 156.899,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 156.526,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 156.277,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 155.771,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 156.235,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 160.193,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 165.228,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 164.625,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 162.599,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 160.727,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 162.116,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 164.808,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 166.417,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 166.908,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 168.247,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 174.841,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 179.084,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 174.714,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 173.004,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 181.368,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 192.189,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 197.239,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 201.727,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 205.493,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 211.877,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 215.29,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 228.422,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 232.905,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 240.628,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 254.776,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 259.172,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 258.624,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 249.97,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 246.725,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 248.266,
+    "pre": true
+   }
+  ],
+  "WPU13330101": [
+   {
+    "ym": "2023-01",
+    "v": 350.112,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 351.997,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 355.235,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 357.639,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 362.064,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 360.663,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 363.262,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 367.558,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 371.452,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 371.884,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 372.721,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 368.005,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 376.419,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 380.37,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 386.077,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 383.503,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 384.181,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 382.036,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 383.55,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 386.394,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 384.917,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 385.351,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 387.459,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 385.931,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 390.311,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 389.524,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 388.511,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 386.098,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 387.457,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 387.394,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 385.993,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 386.359,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 386.267,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 385.591,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 383.902,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 386.202,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 390.209,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 390.077,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 390.985,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 392.891,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 394.112,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 395.954,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 394.942,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 395.309,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 395.309,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 394.843,
+    "pre": true
+   }
+  ],
+  "WPU11752201A": [
+   {
+    "ym": "2023-01",
+    "v": 179.838,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 180.131,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 180.332,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 180.332,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 181.095,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 183.779,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 185.104,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 186.805,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 187.329,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 188.19,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 191.175,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 191.877,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 193.603,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 194.593,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 197.346,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 197.663,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 200.271,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 206.668,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 208.625,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 206.951,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 206.496,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 205.643,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 205.643,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 208.673,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 208.673,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 208.753,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 207.483,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 222.882,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 227.363,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 230.768,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 234.843,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 235.442,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 238.569,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 235.163,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 235.163,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 240.1,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 248.17,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 251.541,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 253.788,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 261.944,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 262.566,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 262.566,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 264.781,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 275.707,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 277.684,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 278.289,
+    "pre": true
+   }
+  ],
+  "PCU5324125324121": [
+   {
+    "ym": "2023-01",
+    "v": 130.591,
+    "pre": false
+   },
+   {
+    "ym": "2023-02",
+    "v": 130.61,
+    "pre": false
+   },
+   {
+    "ym": "2023-03",
+    "v": 130.654,
+    "pre": false
+   },
+   {
+    "ym": "2023-04",
+    "v": 130.899,
+    "pre": false
+   },
+   {
+    "ym": "2023-05",
+    "v": 131.338,
+    "pre": false
+   },
+   {
+    "ym": "2023-06",
+    "v": 130.932,
+    "pre": false
+   },
+   {
+    "ym": "2023-07",
+    "v": 131.196,
+    "pre": false
+   },
+   {
+    "ym": "2023-08",
+    "v": 130.734,
+    "pre": false
+   },
+   {
+    "ym": "2023-09",
+    "v": 131.567,
+    "pre": false
+   },
+   {
+    "ym": "2023-10",
+    "v": 132.016,
+    "pre": false
+   },
+   {
+    "ym": "2023-11",
+    "v": 131.52,
+    "pre": false
+   },
+   {
+    "ym": "2023-12",
+    "v": 131.897,
+    "pre": false
+   },
+   {
+    "ym": "2024-01",
+    "v": 132.041,
+    "pre": false
+   },
+   {
+    "ym": "2024-02",
+    "v": 130.066,
+    "pre": false
+   },
+   {
+    "ym": "2024-03",
+    "v": 132.92,
+    "pre": false
+   },
+   {
+    "ym": "2024-04",
+    "v": 132.499,
+    "pre": false
+   },
+   {
+    "ym": "2024-05",
+    "v": 131.017,
+    "pre": false
+   },
+   {
+    "ym": "2024-06",
+    "v": 132.4,
+    "pre": false
+   },
+   {
+    "ym": "2024-07",
+    "v": 131.759,
+    "pre": false
+   },
+   {
+    "ym": "2024-08",
+    "v": 132.613,
+    "pre": false
+   },
+   {
+    "ym": "2024-09",
+    "v": 132.903,
+    "pre": false
+   },
+   {
+    "ym": "2024-10",
+    "v": 132.507,
+    "pre": false
+   },
+   {
+    "ym": "2024-11",
+    "v": 132.646,
+    "pre": false
+   },
+   {
+    "ym": "2024-12",
+    "v": 131.977,
+    "pre": false
+   },
+   {
+    "ym": "2025-01",
+    "v": 131.738,
+    "pre": false
+   },
+   {
+    "ym": "2025-02",
+    "v": 131.644,
+    "pre": false
+   },
+   {
+    "ym": "2025-03",
+    "v": 130.099,
+    "pre": false
+   },
+   {
+    "ym": "2025-04",
+    "v": 130.694,
+    "pre": false
+   },
+   {
+    "ym": "2025-05",
+    "v": 131.292,
+    "pre": false
+   },
+   {
+    "ym": "2025-06",
+    "v": 131.29,
+    "pre": false
+   },
+   {
+    "ym": "2025-07",
+    "v": 132.343,
+    "pre": false
+   },
+   {
+    "ym": "2025-08",
+    "v": 132.059,
+    "pre": false
+   },
+   {
+    "ym": "2025-09",
+    "v": 130.264,
+    "pre": false
+   },
+   {
+    "ym": "2025-10",
+    "v": 127.448,
+    "pre": false
+   },
+   {
+    "ym": "2025-11",
+    "v": 129.857,
+    "pre": false
+   },
+   {
+    "ym": "2025-12",
+    "v": 130.069,
+    "pre": false
+   },
+   {
+    "ym": "2026-01",
+    "v": 129.946,
+    "pre": false
+   },
+   {
+    "ym": "2026-02",
+    "v": 129.858,
+    "pre": false
+   },
+   {
+    "ym": "2026-03",
+    "v": 130.051,
+    "pre": false
+   },
+   {
+    "ym": "2026-04",
+    "v": 134.816,
+    "pre": false
+   },
+   {
+    "ym": "2026-05",
+    "v": 129.74,
+    "pre": false
+   },
+   {
+    "ym": "2026-06",
+    "v": 135.009,
+    "pre": false
+   },
+   {
+    "ym": "2026-07",
+    "v": 134.799,
+    "pre": true
+   },
+   {
+    "ym": "2026-08",
+    "v": 135.412,
+    "pre": true
+   },
+   {
+    "ym": "2026-09",
+    "v": 135.213,
+    "pre": true
+   },
+   {
+    "ym": "2026-10",
+    "v": 136.136,
+    "pre": true
+   }
+  ]
+ },
+ "fx": {
+  "v": 1319.701788,
+  "at": "2026-12-04 09:02 (KST) 갱신분",
+  "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
+  "url": "https://www.exchangerate-api.com/docs/free"
+ },
+ "om": {
+  "latitude": 30.563335,
+  "longitude": -97.412865,
+  "generationtime_ms": 0.37789344787597656,
+  "utc_offset_seconds": -21600,
+  "timezone": "America/Chicago",
+  "timezone_abbreviation": "GMT-6",
+  "elevation": 174.0,
+  "daily_units": {
+   "time": "iso8601",
+   "weather_code": "wmo code",
+   "temperature_2m_max": "°F",
+   "temperature_2m_min": "°F",
+   "precipitation_sum": "mm",
+   "wind_speed_10m_max": "mp/h",
+   "wind_direction_10m_dominant": "°"
+  },
+  "daily": {
+   "time": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ],
+   "weather_code": [
+    3,
+    53,
+    55,
+    0,
+    3,
+    53,
+    3
+   ],
+   "temperature_2m_max": [
+    82.4,
+    78.5,
+    72.2,
+    62.3,
+    63.0,
+    56.5,
+    66.1
+   ],
+   "temperature_2m_min": [
+    55.9,
+    68.0,
+    53.1,
+    48.4,
+    45.5,
+    50.0,
+    47.1
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.7,
+    0.9,
+    0.0,
+    0.0,
+    2.7,
+    0.0
+   ],
+   "wind_speed_10m_max": [
+    12.5,
+    18.6,
+    18.8,
+    14.7,
+    8.6,
+    9.6,
+    11.6
+   ],
+   "wind_direction_10m_dominant": [
+    247,
+    176,
+    295,
+    353,
+    28,
+    31,
+    316
+   ]
+  }
+ },
+ "updates_asof": "2026-12-04"
+}
