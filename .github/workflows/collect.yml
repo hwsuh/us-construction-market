@@ -1,0 +1,54 @@
+name: 미국 건설 시황 자료 수집
+
+on:
+  schedule:
+    # 시간은 UTC 기준. 매일 2번: 06:23 CT(출근 전) · 16:23 CT(퇴근 무렵). GitHub 예약 실행은 몇십 분 늦을 수 있음.
+    - cron: '23 12,22 * * *'
+  workflow_dispatch: {}          # Actions 탭에서 "Run workflow"로 수동 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-construction-market
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 자료 수집
+        env:
+          BLS_KEY: ${{ secrets.BLS_KEY }}   # 없어도 됨 (있으면 BLS v2 — 하루 한도 넉넉)
+        run: python scripts/collect.py
+
+      - name: 변경 시 커밋
+        id: commit
+        run: |
+          if git diff --quiet -- data/feed.json && git ls-files --error-unmatch data/feed.json >/dev/null 2>&1; then
+            echo "변경 없음"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name  "usmkt-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/feed.json
+            git commit -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # 대시보드는 jsDelivr 로 받습니다. jsDelivr 는 최대 12시간 캐시하므로 커밋할 때마다 캐시를 비웁니다.
+      - name: jsDelivr 캐시 갱신
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          for repo in "${GITHUB_REPOSITORY}" "${GITHUB_REPOSITORY,,}"; do
+            curl -fsS "https://purge.jsdelivr.net/gh/${repo}@main/data/feed.json" || echo "purge 요청 실패(무시) — 최대 12시간 후 자동 반영"
+            echo
+          done
