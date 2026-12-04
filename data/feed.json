@@ -1,6 +1,6 @@
 {
  "version": 1,
- "at": "2026-12-04 10:00",
+ "at": "2026-12-04 10:01",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
@@ -96,6 +96,17 @@
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Phase 1",
    "date": "2026-12-03",
+   "text": "테슬라($TSLA), 텍사스 테라팹 초기 공사 착수 보도 (토큰포스트)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5na2Q5QkF4Y01rLXhuanA0UEoxa1d5UTBTYWpJTk15Tnpjd0pNaGdLc0x4LTI2Vy1vVl9vekppX2dUU09HYTlNVHZ5WUV6d2JoVmxHRTVnRjbSAV5BVV95cUxPaGZCXzlwcUVWcEFXV0xmUldocUVzdWhJbXNpM2J3MVloTy16QzhNM29ydVFoWVYySWgwdjRXSWhzV19HaXE2SWhseUZmRDVnQm9jaWxOQmRpaF9naFBn?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796336204000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-03",
    "text": "Tesla Starts Early Construction on Texas Terafab AI Chip Plant (www.tokenpost.com)",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rOEhjc2VURkdjaGlTY1BEZHVzR05HV21NRWphbWhfUTlCcnc5M0FGb2FCUURPWTdLVWR0eGdyWmFFdXFNam9BWG11Vk9GSGRDdTgxQVZ4ellvcVE?oc=5",
    "changed": false,
@@ -113,17 +124,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796335441000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-03",
-   "text": "Tesla and SpaceX’s Terafab Project Could Cost Up to $119 Billion (www.tokenpost.com)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uOVFmZTF3ZEsxSG1qNVlucFZ0SFpnSDdRVEJqYVpVaFBkNER1X0FmUGpuWXJfRmRzdGtZeXpOekJkbkJtXzhvT0dFQVhGbFByUUFSTGRycWh0V2c?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1796332261000
   },
   {
    "company": "삼성전자",
@@ -415,8 +415,8 @@
    "company": "인텔",
    "phase": "Ohio One",
    "date": "2026-11-03",
-   "text": "SK하이닉스, 오하이오 인텔팹서 D램 생산도 검토…인디애나·뉴욕 잇는 ‘美 삼각축’ 구상 (서울경제)",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIY0VaYjlsYXlkb0ViTURmYVZXcXBSeExzTk5ERWNZWXYzajQ2RG4xNVh3R0JHU21ReHNZc0ZhRndSYmhMNDYzZFlyV2xGOGFERlE?oc=5",
+   "text": "SK Hynix Said to Eye Intel Ohio; 2023 Filing Lists Memory (FourWeekMBA)",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkpSdG4tZlVfS0VMQlhWUDdBMVZfZVgySWkxTEFkZy1ubWxxRkZHVFBDQlRVMXRjME1CTDN1NlFKV2RWcFBhUENfVl9fLWZGMWlFWG9RR19YcEVfT29IVVU3eTlyeHpua2ZWc09SWTZ3cURGWFFSTlFsUG1BcnFEU29jUkxoVWZ0ckYyUA?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
@@ -426,8 +426,8 @@
    "company": "인텔",
    "phase": "Ohio One",
    "date": "2026-11-03",
-   "text": "SK Hynix Said to Eye Intel Ohio; 2023 Filing Lists Memory (FourWeekMBA)",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkpSdG4tZlVfS0VMQlhWUDdBMVZfZVgySWkxTEFkZy1ubWxxRkZHVFBDQlRVMXRjME1CTDN1NlFKV2RWcFBhUENfVl9fLWZGMWlFWG9RR19YcEVfT29IVVU3eTlyeHpua2ZWc09SWTZ3cURGWFFSTlFsUG1BcnFEU29jUkxoVWZ0ckYyUA?oc=5",
+   "text": "SK하이닉스, 오하이오 인텔팹서 D램 생산도 검토…인디애나·뉴욕 잇는 ‘美 삼각축’ 구상 (서울경제)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIY0VaYjlsYXlkb0ViTURmYVZXcXBSeExzTk5ERWNZWXYzajQ2RG4xNVh3R0JHU21ReHNZc0ZhRndSYmhMNDYzZFlyV2xGOGFERlE?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
@@ -458,22 +458,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wZ0t0NzNIclV3ekFXMHRvR2pTcndFX3Jid0hITTYxR2tQUGdxN3VUbjFDcmdIN1lkN0h2ZHoxQ29PWS1CbHBET3g4RU1KTzNNVFdnVFlSUTUtVjJwMDk2YQ?oc=5"
     },
     {
-     "ts": 1796363900000,
-     "d": "12/4",
-     "tag": "동향",
-     "title": "SpaceX Terafab permits: Grimes County review",
-     "src": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NcUFiQWFxU1hEaGxHdU0xSnRxVWxpcUJ0WmR1cXA1RmhtNTRtMThhanlzYi0ydXBlVUFJNktBR2lSSXUtODlOTHlmYnJDWG9rdE1KSnpTVWltZnlWRHpNTDBkYm1oTWJvM2pxd2RBc0dwMjhjNmtaQQ?oc=5"
-    },
-    {
-     "ts": 1796343594000,
-     "d": "12/4",
-     "tag": "착공",
-     "title": "SpaceX TeraFab breaks ground in Grimes County as construction permits advance for major project",
-     "src": "KXXV",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0xXTnpqa3pwN2VyZmlicHY1ZHA4QllJbjVRZWtuSFpWQ0ZkV3lOMmJpV2dhaEhUYnZHT3lHM2FXdWd3RUYxdXpoaW1XVmxZYjJ3bTFDOXZxTmZ0Vi10Zjg2ck52UzI2anVfLWNMQy1zVm9Pb3IwRGM3aC1hYS05aGtsbjNrMWZiUXNfdlBOVzV0cWgyMnFIQVAxaVo1dmRvdHFPbndZVG1DUEtBX3BVZThPZjVkbURlVVJWUGFUT0J6Q0NxaFFHdElpbC1qNzhtNGZIT3hWSFh3TEhqYWpDSGFZcG5VakRRWkNwalpkZGJEbmN2UzlXZjFGZw?oc=5"
-    },
-    {
      "ts": 1796340117000,
      "d": "12/3",
      "tag": "장비 반입",
@@ -482,12 +466,12 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zak9XUmVaTTEzMkVqVHdCdUxnenNsUGRoT2JEY0tPUHM1TWJzX254NEJTOEdaSExyUVYzVFFJNHNfWU9vaUl4MmdhdWJtX0QyUFBlSTd0Q21oMG1oc2pWaGRpX2l0SFphMmI5SGVB?oc=5"
     },
     {
-     "ts": 1796335919000,
+     "ts": 1796336204000,
      "d": "12/3",
      "tag": "동향",
-     "title": "Tesla Starts Early Construction on Texas Terafab AI Chip Plant",
-     "src": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rOEhjc2VURkdjaGlTY1BEZHVzR05HV21NRWphbWhfUTlCcnc5M0FGb2FCUURPWTdLVWR0eGdyWmFFdXFNam9BWG11Vk9GSGRDdTgxQVZ4ellvcVE?oc=5"
+     "title": "테슬라($TSLA), 텍사스 테라팹 초기 공사 착수 보도",
+     "src": "토큰포스트",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5na2Q5QkF4Y01rLXhuanA0UEoxa1d5UTBTYWpJTk15Tnpjd0pNaGdLc0x4LTI2Vy1vVl9vekppX2dUU09HYTlNVHZ5WUV6d2JoVmxHRTVnRjbSAV5BVV95cUxPaGZCXzlwcUVWcEFXV0xmUldocUVzdWhJbXNpM2J3MVloTy16QzhNM29ydVFoWVYySWgwdjRXSWhzV19HaXE2SWhseUZmRDVnQm9jaWxOQmRpaF9naFBn?oc=5"
     },
     {
      "ts": 1796279460000,
@@ -496,6 +480,22 @@
      "title": "테슬라, 인텔과 AI 반도체 위탁생산 논의… 테라팹 지연 대비",
      "src": "Chosunbiz",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1kweGFoYUJUX3I0UUpDMnhUVXJ2NFNLQjBaQUpmdW9kZ2JmQ1BTMkxlWlIwVmJLN3dVRGd5VkFheXQ0U1MzdWx3NnhiWWNrbDBueHVkVkFaOVlkVVFRTG1pOEF5Z0NGUWFvWjJGYWY5bjVaNWVNUG85UDc2ZUQyVUhB0gGWAUFVX3lxTFBoT3o3aXBTNW5xY1VPbEhUaVh5NlNvMTVFMURjWE5uUUZpbzIwOWsyNWlub1k0MFVsUkYyd2lyZGFqR3pCZ3dSWFlIcXlPY0JxYmxlYV9qOVNpSFhwOXE3Q0w0X0pSdzZfaTh6dlVHeHVOQ0FHVU13WUFrbk9kRWhzTVZzdHBhbThzX3lRcnFyRzJ3M0V5Zw?oc=5"
+    },
+    {
+     "ts": 1796276515000,
+     "d": "12/3",
+     "tag": "장비 반입",
+     "title": "일론 머스크 '테라팹' 시작부터 삐걱…ASML 장비 반입 지연에 합병 변수로",
+     "src": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JUkJKYnhPVnlDamdKV0QtN3RfMURfWExzZUZrelJoNlpwNTJhb016bXBQNExkYjBLSG5VaVBrN2lUN0hzeDN5Sk05a3hPSVVWRlJoaDE4S3l5ajB3T0k5WnFtOGk5LU5wZlByWXREaUJzckU?oc=5"
+    },
+    {
+     "ts": 1796275800000,
+     "d": "12/3",
+     "tag": "일정 변경",
+     "title": "테슬라(TSLA), 플랜B는 인텔(INTC)...테라팹 지연 대비 AI 칩 생산 논의",
+     "src": "코인리더스",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE52dXZnMjNqeDVyam9xNnNQaVVBakdRM1kzaHBkelpCUHVCaC1yTUZpOWRiMkpvY1kyNjdpTHdfRGN5MkU?oc=5"
     }
    ],
    "rf": [
@@ -518,14 +518,6 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEVRcDBEa3dXUE02VFMzMURzWHdMTmtneXhhNDVVQWx4dXVGRkVlTC15aDY4X1RYdGhfWnlDcmhVMG1NUHluX3ZuZi1uVnhGVU1iNWp1d05zZU5vZVNjM0RLZndyNkZmd3Y1UnF4Y1N0RWdYOVo3YUIzakRWNnJfWDlFTDd2a3FPa0xkRzNzVGV1NG1vZ20xQg?oc=5"
     },
     {
-     "ts": 1796225582000,
-     "d": "12/2",
-     "tag": "동향",
-     "title": "Austin College Hosts Semiconductor Career Day for Sherman High School",
-     "src": "Herald Democrat",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMi1DQUJ6M1VYb1k3SFpLbEFHRk5wWUpLOWI1RkJRV29HdXhMM0VKdHhrSk05NVlOSlpXblRCMm9nakw0RmFMVmJ2bjlqVWFpRVFMbFdQYVA2UVRmWFF5N05nZUZtajJ0RVUzSkVILUR4bWxKTTB2WWE0Y1d0TlJJSURyR3Y1UG9RbGJwV05uTGlpbzlSRlBMVm1FVGp6d1M2YlpHdzVfay1rVlVMRXh3bkxHRWMyamlY?oc=5"
-    },
-    {
      "ts": 1796201302000,
      "d": "12/2",
      "tag": "동향",
@@ -542,20 +534,28 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYV92UGg1aERYMjh2dWFHX3QtTDc4QUp2TmNoN3phMUsyVE9xdjJCXzQxMy1hUHJLN2cwb3ZpMnNHdklpaXBMT1I2RG12ZmlOZ2pJd3EyV2Y0VkkyQUttR0xxeTVVVGREMkFYZjFkdHNLSXFoS2RLWmstWHpQbFhOdjFUWTNCVVVmUm0zN3hCUjZYQi13ZWNVZVN5eTRtaEhZYkE?oc=5"
     },
     {
-     "ts": 1793952000000,
-     "d": "11/6",
-     "tag": "동향",
-     "title": "Salsa Tex-Mex announced for Sherman as more restaurants come, starting with Bubba’s 33",
-     "src": "KXII",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGFQRG1zbms3aGUxclpjMFJjNDVxWHMwVXo2OTF6NXFQZzZRU3FPbkV1MFdCTjI4ME56YlpXRmptdWlrc211TTR6Y2Z3blo2R2FwUHdGdTNvTUJfa3FOb2duakNxaU5JaHNscEpNUTZTTUVlbmE5Smgyc2wwcTAyc2FPbXh4TTFXQk5MQVNsdXFtWFB6a3lrQ3Y3cGlYQ0RwVEc1OFdLUGZ5S0FaYjRv0gHDAUFVX3lxTE9aSEFOVzFXSUR4Z0RVa3I5R0lmeDlLTEJfVEZVTXlxbXJVZjd5dDZjTGxCeDVNaE1RaTQweVJFVElHRXpCSFotVE5OSzVFb0pkUG9xRW5URXp5a3ZwNWhFVmluV0VfeGFLcURYcDZlcU5nUXc2dlNVSmNtWE9vZlFaNWY4N18zREdSSHBhMmR0RDJVWnNtYV9uRFNrS0t4UDgydEJHYW1ob2dXcG51M3k3aktSUVoyeGM3RzdmU2lxc1RaTQ?oc=5"
+     "ts": 1793606400000,
+     "d": "11/2",
+     "tag": "투자·보조금",
+     "title": "[News] TSMC Reportedly Eyes Potential US$45B Fab Expansion in Sherman, Texas, Raising Stakes for Samsung",
+     "src": "TrendForce",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOHozWmpTNDZEQ1g2dWp6T3M2Wkt1Tk56cG1fRVE2cmhVVkk1emdBd1M0S1huQzJkNTlVRHlhbjZKdGNCMzZVUkV1anRsaDE4aGYxSms3MVVMOUtzV0U5LVozcUd6bDc4LW55NjA3WTgtUnVCTlpPM1FFRmNSQl9qSTROUmhmTEVaNFlnNWhmN2pFd3lpRUNiOWtiSmQ0WllSZnBvOFNYTWZXSjZHVDg2dTVKTXhINm5yRUt1Y1FucThGc3VnZWNMcnRtU3BaVG9qUnBfMl95RW5lQ1k?oc=5"
     },
     {
-     "ts": 1793865600000,
-     "d": "11/5",
-     "tag": "동향",
-     "title": "Debra Lynn Brownlow DeHorney Obituary | Cravens Funeral Home | Sherman, TX",
-     "src": "Tribute Archive",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tNzJxVlY2ZUttYkxkS0phMmdQTGZTZHNLRVJfcUtnWm15Skw3RTlvTmFzajhqa1hYeU9QZkpyR2VyQUVBanpIQzlnaVQyT0FkZ2lWZ1NkSUZwWXh4enF1NzYtR0I2WG92TGtORkU5djYwNl82aTZJNWRPNTF2eEU?oc=5"
+     "ts": 1793343600000,
+     "d": "10/30",
+     "tag": "투자·보조금",
+     "title": "TSMC’s eyes Sherman for $45B Texas expansion, potentially adding to North Texas semiconductor hub",
+     "src": "The Real Deal",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDNZdVY4QXNUZy1faHBucmhpN1BJZDBpek1WOElOS3hWM090ODEySDdHZ0JWRTVZUHhpWjNYX1NYTHoyUUVPTzZXdWdnSURjanZsX3JwU2E4UHNjLVhUREtSRnNtM0Y3VE1rSm0xWVAzR01Gdk1JdUdVREFWVXFQc0FmVWNlOWVWdThldTJzS3F6NzhGN2ZhWQ?oc=5"
+    },
+    {
+     "ts": 1793257200000,
+     "d": "10/29",
+     "tag": "투자·보조금",
+     "title": "For huge TSMC investment in Texas, all signs point to Sherman",
+     "src": "The Business Journals",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXFFeFlhOGdMS3BtU0pNdzJDZmFZRmZvMGd0elR2TVJoRUJzTnlzbFFlRGk0RkhaZnduUXFNZWJZb1RrcFdycU52eEJ4TFpqZGxuTEN2VmxZVXAxMWVEa2NwS3R2UGp3SWRuNTc0R1h4R1RmTUdOYVZHVkI0NlowY0h2SVB1OEZRVGxKTS0zb3dmQm1HdWJ2cjdFbUpuN2wzYlVhZVJxdw?oc=5"
     }
    ]
   }
@@ -3350,7 +3350,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.5870332717895508,
+  "generationtime_ms": 1.044631004333496,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
