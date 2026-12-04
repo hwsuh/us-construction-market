@@ -28,68 +28,69 @@ FEED_PATH = ROOT / "data" / "feed.json"
 UA = "Mozilla/5.0 (compatible; us-construction-market-collector/1.0)"
 TIMEOUT_S = 25
 NEWS_KEEP_DAYS = 120          # 이 기간보다 오래된 자동 수집 기사는 버림
-NEWS_PER_COMPANY = 10         # 기업별로 남기는 최대 기사 수
+NEWS_PER_COMPANY = 6          # 기업별로 남기는 최대 기사 수
 TX_NEWS_PER_KEY = 6
 RSS_WINDOW = "when:45d"       # Google News 검색 기간
 
 # ---------------------------------------------------------------------------
 # 뉴스 검색 정의
 #   company : 대시보드의 기업 이름 (grp() 정규식과 맞아야 함)
-#   must    : 제목에 이 정규식이 있어야 채택 (엉뚱한 기사 거르기)
+#   name    : 제목에 회사 이름(정규식)이 있어야 채택
+#   must    : 제목에 현장(지역) 정규식도 있어야 채택 (엉뚱한 기사 거르기)
 #   phase   : (정규식, 호기) — 제목에서 호기를 추정, 못 찾으면 default_phase
 # ---------------------------------------------------------------------------
 COMPANIES = [
     {
-        "company": "삼성전자", "default_phase": "",
+        "company": "삼성전자", "name": r"삼성|Samsung", "default_phase": "",
         "queries": [("삼성 테일러 공장", "ko"), ("Samsung Taylor fab", "en")],
         "must": r"테일러|Taylor",
         "phase": [(r"2공장|2팹|Fab ?2|second fab", "Fab 2"), (r"1공장|Fab ?1", "Fab 1")],
     },
     {
-        "company": "TSMC", "default_phase": "",
+        "company": "TSMC", "name": r"TSMC|타이완반도체|대만 TSMC", "default_phase": "",
         "queries": [("TSMC 애리조나 공장", "ko"), ("TSMC Arizona fab", "en")],
         "must": r"애리조나|Arizona|피닉스|Phoenix",
         "phase": [(r"2공장|second fab|Fab 21 ?P(hase)? ?2|Phase 2", "Phase 2"), (r"3공장|third fab|Phase 3", "Phase 3"),
                   (r"4공장|fourth fab|Phase 4", "Phase 4")],
     },
     {
-        "company": "인텔", "default_phase": "",
+        "company": "인텔", "name": r"인텔|Intel", "default_phase": "",
         "queries": [("Intel Ohio One fab", "en"), ("Intel Fab 52 Arizona", "en"), ("인텔 오하이오 공장", "ko")],
         "must": r"Ohio|오하이오|Fab ?52|Fab ?62|Ocotillo|Chandler|New Albany",
         "phase": [(r"Ohio|오하이오|New Albany", "Ohio One"), (r"Fab ?62", "Fab 62"), (r"Fab ?52", "Fab 52")],
     },
     {
-        "company": "마이크론", "default_phase": "",
+        "company": "마이크론", "name": r"마이크론|Micron", "default_phase": "",
         "queries": [("Micron Clay New York megafab", "en"), ("Micron Boise fab", "en"), ("마이크론 뉴욕 공장", "ko")],
         "must": r"Clay|New York|뉴욕|Boise|보이시|Idaho|아이다호",
         "phase": [(r"Clay|New York|뉴욕", "NY 메가팹"), (r"Boise|보이시|Idaho|아이다호", "ID1·ID2")],
     },
     {
-        "company": "SK하이닉스", "default_phase": "첨단 패키징 팹",
+        "company": "SK하이닉스", "name": r"하이닉스|hynix", "default_phase": "첨단 패키징 팹",
         "queries": [("SK하이닉스 인디애나", "ko"), ("SK hynix Indiana West Lafayette", "en")],
         "must": r"인디애나|Indiana|West Lafayette|웨스트라파예트",
         "phase": [],
     },
     {
-        "company": "글로벌파운드리", "default_phase": "Fab 8",
+        "company": "글로벌파운드리", "name": r"글로벌파운드리|GlobalFoundries", "default_phase": "Fab 8",
         "queries": [("GlobalFoundries Malta fab", "en")],
         "must": r"Malta|New York|NY|말타",
         "phase": [],
     },
     {
-        "company": "앰코 (Amkor)", "default_phase": "",
+        "company": "앰코 (Amkor)", "name": r"앰코|Amkor", "default_phase": "",
         "queries": [("Amkor Arizona Peoria", "en"), ("앰코 애리조나", "ko")],
         "must": r"Arizona|애리조나|Peoria|피오리아",
         "phase": [],
     },
     {
-        "company": "텍사스 인스트루먼트 (TI)", "default_phase": "",
+        "company": "텍사스 인스트루먼트 (TI)", "name": r"Texas Instruments|텍사스 인스트루먼트|\bTI\b", "default_phase": "",
         "queries": [("Texas Instruments Sherman fab", "en"), ("Texas Instruments Lehi", "en")],
         "must": r"Sherman|셔먼|Lehi|LFAB",
         "phase": [(r"Lehi|LFAB", "LFAB 2"), (r"Sherman|셔먼|SM[1-4]", "SM1 ~ SM4")],
     },
     {
-        "company": "테라팹 (Tesla·SpaceX·Intel)", "default_phase": "Phase 1",
+        "company": "테라팹 (Tesla·SpaceX·Intel)", "name": r"테라팹|Terafab", "default_phase": "Phase 1",
         "queries": [("테라팹", "ko"), ("Terafab Tesla", "en")],
         "must": r"테라팹|Terafab|TeraFab",
         "phase": [(r"연구용|R&D|research fab|Giga Texas|Austin|오스틴", "Research FAB"), (r"Grimes|그라임스|본공장", "Phase 1")],
@@ -181,7 +182,7 @@ def norm_title(t: str) -> str:
     return re.sub(r"[\W_]+", "", t).lower()[:60]
 
 
-def fetch_news(queries: list[tuple[str, str]], must: str, exclude: str | None) -> list[dict]:
+def fetch_news(queries: list[tuple[str, str]], must: str, exclude: str | None, name: str | None = None) -> list[dict]:
     seen, out = set(), []
     for q, lang in queries:
         try:
@@ -191,6 +192,8 @@ def fetch_news(queries: list[tuple[str, str]], must: str, exclude: str | None) -
             continue
         for n in items:
             if not re.search(must, n["title"], re.I):
+                continue
+            if name and not re.search(name, n["title"], re.I):  # 회사 이름이 제목에 있어야 함 (다른 회사 기사 거르기)
                 continue
             if exclude and re.search(exclude, n["title"], re.I):
                 continue
@@ -224,7 +227,7 @@ def ts_to_date(ts: int) -> str:
 def collect_updates(prev: list[dict], cutoff_ms: int) -> list[dict]:
     fresh = []
     for spec in COMPANIES:
-        news = fetch_news(spec["queries"], spec["must"], None)[:NEWS_PER_COMPANY]
+        news = fetch_news(spec["queries"], spec["must"], None, spec["name"])[:NEWS_PER_COMPANY]
         log(f"  {spec['company']}: {len(news)}건")
         for n in news:
             fresh.append({
@@ -233,8 +236,12 @@ def collect_updates(prev: list[dict], cutoff_ms: int) -> list[dict]:
                 "url": n["url"], "changed": False, "auto": True, "tag": tag_of(n["title"]), "ts": n["ts"],
             })
     # 이전 수집분과 합침 (RSS 기간이 지나도 NEWS_KEEP_DAYS 동안은 남김)
+    specs = {c["company"]: c for c in COMPANIES}
+    def still_valid(u: dict) -> bool:  # 이전 수집분도 지금 거르기 규칙을 다시 적용
+        sp = specs.get(u.get("company"))
+        return bool(sp) and bool(re.search(sp["name"], u.get("text", ""), re.I)) and bool(re.search(sp["must"], u.get("text", ""), re.I))
     merged, seen = [], set()
-    for u in fresh + prev:
+    for u in fresh + [x for x in prev if still_valid(x)]:
         k = norm_title(u.get("text", ""))
         if k in seen or u.get("ts", 0) < cutoff_ms:
             continue
