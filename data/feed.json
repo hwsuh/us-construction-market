@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-05 14:42",
+ "at": "2026-12-05 21:20",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-05",
+   "text": "TSMC Arizona Groundbreaking: $365B Total, Trump Attends (shattered.io)",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmhWX3V6TmNMMFIyZzBveUt6d1FqaGx3UmNqWFctUWJTVlZvZTBNd1owY2piYzNqVkpOVnMwdXVVeVREZnl2bEx3SkpZMklNemQ5aEo3X2pwWmRnaExya2YyMVVJT1NucWR3andibkQ2dXV3d043LXU0Ung0TkctZ3hWM1lEb0s0aG1j?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796523748000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-05",
+   "text": "Trump says TSMC's Arizona investment rises to $365 billion (TOKENPOST)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sVjUwczJQZlpWeFJPeHltN0d1T1lMM2pSRDRDZGg1Wkhqcl9QQlJzNjFFbUYyUnlHbEg4OHRhbmRQNE9TTS1PUjYwTXVTbVRLVWVJdWprMkE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796511622000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-05",
+   "text": "트럼프, TSMC 애리조나 투자 3650억 달러로 확대 발표 (토큰포스트)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IYlpsRXR6bmRKLXo0TUNHc212cmljeXB3YXRTWHVFYmsyaXBJWjV1QTN3ZlFuZHNIOWFocEZkbTl6SnJoLXRkUWZNVzZYb2t5TzNFek5rYkZJY2U30gFcQVVfeXFMTUhiWmxFdHpuZEotejRNQ0dzbXZyaWN5cHdhdFNYdUViazJpcElaNXVBM3dmUW5kc0g5YWhwRmRtOXpKcmgtdGRRZk1XNlhva3lPM0V6TmtiRkljZTc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796511462000
+  },
   {
    "company": "TSMC",
    "phase": "",
@@ -38,17 +71,6 @@
    "ts": 1796492161000
   },
   {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-05",
-   "text": "TSMC's Arizona Total Is $265B After Trump Says $365B (Altcoin Buzz)",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0FYelA1R09WaDJhRHVzRnhSUWpFcHJPYVpvYVptTWNjZWcyRXRuNzFtQWFmZC1FM2xqYWhHZ0lwbjlZQ01pcWVtZ09hNV90STJPVEpIOUZBU21oWXRfbUFpN1ZQamo4NUNYSkpyM19DTXlfb2dTR01Dc1g4cHhCcjQxcw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1796486247000
-  },
-  {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Phase 1",
    "date": "2026-12-05",
@@ -58,28 +80,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796478493000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-05",
-   "text": "TSMC broke ground on its fifth Arizona fab, then shaved $100 billion off Trump’s figure (astig.ph)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WMi1xZWRNN1NMVFh6RFpHTTItYWo3ZFpUY2lXWURQeHAzUjVZU1E4cjlWSjR2cVNtY1J4aHRtMmg4N0dEaGxZR1BWZWt2M1BnTGFkdDdpZk8tOXlSLTlYN3J0WDJ5M2prYjdOa2VIaTQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1796476115000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-05",
-   "text": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion (Reuters)",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "착공",
-   "ts": 1796470935000
   },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
@@ -420,7 +420,7 @@
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1794907192000
+   "ts": 1794902400000
   },
   {
    "company": "글로벌파운드리",
@@ -3375,15 +3375,15 @@
   ]
  },
  "fx": {
-  "v": 1318.70809,
-  "at": "2026-12-05 09:02 (KST) 갱신분",
+  "v": 1318.853745,
+  "at": "2026-12-06 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.35011768341064453,
+  "generationtime_ms": 0.33104419708251953,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3409,57 +3409,57 @@
    ],
    "weather_code": [
     80,
+    65,
     3,
-    3,
-    3,
+    51,
     63,
     0,
     0
    ],
    "temperature_2m_max": [
-    81.4,
-    72.1,
+    83.9,
+    74.8,
+    57.4,
     61.8,
-    64.2,
-    54.8,
-    64.3,
-    67.9
+    54.3,
+    65.9,
+    68.7
    ],
    "temperature_2m_min": [
-    71.6,
-    50.0,
-    43.7,
-    45.3,
-    47.5,
-    45.4,
-    46.6
+    72.0,
+    49.7,
+    45.6,
+    44.5,
+    47.2,
+    45.1,
+    46.5
    ],
    "precipitation_sum": [
     2.6,
+    48.2,
     0.0,
-    0.0,
-    0.0,
-    16.8,
+    0.1,
+    6.4,
     0.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    20.4,
-    21.3,
-    18.3,
-    8.3,
-    8.3,
-    8.1,
-    18.2
+    20.0,
+    26.6,
+    18.8,
+    9.0,
+    11.5,
+    8.7,
+    18.1
    ],
    "wind_direction_10m_dominant": [
-    172,
-    306,
-    0,
-    61,
-    356,
-    321,
-    188
+    168,
+    312,
+    1,
+    69,
+    359,
+    329,
+    192
    ]
   }
  },
