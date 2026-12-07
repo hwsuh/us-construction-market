@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-06 14:44",
+ "at": "2026-12-06 21:38",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-06",
+   "text": "TSMC Begins Work on Fifth Arizona Fab; Shares Down 4% (marketscreener.com)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWtXUktvc0tOUm4xYlhtWmtlX3VpQ2xXUjhUQ2JvQXhKUTlqdkkzb2JzeXQ5VF8tSlo2WnljUUgwV3Bvbm5laHJkZDk3c0dQZjNlSzNWSVBMZENQNVBKeUtPTjZsaDRucDBLVUJqdzV1Q2ZyQnluOVNSQWE3cWRsbEUxYmYxeGpUd2hnd2gyNzdQZWhkcDREMGc1WTRJT0lsbWVBRzdidw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796614096000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-06",
+   "text": "What TSMC's Arizona Expansion Means for America's Bid to Build a Complete Chip Ecosystem (天下雜誌)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bG9aNWo2MExjV3R1VE55MmQyZ0drdWFHY2ptMVhBb0FoUC1NUm5kMTNIRnpkMUJpdTV6OFpzTlpIT0l0TnRqNVJpRE4xSW01YWxkVUljSG1FRE9GTklFSmdDemlaeU0?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796610105000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-06",
+   "text": "Apple, AMD, and Qualcomm Line Up for U.S.-Made Silicon as TSMC Starts Its Fifth Arizona Chip Plant (Android Headlines)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEY1NkdWZHVzazVTallwNHRxUGpONU9OQUVMTXlyNjJFdTMtejVvT2dfZWpHd2drbXpJS25XR200cHRhLUEwYzVsOEctYldQTDc4VXVTenEwWm11dWdQM25BZWpvYzUyT0dYR2RvNy1yOU5WNGVJa0NzWHZfbG4tSWZSVjBwNG5jV1J1S0p2ekxodkd3OUUtcGljSQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796567984000
+  },
   {
    "company": "TSMC",
    "phase": "",
@@ -36,39 +69,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796549378000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-06",
-   "text": "U.S. Tech CEOs Demand More Wafers at TSMC Arizona Groundbreaking (조선일보)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "착공",
-   "ts": 1796538435000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-05",
-   "text": "TSMC Investment Celebrated, Set To Make Arizona “Silicon Desert” (Arizona Daily Independent)",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWxQb0FXMzlpY0VPZkNXVm1OczZ0RXNHaWxjS3BSdFVuWXJTRFo1TnNaQTBfNDZpOG90MUJoYzRxd2ZFVWVvSGt5Q3h2UHFCVEJwTzhOMklUZDdjSmVvb1pGTURrQzdpUjEwQWEzU3dkaHl6elJubWV3VzVlckZRcUhsZ0tCRDYxQUt6aEwyMkViMXFZR2xKRmJZbV8tamRQaU56V04yQUN0UHNrd0E?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1796524532000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-05",
-   "text": "TSMC Arizona Groundbreaking: $365B Total, Trump Attends (shattered.io)",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmhWX3V6TmNMMFIyZzBveUt6d1FqaGx3UmNqWFctUWJTVlZvZTBNd1owY2piYzNqVkpOVnMwdXVVeVREZnl2bEx3SkpZMklNemQ5aEo3X2pwWmRnaExya2YyMVVJT1NucWR3andibkQ2dXV3d043LXU0Ung0TkctZ3hWM1lEb0s0aG1j?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "착공",
-   "ts": 1796523748000
   },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
@@ -162,12 +162,12 @@
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Phase 1",
    "date": "2026-12-04",
-   "text": "Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks (Yahoo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFFTRk9rd09vbnY2YnhfZVQ2alRrb3JRaTFEZzJVMzdEa0ctbkRYR2RJTVpGdDN1YV84Wmg5d2lnOU1vWU16WWltME00VHlIZUkxcEFUbTl5MWdKS2tVOUFiVlNNTmNwdDNuYU1fYk5Jd1dOeGpWZl9jWUNCUzNXZ1QzQ2t0bml5c0lFV3ZKcTJraVRoTzkwUFpR?oc=5",
+   "text": "Elon Musk's Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI's Revenue Report Hits Chip Stocks (24/7 Wall St.)",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSHNmRkxFZFB5azgyM2p6dnhFSVFVQXRpYmVnZ013RHpDYmJnUXM2YUloR3UzVExOLTRlNjFTbDdGc1JNeV8wdHNPUFJPa3dMN3dZNkI2N2J1eGduS0VDZWdmTFEwSTBGYzFZaTlrSm41VkdaTzNKUTFQVlBTNHF2YjF6UVQzdVFHZV9hRkhmRTVCLUc5Sm5Xb2VwVnJtck1vb2RqZ0dnSy1WRWFKNGF0TFdTRmpBUTF6bjd3YTI3UEhDN01qWnNUWVM1ZWExM21DX2hzMUEtcV9keDVNWkYza1RSeXF4a3duYi15ZnZTSENONk5HWmVBQW11VlR2ZEhWbms4MHBVNmszZjNiSmdTLUZB?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1796403358000
+   "ts": 1796403300000
   },
   {
    "company": "마이크론",
@@ -415,22 +415,22 @@
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-11-17",
-   "text": "GlobalFoundries to test using humanoid robots at its semiconductor fabs - Albany Business Review (The Business Journals)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUE0MjlmS1NKNmVkTUJ0WG81NzJUa3l5aGhBNjhkNGM0bFVQRjZSU2RIdm11OHpJbHpEVl9FLTlpS2tSdVNocEJEd2NKNU5GM284cnZxcDRBQkFaYmc2ZDRtRVk4Q2FaU0d5ZnZjWGNmNjFBbzcxcGtQZzlLenBIdVY0a21nMmVkX3RqSmVmNWl0MlZXX29JUWhR?oc=5",
+   "text": "GlobalFoundries Makes Headway on its $21B Japan-Funded Fab in Malta, New York in Latest Updates (Construction Review)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlFHaVdRYmJVZWNYalQ0SkhzcS1FekFHbmdpLVlnTm1qYnhWdlZnakZLazJLTWJTRjQ5ZnFNVzY3MEZrLU9QWmR6NUh5djlXWEd3QmFjSnA3akw5M0tvMGFTWVN1MHB4ZFJZMndtNm9USEMtODEtdk1HRUJNX0Ntbl9vcmdrZFRRNjVMSmM4bGNPRWZibWJ5ellzNkJiQWVLWWo4VE1QaktPSmZDQXhWcTBPTWRaWXZCXzd1ZGxjRk9QZVJUTWFWQ1h4RQ?oc=5",
    "changed": false,
    "auto": true,
-   "tag": "동향",
+   "tag": "투자·보조금",
    "ts": 1794902400000
   },
   {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-11-17",
-   "text": "GlobalFoundries Makes Headway on its $21B Japan-Funded Fab in Malta, New York in Latest Updates (Construction Review)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYlFHaVdRYmJVZWNYalQ0SkhzcS1FekFHbmdpLVlnTm1qYnhWdlZnakZLazJLTWJTRjQ5ZnFNVzY3MEZrLU9QWmR6NUh5djlXWEd3QmFjSnA3akw5M0tvMGFTWVN1MHB4ZFJZMndtNm9USEMtODEtdk1HRUJNX0Ntbl9vcmdrZFRRNjVMSmM4bGNPRWZibWJ5ellzNkJiQWVLWWo4VE1QaktPSmZDQXhWcTBPTWRaWXZCXzd1ZGxjRk9QZVJUTWFWQ1h4RQ?oc=5",
+   "text": "GlobalFoundries to test using humanoid robots at its semiconductor fabs - Albany Business Review (The Business Journals)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUE0MjlmS1NKNmVkTUJ0WG81NzJUa3l5aGhBNjhkNGM0bFVQRjZSU2RIdm11OHpJbHpEVl9FLTlpS2tSdVNocEJEd2NKNU5GM284cnZxcDRBQkFaYmc2ZDRtRVk4Q2FaU0d5ZnZjWGNmNjFBbzcxcGtQZzlLenBIdVY0a21nMmVkX3RqSmVmNWl0MlZXX29JUWhR?oc=5",
    "changed": false,
    "auto": true,
-   "tag": "투자·보조금",
+   "tag": "동향",
    "ts": 1794902400000
   },
   {
@@ -3375,15 +3375,15 @@
   ]
  },
  "fx": {
-  "v": 1318.853745,
-  "at": "2026-12-06 09:02 (KST) 갱신분",
+  "v": 1317.635207,
+  "at": "2026-12-07 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.7368326187133789,
+  "generationtime_ms": 0.6393194198608398,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3411,55 +3411,55 @@
     53,
     3,
     3,
-    51,
+    53,
     0,
-    1,
-    51
+    0,
+    3
    ],
    "temperature_2m_max": [
     75.8,
-    54.5,
-    62.4,
-    65.2,
-    69.3,
-    71.0,
-    77.7
+    55.9,
+    58.3,
+    64.0,
+    69.2,
+    70.6,
+    74.5
    ],
    "temperature_2m_min": [
+    52.7,
+    43.6,
+    38.0,
     50.3,
-    42.1,
-    36.5,
-    50.8,
-    45.7,
-    47.6,
-    52.3
+    45.6,
+    46.8,
+    52.7
    ],
    "precipitation_sum": [
     0.7,
     0.0,
     0.0,
-    0.5,
+    3.2,
     0.0,
     0.0,
-    0.3
+    0.0
    ],
    "wind_speed_10m_max": [
-    20.8,
-    16.8,
-    7.7,
-    8.4,
-    10.9,
-    18.7,
-    23.2
+    20.6,
+    17.8,
+    7.1,
+    7.9,
+    13.1,
+    19.8,
+    21.3
    ],
    "wind_direction_10m_dominant": [
-    315,
-    0,
-    53,
-    350,
-    336,
-    190,
-    183
+    312,
+    2,
+    36,
+    15,
+    335,
+    195,
+    181
    ]
   }
  },
