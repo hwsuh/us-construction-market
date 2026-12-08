@@ -1,74 +1,96 @@
 {
  "version": 1,
- "at": "2026-12-06 21:38",
+ "at": "2026-12-07 20:20",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
   {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-06",
-   "text": "TSMC Begins Work on Fifth Arizona Fab; Shares Down 4% (marketscreener.com)",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWtXUktvc0tOUm4xYlhtWmtlX3VpQ2xXUjhUQ2JvQXhKUTlqdkkzb2JzeXQ5VF8tSlo2WnljUUgwV3Bvbm5laHJkZDk3c0dQZjNlSzNWSVBMZENQNVBKeUtPTjZsaDRucDBLVUJqdzV1Q2ZyQnluOVNSQWE3cWRsbEUxYmYxeGpUd2hnd2gyNzdQZWhkcDREMGc1WTRJT0lsbWVBRzdidw?oc=5",
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-07",
+   "text": "테슬라·스페이스X 합병 불발, 반도체 '테라팹'은 유지 (kmjournal)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02NTMtMEstQlRaSFMyVm9BcEdiaVctUXd6V2FWMy15VlUyVUFnQ1dLdlFTS0wyN2J6NlQwWEhaTXFjVEVqTTdEX19Ra1dvZDgtanJvM3ZkaVVnMzcwRS1PNTVDMXBNNW1ZSUxN?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
-   "ts": 1796614096000
+   "ts": 1796691251000
   },
   {
    "company": "TSMC",
    "phase": "",
-   "date": "2026-12-06",
-   "text": "What TSMC's Arizona Expansion Means for America's Bid to Build a Complete Chip Ecosystem (天下雜誌)",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bG9aNWo2MExjV3R1VE55MmQyZ0drdWFHY2ptMVhBb0FoUC1NUm5kMTNIRnpkMUJpdTV6OFpzTlpIT0l0TnRqNVJpRE4xSW01YWxkVUljSG1FRE9GTklFSmdDemlaeU0?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796610105000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-06",
-   "text": "Apple, AMD, and Qualcomm Line Up for U.S.-Made Silicon as TSMC Starts Its Fifth Arizona Chip Plant (Android Headlines)",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEY1NkdWZHVzazVTallwNHRxUGpONU9OQUVMTXlyNjJFdTMtejVvT2dfZWpHd2drbXpJS25XR200cHRhLUEwYzVsOEctYldQTDc4VXVTenEwWm11dWdQM25BZWpvYzUyT0dYR2RvNy1yOU5WNGVJa0NzWHZfbG4tSWZSVjBwNG5jV1J1S0p2ekxodkd3OUUtcGljSQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796567984000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-06",
-   "text": "TSMC는 265억 달러 규모의 다섯 번째 애리조나 공장 건설에 착수했습니다. (GameGPU)",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUktLVdSNVRiMXdnOG5FeWI3RU05ZnB2NktKMnFDc2FfN25XRVdocy1MakI5QlRkZHBVbjBVaGVCUHY1T05rSHNLejVha2JpSDVPd0hOamRNc2xUeGZrVWU4bFlGNnpkY1NkaUMwcTdUdWFVRUtYWTJ1Q3Z3cXkzcUl6aW5WSWtPaWpHazJTNkdzZXd2M2Y3aHRkQ1Y3c2M1QzlPalRkLUFmNGZYaUFRTg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796550708000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-06",
-   "text": "TSMC has begun construction on its fifth $265 billion Arizona fab. (GameGPU)",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0Z5cTgyRjBoTlFrSVItV0h3SVJDYkNiWU1yM0gtT01NYmxzcUhXM293VDhDejNmd04weTI0Mk1KMGc5TDhiX2FOWk0xNlFvQk1oNC1XdVRuMG9aSnExYjJnUldRdlNDcWstVkxCLXJraUM5dTNUNjhDRkdOMklsNlhTVC1JcXYyU0k1aW9zMGZabTlZRFhmTGNhZTFXNUpzeXFrdnFEQTZHcXlDR1RlUw?oc=5",
+   "date": "2026-12-07",
+   "text": "TSMC adds another $100 billion to Arizona chip buildout, lifting US pledge to $365 billion (ValueWalk)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0S1ZtNElDelRUQWphUkdyV2VIVzI1N29KSzk5Y2F0ak9lSUd6VkpHcHlqNGpWd3RBampRM1VXSzBzc1BtakJPOTV5dVV1TDlfUWU4TTAyOGV4akxadkxpLThyUzNsN0JqNENQUjd3?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1796550708000
+   "ts": 1796681689000
   },
   {
    "company": "TSMC",
    "phase": "",
-   "date": "2026-12-06",
-   "text": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조 (전자신문)",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Zk1ZRDhPdVNMYUlrVGJfamtkaEJ6cEpsT1FDbWZ0aVpKZ2pxTUNfVjNaaHFvUVdlaW5KbXhPN2xYb2FUV2c5dDVFSEx5dw?oc=5",
+   "date": "2026-12-07",
+   "text": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab (Construction Dive)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXRfZ0NWMWJvQnJuYmNWRUNweHR5dVpoN1pCS21kMGNMT25USVRvbXJHRC04RzFBWVdtaHpsbVlNcU0wakx3Wk4zb2FyQ3BQZGdWZ1VIY080Nnh2VENkeHBGN1hqSVdENjhDOXdoanpQYmFMb25pTXNyTThnZ1NSbzhsV3FZc3JsV24yLU1ZVWlWdEtK?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796677976000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-07",
+   "text": "머스크, 스페이스X 의결권 80% 쥐고도 합병 소극적…168억 달러 테라팹 협력은 계속 (위키트리)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veDBRWTYxd215UnVoWU9ibXRWSG1tYkM4dE41dTJobXc3U3dQQW9iTm5YR2ZMVzJsczduNkROTUdXTFNVR2EyWnFlQUE5cEdxZUoyRGh3?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
-   "ts": 1796549378000
+   "ts": 1796668440000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-07",
+   "text": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout (Manufacturing Digital)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVJQY3V0dEhYSHRqMDJnSVdVUFVhVDl5WWRITW1SWHNoRlJRYkJkQ3B5WVZxNHJCV2tQdHdaWnVDM1A1aXhKczJSOHpNNUJ5REJxZWMxUWZaLXM1WGlxampzZWs5UG93VEtzaEt5NzZnVW94NW13WHdNdGJaOTdwNEJ0WlZGVFJyTy1fcTFiWWU4MWFyRklxcUo1NHl0Q09fMTVoMQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1796654544000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-07",
+   "text": "TSMC breaks ground on fifth Arizona fab, unveils South Campus (Evertiq)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdm9VZGxzVnFkVUpsWkR1Q2hpS3Q1bUxrOFY1NEdUWEtLbVFBRklxc0NHaGhkSHlSRElxVm5SSWNFd0lyQTRKLTZFcS1mZEdHUkU5TXdoMzFCckZBRlNDS01OQ3lBMUJQYWlhakRrUlU4S2ZqbkhBNGFENVR5RzRWbTBweUtlT3B1SVJERWFhZFZkLXI4a0xZYWpkYUc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796641200000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-07",
+   "text": "TSMC breaks ground on fifth Arizona fab (Mobile World Live)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHcxaDFPMWwyanB5NzM0VEV6Vk5fcjVKMmN1eGhhcFdseEpSWjFHak54UVpiQXJna0ZjdmR5Smx2bVcwNHFRdmxGMU1qQ3NlUjYzTDd2T0s1dkVDTUZ0YnN5aVJsa1VZd0NULUc4TVVLTC1mMW00cGxWaW1aNElMbUhXMUFHTU1Z?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796637226000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-07",
+   "text": "TSMC Breaks Ground on Fifth Arizona Fab, Unveils South Campus in North Phoenix (Real Estate Daily News)",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3RLa0lMSUpZQWdfLUZ2dlhGS1ZTeHZKV3E1ZlJiYi1oQjg4dXFUSUJmUmgzYXdncUltSzBUMVhwdzBoSlNkUHhVTFZ6eDNTeWxfelNCV1R1MUlINnNIUXhEd0twclF2WDJNUnA4d1VpejBHZ1VoempneEMyQXUxTmpOVGZ1UE9PdlJEYWd0Zm9wVWRyRnZWZUVMNWJwU1V3YW15WUJiVnpoUU9pRTlRZA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796629552000
   },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
@@ -112,7 +134,7 @@
    "changed": false,
    "auto": true,
    "tag": "동향",
-   "ts": 1796438616000
+   "ts": 1796438493000
   },
   {
    "company": "마이크론",
@@ -124,17 +146,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796425032000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-04",
-   "text": "Musk Calls Terafab “One of the Most Important Things for US National Security.” Intel Has Made the Same Pitch (TIKR.com)",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzM4SElGeGluYmJndWo3TmJTRS1UbzRyRzJsbGV0RktfSzlGdEg3aGVvTFVDaEtOV3NMSXNYM3J4aFFYOGhtdlRLbnRoeEpkYTFUeFpHVnNRcUczQmlTZUFBMTcyY1huSS1FVVAwWVJHM0pCMFBidnVJdGh6Y2JZeWh6bnZCQ2QwTS13dElGSlBFODF1ZEhXLTcwd1p5cU1Rek40SGptaEJJZElMLTVxM19JMHVHWE5EdjUwSW5fa1EwTmFKNHJ3SHpraHZnbVJ5?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796418000000
   },
   {
    "company": "SK하이닉스",
@@ -157,17 +168,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1796405400000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-04",
-   "text": "Elon Musk's Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI's Revenue Report Hits Chip Stocks (24/7 Wall St.)",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSHNmRkxFZFB5azgyM2p6dnhFSVFVQXRpYmVnZ013RHpDYmJnUXM2YUloR3UzVExOLTRlNjFTbDdGc1JNeV8wdHNPUFJPa3dMN3dZNkI2N2J1eGduS0VDZWdmTFEwSTBGYzFZaTlrSm41VkdaTzNKUTFQVlBTNHF2YjF6UVQzdVFHZV9hRkhmRTVCLUc5Sm5Xb2VwVnJtck1vb2RqZ0dnSy1WRWFKNGF0TFdTRmpBUTF6bjd3YTI3UEhDN01qWnNUWVM1ZWExM21DX2hzMUEtcV9keDVNWkYza1RSeXF4a3duYi15ZnZTSENONk5HWmVBQW11VlR2ZEhWbms4MHBVNmszZjNiSmdTLUZB?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1796403300000
   },
   {
    "company": "마이크론",
@@ -278,6 +278,17 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796194809000
+  },
+  {
+   "company": "인텔",
+   "phase": "Ohio One",
+   "date": "2026-11-30",
+   "text": "Leveraging Intel's Ohio campus, SK Hynix plans to build the first Korean-funded DRAM wafer fab in the United States. (Moomoo)",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXg3YmxtZC0wUGxFN0lKWko3S3pzYjZOZnRucHJJaXVtaWlTNzhqaDR0T0kwWFZrRXZZbDJpRFlwYnNENFhEajdVbFloai1waVlWT1ZLSGhuR2VrRkktTDgyT1o3WDZwejh3bWJMUXY5Y0tFeEQ3RUZ3ZlAwZFZhem80dk9pZkl2N3FlVDVyOHpIcXhZZ2otcFJnV244b2M?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796044620000
   },
   {
    "company": "인텔",
@@ -456,17 +467,6 @@
    "ts": 1793692800000
   },
   {
-   "company": "인텔",
-   "phase": "Ohio One",
-   "date": "2026-11-03",
-   "text": "SK하이닉스, 오하이오 인텔팹서 D램 생산도 검토…인디애나·뉴욕 잇는 ‘美 삼각축’ 구상 (서울경제)",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIY0VaYjlsYXlkb0ViTURmYVZXcXBSeExzTk5ERWNZWXYzajQ2RG4xNVh3R0JHU21ReHNZc0ZhRndSYmhMNDYzZFlyV2xGOGFERlHSAVNBVV95cUxPNXRHeG80MkptVkNKTGE0TG1tUUZFMnQ0SW82MnBRbnpTQ2lneUo1TVM3Mmt4N3NEcXhYOXFVREhrazJyajVJbEZ3RjhsSUdtQVdjVQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1793692800000
-  },
-  {
    "company": "마이크론",
    "phase": "ID1·ID2",
    "date": "2026-10-27",
@@ -479,9 +479,33 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-06",
+  "asof": "2026-12-07",
   "items": {
    "tf": [
+    {
+     "ts": 1796691251000,
+     "d": "12/8",
+     "tag": "동향",
+     "title": "테슬라·스페이스X 합병 불발, 반도체 '테라팹'은 유지",
+     "src": "kmjournal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02NTMtMEstQlRaSFMyVm9BcEdiaVctUXd6V2FWMy15VlUyVUFnQ1dLdlFTS0wyN2J6NlQwWEhaTXFjVEVqTTdEX19Ra1dvZDgtanJvM3ZkaVVnMzcwRS1PNTVDMXBNNW1ZSUxN?oc=5"
+    },
+    {
+     "ts": 1796677157000,
+     "d": "12/7",
+     "tag": "동향",
+     "title": "Elon Musk's Terafab in Texas: World's largest semiconductor plant",
+     "src": "https://latination.com/",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJYWpZaHBEYWxLVFEtR0JCbE51OW9PckZwWFZkLUg5Q2YtaFFqaWlFdjlZQVZsQVgtU0FsajRHbDRETHlmTVZKbHlSWHRobnRGTjVaMGRTcTJDbVZwNkFuckhkRnFFTlllcjlEODhORERtUm9zMWNNa3hQWWo?oc=5"
+    },
+    {
+     "ts": 1796668440000,
+     "d": "12/7",
+     "tag": "동향",
+     "title": "머스크, 스페이스X 의결권 80% 쥐고도 합병 소극적…168억 달러 테라팹 협력은 계속",
+     "src": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veDBRWTYxd215UnVoWU9ibXRWSG1tYkM4dE41dTJobXc3U3dQQW9iTm5YR2ZMVzJsczduNkROTUdXTFNVR2EyWnFlQUE5cEdxZUoyRGh3?oc=5"
+    },
     {
      "ts": 1796478493000,
      "d": "12/5",
@@ -505,30 +529,6 @@
      "title": "Musk Calls Terafab “One of the Most Important Things for US National Security.” Intel Has Made the Same Pitch",
      "src": "TIKR.com",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzM4SElGeGluYmJndWo3TmJTRS1UbzRyRzJsbGV0RktfSzlGdEg3aGVvTFVDaEtOV3NMSXNYM3J4aFFYOGhtdlRLbnRoeEpkYTFUeFpHVnNRcUczQmlTZUFBMTcyY1huSS1FVVAwWVJHM0pCMFBidnVJdGh6Y2JZeWh6bnZCQ2QwTS13dElGSlBFODF1ZEhXLTcwd1p5cU1Rek40SGptaEJJZElMLTVxM19JMHVHWE5EdjUwSW5fa1EwTmFKNHJ3SHpraHZnbVJ5?oc=5"
-    },
-    {
-     "ts": 1796363900000,
-     "d": "12/4",
-     "tag": "동향",
-     "title": "SpaceX Terafab permits: Grimes County review",
-     "src": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NcUFiQWFxU1hEaGxHdU0xSnRxVWxpcUJ0WmR1cXA1RmhtNTRtMThhanlzYi0ydXBlVUFJNktBR2lSSXUtODlOTHlmYnJDWG9rdE1KSnpTVWltZnlWRHpNTDBkYm1oTWJvM2pxd2RBc0dwMjhjNmtaQQ?oc=5"
-    },
-    {
-     "ts": 1796344064000,
-     "d": "12/4",
-     "tag": "동향",
-     "title": "Tesla says first test chip expected around June 2027, details Terafab timeline",
-     "src": "Drive Tesla Canada",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREQ3TGR1MnRMeEJkQ0dSU1E0aFl3bU5sTDVsSGRQd2hZWHlXS1AtUGd3RU5JY3ZwSEtZeEt5b2lJeFRDTXQ1eWloSzBvekZFcGpWTHFWbVh4a3VSMWNPTlg0LTdDTkhFb216WndXaGlGM0R4YlFfX2g5QWdZemhyTW1R?oc=5"
-    },
-    {
-     "ts": 1796343409000,
-     "d": "12/4",
-     "tag": "착공",
-     "title": "SpaceX TeraFab breaks ground in Grimes County as construction permits advance for major project",
-     "src": "KXXV",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0xXTnpqa3pwN2VyZmlicHY1ZHA4QllJbjVRZWtuSFpWQ0ZkV3lOMmJpV2dhaEhUYnZHT3lHM2FXdWd3RUYxdXpoaW1XVmxZYjJ3bTFDOXZxTmZ0Vi10Zjg2ck52UzI2anVfLWNMQy1zVm9Pb3IwRGM3aC1hYS05aGtsbjNrMWZiUXNfdlBOVzV0cWgyMnFIQVAxaVo1dmRvdHFPbndZVG1DUEtBX3BVZThPZjVkbURlVVJWUGFUT0J6Q0NxaFFHdElpbC1qNzhtNGZIT3hWSFh3TEhqYWpDSGFZcG5VakRRWkNwalpkZGJEbmN2UzlXZjFGZw?oc=5"
     }
    ],
    "rf": [
@@ -542,14 +542,6 @@
     }
    ],
    "ti": [
-    {
-     "ts": 1796342100000,
-     "d": "12/3",
-     "tag": "동향",
-     "title": "Jamestown Square in Sherman takes shape as new phases move forward",
-     "src": "KXII",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEVRcDBEa3dXUE02VFMzMURzWHdMTmtneXhhNDVVQWx4dXVGRkVlTC15aDY4X1RYdGhfWnlDcmhVMG1NUHluX3ZuZi1uVnhGVU1iNWp1d05zZU5vZVNjM0RLZndyNkZmd3Y1UnF4Y1N0RWdYOVo3YUIzakRWNnJfWDlFTDd2a3FPa0xkRzNzVGV1NG1vZ20xQg?oc=5"
-    },
     {
      "ts": 1796201302000,
      "d": "12/2",
@@ -589,6 +581,14 @@
      "title": "[News] TSMC Reportedly Eyes Potential US$45B Fab Expansion in Sherman, Texas, Raising Stakes for Samsung",
      "src": "TrendForce",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOHozWmpTNDZEQ1g2dWp6T3M2Wkt1Tk56cG1fRVE2cmhVVkk1emdBd1M0S1huQzJkNTlVRHlhbjZKdGNCMzZVUkV1anRsaDE4aGYxSms3MVVMOUtzV0U5LVozcUd6bDc4LW55NjA3WTgtUnVCTlpPM1FFRmNSQl9qSTROUmhmTEVaNFlnNWhmN2pFd3lpRUNiOWtiSmQ0WllSZnBvOFNYTWZXSjZHVDg2dTVKTXhINm5yRUt1Y1FucThGc3VnZWNMcnRtU3BaVG9qUnBfMl95RW5lQ1k?oc=5"
+    },
+    {
+     "ts": 1793606400000,
+     "d": "11/2",
+     "tag": "투자·보조금",
+     "title": "Sherman Seen for TSMC as Texas Papers Show $45B Two-Fab Plan",
+     "src": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlQtbF8wWkloYS1sVmxHeGxiZEZqYUpiem9iQ2lWMU96V2pnX2xLTHVidFJYVEwxbGkxclpsbnk1MHFuY3lNWDFad0RDd1d4eERBbmVoSnJCdlVtelFWbG1HNlpUYTJ1NE9UaDM2eGFjRDV4aXpPUFA3TFVsbVg0X1NIcFcxVVRlVlJuZk14aTE?oc=5"
     }
    ]
   }
@@ -3375,15 +3375,15 @@
   ]
  },
  "fx": {
-  "v": 1317.635207,
-  "at": "2026-12-07 09:02 (KST) 갱신분",
+  "v": 1312.794286,
+  "at": "2026-12-08 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.6393194198608398,
+  "generationtime_ms": 1.0635852813720703,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3399,69 +3399,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
    ],
    "weather_code": [
-    53,
     3,
+    51,
+    55,
+    0,
     3,
     53,
-    0,
-    0,
-    3
+    53
    ],
    "temperature_2m_max": [
-    75.8,
-    55.9,
-    58.3,
-    64.0,
-    69.2,
-    70.6,
-    74.5
+    55.3,
+    56.9,
+    62.5,
+    66.8,
+    68.4,
+    73.7,
+    66.3
    ],
    "temperature_2m_min": [
-    52.7,
-    43.6,
-    38.0,
-    50.3,
-    45.6,
-    46.8,
-    52.7
+    43.8,
+    39.4,
+    48.5,
+    47.2,
+    45.0,
+    56.2,
+    47.8
    ],
    "precipitation_sum": [
-    0.7,
+    0.0,
+    0.4,
+    1.5,
     0.0,
     0.0,
-    3.2,
-    0.0,
-    0.0,
-    0.0
+    2.1,
+    4.2
    ],
    "wind_speed_10m_max": [
-    20.6,
-    17.8,
-    7.1,
-    7.9,
-    13.1,
-    19.8,
-    21.3
+    16.7,
+    5.8,
+    9.4,
+    11.8,
+    17.7,
+    15.1,
+    16.8
    ],
    "wind_direction_10m_dominant": [
-    312,
-    2,
-    36,
-    15,
-    335,
-    195,
-    181
+    358,
+    49,
+    322,
+    351,
+    176,
+    182,
+    342
    ]
   }
  },
- "updates_asof": "2026-12-06"
+ "updates_asof": "2026-12-07"
 }
