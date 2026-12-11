@@ -1,9 +1,152 @@
 {
  "version": 1,
- "at": "2026-12-09 21:21",
+ "at": "2026-12-10 23:59",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-10",
+   "text": "Tesla and SpaceX's Terafab Chip Venture Sparks Talent War With Samsung, TSMC in Texas (BigGo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kaEp2aGdMOU96dW9GaE4wVV9vV1ZEUGhVN1ltM0d0N1g0dFluaGJIMnZvdmdQT0thV3RBeGR3bzBYc2c1ZVVyVmxZY1h3YThEb3kyaUs1NEY5OVVQYlc1LTlRdGR6blJQY0RaVWlEVF9qMTZFTHc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796958300000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-10",
+   "text": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks (TradingView)",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMTF5NnJPRU9MRUZ3QlJ0SFBxMG5FMDhFcjhGNmNhZTJTWE5falQ2RjFqTlVRVjBaaWRicmd4V3Jha3RpUlFWNXFNdmoxTzZuWFlsUjhzMGlGT3RfOU5Pd2NoMDZIaWNYMlN4ams0cjFESTV4cDVFS2tJYmxVMEJ3bmdyLURrd05TTFFmNUV1dG5FU21tSms2ajlrWXFuR0tVSWIwUXowVU9YOWpGTFlHTDMxZ1VWMVE0V0F2QVdMUzVTNjFUV3RXVTZsVXJpd21oQVFfY19CVFpDdWp4UnJCX214eTJKdjJnektNZXlEUzN6QUx1dGczUkpIcEo1V0llOWxKNzgwQ2RTZVVyQjBBWkMwYjNOYUI5Z1ZGYQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796957220000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-10",
+   "text": "Tesla TeraFab, TSMC Recruit Samsung Engineers in Texas (www.tokenpost.com)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXMWoxdkxsZXpQcTVfUmtmeHhfSkdBSjhvRU1xdHIxVDQ2X1hrb0FmOENFU3ZSUURqb05OZDZ0NHZQZ3ByTXMxYlloRVZidmxETURrZERfU2E?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796956080000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "삼성전자, 테슬라·TSMC와 테일러 인력 경쟁 (토큰포스트)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbUxuTDJKQ0tub1lZRkxJT2F4OU5GZlZKcTdLQUlMaDVCX1RoU2s0S3RGWlZETnVoUmNCNnpCRzY2aGtHdXc1YlVEUm9PekZWczVtWGJXT1PSAVhBVV95cUxOVW1MbkwySkNLbm9ZWUZMSU9heDlORmZWSnE3S0FJTGg1Ql9UaFNrNEt0RlpWRE51aFJjQjZ6Qkc2NmhrR3V3NWJVRFJvT3pGVnM1bVhiV09T?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "인력",
+   "ts": 1796948733000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-10",
+   "text": "테슬라가 도심에 짓는다는 AI 연구소, 테라팹 전초기지 되나 (데일리카)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42eklmMmNJeXBtd0JBTFNFLTl3c1RETm0wTTN6LVd4ZVBUU0dTWTFlbmR0V1hKMU5mTmwyWDFkTDIxNF9oWXR1VTUzOTFsNjIzdVR6QUczekpHUlpUWVRpZ1pDTEl4ODNoWXRZZlJQSENINlp5dXc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796948165000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-10",
+   "text": "Tesla’s TeraFab and TSMC court Samsung’s chip engineers in Texas (Crypto Briefing)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpUElTNjlJZ2pCS3RJT1hvcm5GQm9sLTZWSHBwTWM4dWQteDFFYWQtUUpKeXlETWFid05vSE80a3A5ZmdtYVdfSmk0a0lQY2FyZHVLc0J3NjlBd1FFdnQta0hkN25hU2FDQm9aRUM0UEdDc2VmOVhwbGRTcks?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796945569000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "TSMC Arizona’s Apple Silicon production hits 100 million milestone as fifth fab breaks ground (MacDailyNews)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY1hfS0ppRzVQOXpQc1pDeUtKbWtPdFRpSWpFbWZNWm5CeW5qbUl2OXl5UzhqUVczbTVuOXlBd0s3b0lMN3Q2eDlXU1JJbHZ1cENScHA5LV9yaFpSbEpOVW5lTFpqSm5BNDRnV1FpTWlzaF8zd3VrNUVpR1JKX242LS02MHJvZTJWVHVBbUUzUlhJVUxremJBeGNJN2xnQThuVmZzNUdSY3pFS0sxc2pvWXYyNy10NEJmalpqdUF3ZWFiei03Tkt5c9IBzgFBVV95cUxQeXJCRTZxTTlzOXV5Q19zWEd5aF9qTllPVTZ3T1JWMnpPeEpHbTlTY3VpQ0p4bEhBRS1OLTdNN1E4eEtjclI4VTNkRndXU2RSemFyNklJM2lnUjVlUWd3UmFKdC1wOTZzWnJXLUd6Y0VSY2hRZDdQSDFIbFRoMHRPOTFNX1NqN2lrZnVGa2dNOFF0VGJhQm5FdVhET3J3U000NFMwSVR2eUV6cXBMU1RVUUhhV29JamMwTkpvbW9hZG55aEMxNWlyVGJ4VnQtQQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1796918419000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-10",
+   "text": "SpaceX and Tesla Drop Merger Talks but Keep Starlink, Megapack and Terafab Ties (upday News)",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVU83bzRKOHhMcHJ6SU5xWkFjTWRFQkNXQTlJcEFCWUhmTmU1UWtvOC1FRld5ekhDSkRXc0FMSUg4QVBrVmVMZlhZb1hhLUFNN19iY2ZiQ1JjUlc0d3k2cTJsVEJiTmVfVUM4V3dWR2x6a3FUN0Z3LUs3Rm96U3dYS2NZNlA1cHRCLVJsaFJrdjVJWlFDbjEtbl81TVpxSlFQZ1kyVmdJd0NFMXpDWldwRA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796914517000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "Samsung’s Taylor Chip Plant Mass Production Delayed Until October 2027 (SammyGuru)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWm40LWdQUUdMaGlyOWpNYTVkMkhBalVMZGdyTzFTZ25oaTVmWGROaWxBTkxFOWtGclI5ZlltQnFzcDQ0SmVLYUY2T0Z2OFoxbE5DZF9ZcGFHU1ZyamNrN2h5cWxlaUtOc2FEYWYtdW51SThKZ2xvVlRsczY2TVRtNGhFSXktMzZfQmRSVWt3MmVZVDlzMVE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1796903010000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "Tesla, TSMC Poach Talent From Samsung's Taylor Fab; 2nm Mass Production at Risk (BigGo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZ0FvVmdJc05xM0tLYkVodlBxbU10VUxhR0hjV0YxNXVnTHF0STFhNE5zZmlLMjZHQjFCRUlROGNTb0htWWVOcGktQTVoc1l4UmZ6bWdUOUpwWEdzZXpBSTZzSnRpUVpYTWR4NDFFaTluQ0IxQmc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1796894760000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "테슬라·TSMC \"인력 빼오자\"… 삼성 테일러팹 2나노 양산 먹구름 (매일경제)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6ME13R3B3RDU2SzZCVk13MHZWTzZLQWU5ZDdDTlE2VnlCYzlaRmVHaUVGVHZPMlNMcmYyQnpEZHRVMGJ2MFZyd0VKVXhTX1JvczFaaW1R?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1796891902000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "Tesla, TSMC: “Let’s Poach Workers” ... Samsung’s Taylor Fab Faces a 2nm Mass-Production Crisis (매일경제)",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92a2NMa1ZTU2ZLOXBLcTVham9ObGxKTzNTX3ZhbjBycnpGd3BrNXF4Rm83VkhJZWRhekJ3bUJ2WVpsS3hUQk1fSVp0M01SdkFRNVZj?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1796891902000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-10",
+   "text": "삼성 테일러 반도체 공장 양산 또 연기되나…2027년 10월로 지연 전망 (케이벤치)",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBma0N6QklLR0FQc2FKLXpxTzFzTXgteXBvb0ltV01RcGhTQ2VVVHYtaExtN2pxTEUxUmdaeTJneVZNQzNUWW9CSQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1796888851000
+  },
   {
    "company": "TSMC",
    "phase": "",
@@ -27,28 +170,6 @@
    "ts": 1796826900000
   },
   {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-09",
-   "text": "테슬라-스페이스X 합병 불발에 '테라팹' 불확실성↑… 삼성·SK 반사 이익 기대 (더퍼블릭)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuSi01WUJwRWR3cm9nbmhSdnhoeDdGNjRlR2RqMGJMN3JmU1Z5NE5pZklQOV9rTm1WckxpRjRkcnQ3VmlCQmZxbUpLWHJMTV9RRFBjakRPMkxyX3J6Q29iYUNhMjdUOS1XdXRR0gFvQVVfeXFMT0pqREpxU1Bsb3BRU2NwZDNjc2tuRDhmMFdBZXFrSDl4RkhEZ25Wb3E2c3M4eGpaS1QyM1pCcGdzMWpZR3NXN3IySjhITlpmRE9MM1pQTFlleDZ0cGxEUVJmUE1JMjFqU1dhLUstVUhr?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796809939000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-08",
-   "text": "Terafab holds the key to Tesla, SpaceX's future after merger talks collapse (digitimes)",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ2RycTl1N3ZXQ2VPMHpTdlk2SWhtNW5Kd3BxMThENF9GVmZ5Vmd3bV8yN290MWM1am1paFB0NlRxaFdxeXJicWJpZ2VIUUNDeUtqR1RCR2t1cldCaS1fNDR5ejdSNnhVTkU5dnY2NVhtT0xLSnBqOVFqMF9NSnJTM0JUQmRqQXhoRHFBRmc2UFB2V2dseFE?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796790089000
-  },
-  {
    "company": "TSMC",
    "phase": "",
    "date": "2026-12-08",
@@ -58,17 +179,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796786839000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "Fab 1",
-   "date": "2026-12-08",
-   "text": "삼성전자, 미 테일러 1공장 양산 내년 10월로…보조금도 '변수' (IB토마토)",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsY0VPVktpdzJtNm1reDZIcTNHU1RfUGl3azlMYTZ6RGVScHZ0cFdRU3Y1ZlBpb2JCdzR5N1ZrR0d3eE1KN3BrSDN1SWwxck9MdUY0Z2RKcXBjQ2RTdWRWN3hXcHNwRVgxX2c?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "가동·양산",
-   "ts": 1796783736000
   },
   {
    "company": "TSMC",
@@ -82,17 +192,6 @@
    "ts": 1796764050000
   },
   {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-08",
-   "text": "Tesla Explores Intel Chipmaking Option Amid Potential TERAFAB Delays (Teslahubs)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3ZCX1Z1YmFlbW8tcVlQSW9xQUdWdklYLWZjR01zUWswNDZIcXNval9TWGM1S3J2d0I5NmFSMGJZNFEzTXBvUlF4eE1JOFphSlhIUGZWMDNKdHdvUEtDTXlQcEI5QzZoU09kZEMybGNOa2lBNlltZXA3cXhhSTJkcjFJbDBTdW54YWVUU3BRZ0lITEZHUUNYQmxhZDh2N1VpN3J3?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "일정 변경",
-   "ts": 1796763713000
-  },
-  {
    "company": "텍사스 인스트루먼트 (TI)",
    "phase": "LFAB 2",
    "date": "2026-12-08",
@@ -102,17 +201,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796760955000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-08",
-   "text": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late (Not a Tesla App)",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbkgydUwtcm1CSmNBTnpuWnNnUlZXMGt4NGVSSUlIUWR4WXVCTTZrQ09zUmpselhmYWU4VXd2ckFnU09uTmRjWV9ZVUMyN2VvdEZrUlhNZTdDbG1tVXNadWJvSGtsYVVLamN4enZJcERaUjlkWWs1VnBQX2diUFZTTWh0N3FjX0lMN243YnF6T0dpa1B2SDZHMjZ5WFJYZ1E0TzFiUmp1ZXFqaHUwODFXa2JvRQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796760060000
   },
   {
    "company": "TSMC",
@@ -135,50 +223,6 @@
    "auto": true,
    "tag": "착공",
    "ts": 1796749500000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-08",
-   "text": "Tesla’s Terafab Targets 71% of the Output of “Every Factory” TSMC Has Built. Here’s the Catch (TIKR.com)",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3lBSFNwQkc1MmpDc1dadjVOTDNuS1Y4RjdaZmVhYVNsUks0cG1hWnhaRi1DZlFCM1dQRVBhUGFwTmtLSWRVLVlUUk9zR2NKSnQ5enp6dnBnQ0QtR3dyc3kxT3lCc05WRnRoLTdNMGlYT1AtMGxpQ1lEeXJmaFVZaDh2UUM3S0dGb0dBc0xaSTVxSHF5cmFTQUlaYWotdVUzNHlXdTdqa21SMkFPcC05OVVpZERjWkU?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796746102000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-08",
-   "text": "Citi sees 77% upside in TSMC after Arizona milestone (TheStreet)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXg4WS1UZDNuTTJUcDh2eEdnT004MzFULXdJMWZIVWpWbFpwaXJRTnVMRWhnbWt4cnZwS19ON2pxZHExQUp5elBxMzhoa25sZEdBQXdBU01MWW1mTVV5WWQwbjNqWWY3WjRfdDJmby04SmdlaDlINTFLYzVmeFN3WWhBS3BTTTgxMEVIMHIxOEdrTXdFV3lwbXJn?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796745903000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-08",
-   "text": "Deal over! SpaceX-Tesla calls off merger plans; but Terafab still connects them (ET Now)",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd3dtcGhTMzN5Q2hiTW1iZmYtcWM0Y2hMQ0pSRnpPLTJxTTZWdnpsREZpQWVVdVhtRkNKcEZ0SEYtSnQwdWF4bGlwOTc1MXg5UUg3NHdhYmxyRDNNV1QtaDlEcmREUnRjTER3bWpCN1dTTDhXR051UkpjMlpkc0J3b2RhNzIxQ2lsUzlLbDVXY1NNbC1VblBjOFI5dWcxbXFPeWdxWHhiX25pRjdtU3lEdWtFZkxGWmZRcjByRFdHekExSHpsWGZiOW5ZMNIB0AFBVV95cUxOdWhReXRaRWZEU3RPZnpjRWQ3dXVJNG1wZXpyNGdJLXJaMTV4aE96SHBBdGNncWxBekJyOERJMnpSMXF6bmNVTUlpS1V5M2lQOXB6V1g1UE9fRkFYZDZXNmNmRmhOc0tJV1RjRWYtMXNNbE1SS2NqSThXak1OdHVWOXlVMHJtS3A4ZFdqdkNMakwzOTVyakhTSkVRd3Y2U1ZlRGdDdHBuc082X0ZSVERRZnZTYTUtOTYzNVdLb1FiX2tTODNQTHEzZXNKcEhob2s5?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796733599000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-08",
-   "text": "美 어플라이드, 삼성 테일러 신공장 코앞에 거점 확보…밀착 지원 전초기지 마련 (더구루)",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pSWFMX1B0VnRyR0JqbXFDMTJUWUxnVlZhaHVnbkZ6MzM0ZTRvTXVENUV4VkNxUXNHMVZURU1jT25LT3ZWTjdoT0N5cEgxWkpBdnU0MU5OMEtNWHRjUDRoZUtEWQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796714714000
   },
   {
    "company": "마이크론",
@@ -223,50 +267,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1796402100000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "Fab 1",
-   "date": "2026-12-03",
-   "text": "Samsung Taylor Fab 1 Set to Begin Operations by End of 2026 (www.tokenpost.com)",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3VEI0S2dqaXZMTEFYcmRUNktPQW11Vl9KSlB1dXMwV1FJY0taRWtzUUhDX0c0QVJJLTVaT1BBSTFfeWJCUEZJbWEwelA0R242SlpocTJ6YkQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "가동·양산",
-   "ts": 1796357400000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-03",
-   "text": "Samsung Ramps Taylor Texas Chip Plant (Wisevoter)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbm1LbDRkVzFpaU9KNUsybUNMZ0hBLU1QS1czVk95QW1PV0lhUjZVSm9MdmpCVWN0TGJqYmRDS3ZST3o2SlRndlRTQmE4SWdGZkRRbGV1aFhsTk43RzhaNV9wRnE2R09iY0hBU21jYWtYYWJZaTgwU3FGZFEtYXY5XzZmelFmc2hi?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796299832000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-02",
-   "text": "Samsung Foundry Tripped Up by Taylor Fab Depreciation; Break-Even Pushed to 2028 (BigGo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84WmkxRk9sX2luZkVBOTduLUNFcWN2cG5HcUNfck85MV9CYUNlSkZ5cGtPb2ZvWTVZd2l6MHNnZU9SMHl2ckN3NXl4TjJxbkU0N0VSZ1RxQnNOTTNJc3haODZMOVVBYVhrLVZjTTVvQjVESWw4Qmc?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796245500000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-02",
-   "text": "'완판' 테일러 팹, 감가상각 본격화…삼성 파운드리 흑자 2028년부터 (머니투데이)",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VURDaGFfeHZINzBxTzVpa1poUWliNkU2TUtpWTY1YTZVOVpTREJkTVE4aDZMeThOT2xBel9aTERfMV92SWlDR19qM1ZwSjlWOEF2ZW14QnlmYXdWZmxPcm9sMVE3cVR1UktFRNIBckFVX3lxTFBCQ280WTNSY19ONmxMY0tTY3JwaVN0endqM3lmeHd0bWhZdTRxeXhTOHh1dGtvNE1QY0c1X2VkdWJKbVNOX0NTVURpdEQwZkhkb1lwV3ZtSGprV1NmaVBWZjRna21qeUdhMFRTR1BhYkR0QQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796243400000
   },
   {
    "company": "SK하이닉스",
@@ -490,56 +490,56 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-09",
+  "asof": "2026-12-10",
   "items": {
    "tf": [
     {
-     "ts": 1796809939000,
-     "d": "12/9",
+     "ts": 1796957220000,
+     "d": "12/11",
      "tag": "동향",
-     "title": "테슬라-스페이스X 합병 불발에 '테라팹' 불확실성↑… 삼성·SK 반사 이익 기대",
-     "src": "더퍼블릭",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuSi01WUJwRWR3cm9nbmhSdnhoeDdGNjRlR2RqMGJMN3JmU1Z5NE5pZklQOV9rTm1WckxpRjRkcnQ3VmlCQmZxbUpLWHJMTV9RRFBjakRPMkxyX3J6Q29iYUNhMjdUOS1XdXRR0gFvQVVfeXFMT0pqREpxU1Bsb3BRU2NwZDNjc2tuRDhmMFdBZXFrSDl4RkhEZ25Wb3E2c3M4eGpaS1QyM1pCcGdzMWpZR3NXN3IySjhITlpmRE9MM1pQTFlleDZ0cGxEUVJmUE1JMjFqU1dhLUstVUhr?oc=5"
+     "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMTF5NnJPRU9MRUZ3QlJ0SFBxMG5FMDhFcjhGNmNhZTJTWE5falQ2RjFqTlVRVjBaaWRicmd4V3Jha3RpUlFWNXFNdmoxTzZuWFlsUjhzMGlGT3RfOU5Pd2NoMDZIaWNYMlN4ams0cjFESTV4cDVFS2tJYmxVMEJ3bmdyLURrd05TTFFmNUV1dG5FU21tSms2ajlrWXFuR0tVSWIwUXowVU9YOWpGTFlHTDMxZ1VWMVE0V0F2QVdMUzVTNjFUV3RXVTZsVXJpd21oQVFfY19CVFpDdWp4UnJCX214eTJKdjJnektNZXlEUzN6QUx1dGczUkpIcEo1V0llOWxKNzgwQ2RTZVVyQjBBWkMwYjNOYUI5Z1ZGYQ?oc=5"
     },
     {
-     "ts": 1796760060000,
-     "d": "12/8",
+     "ts": 1796948165000,
+     "d": "12/11",
      "tag": "동향",
-     "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
-     "src": "Not a Tesla App",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbkgydUwtcm1CSmNBTnpuWnNnUlZXMGt4NGVSSUlIUWR4WXVCTTZrQ09zUmpselhmYWU4VXd2ckFnU09uTmRjWV9ZVUMyN2VvdEZrUlhNZTdDbG1tVXNadWJvSGtsYVVLamN4enZJcERaUjlkWWs1VnBQX2diUFZTTWh0N3FjX0lMN243YnF6T0dpa1B2SDZHMjZ5WFJYZ1E0TzFiUmp1ZXFqaHUwODFXa2JvRQ?oc=5"
+     "title": "테슬라가 도심에 짓는다는 AI 연구소, 테라팹 전초기지 되나",
+     "src": "데일리카",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42eklmMmNJeXBtd0JBTFNFLTl3c1RETm0wTTN6LVd4ZVBUU0dTWTFlbmR0V1hKMU5mTmwyWDFkTDIxNF9oWXR1VTUzOTFsNjIzdVR6QUczekpHUlpUWVRpZ1pDTEl4ODNoWXRZZlJQSENINlp5dXc?oc=5"
     },
     {
-     "ts": 1796746102000,
-     "d": "12/8",
+     "ts": 1796945569000,
+     "d": "12/10",
      "tag": "동향",
-     "title": "Tesla’s Terafab Targets 71% of the Output of “Every Factory” TSMC Has Built. Here’s the Catch",
-     "src": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3lBSFNwQkc1MmpDc1dadjVOTDNuS1Y4RjdaZmVhYVNsUks0cG1hWnhaRi1DZlFCM1dQRVBhUGFwTmtLSWRVLVlUUk9zR2NKSnQ5enp6dnBnQ0QtR3dyc3kxT3lCc05WRnRoLTdNMGlYT1AtMGxpQ1lEeXJmaFVZaDh2UUM3S0dGb0dBc0xaSTVxSHF5cmFTQUlaYWotdVUzNHlXdTdqa21SMkFPcC05OVVpZERjWkU?oc=5"
+     "title": "Tesla’s TeraFab and TSMC court Samsung’s chip engineers in Texas",
+     "src": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpUElTNjlJZ2pCS3RJT1hvcm5GQm9sLTZWSHBwTWM4dWQteDFFYWQtUUpKeXlETWFid05vSE80a3A5ZmdtYVdfSmk0a0lQY2FyZHVLc0J3NjlBd1FFdnQta0hkN25hU2FDQm9aRUM0UEdDc2VmOVhwbGRTcks?oc=5"
     },
     {
-     "ts": 1796716800000,
-     "d": "12/8",
-     "tag": "동향",
-     "title": "Elon Musk's Terafab in Texas: World's largest semiconductor plant",
-     "src": "https://latination.com/",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJYWpZaHBEYWxLVFEtR0JCbE51OW9PckZwWFZkLUg5Q2YtaFFqaWlFdjlZQVZsQVgtU0FsajRHbDRETHlmTVZKbHlSWHRobnRGTjVaMGRTcTJDbVZwNkFuckhkRnFFTlllcjlEODhORERtUm9zMWNNa3hQWWo?oc=5"
+     "ts": 1796940905000,
+     "d": "12/10",
+     "tag": "투자·보조금",
+     "title": "Elon Musk’s $17B Terafab is bringing big changes to a rural Texas county",
+     "src": "Houston Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01aTG5RSWJLcjlVeko0bXdnVkczbUducnRFSG9hcURxQUlnS3loaUNJZjJWN096OVNlNXdDbHcwMjdpbi1DWENGVlNrcnNPVmt2NFF3QnRJblg2REdCZE16d0ZLNHBYdjdiYXVNZDYtOXBKUGQ3Rk5JcHU4dUVxNXlBQUh1Qnl5bExiZk5qaXBJNzN3UUpjVkJRdWpGMHBqMkNXbFdFQXBBY2tOLVJHM3JPa09yNF8t?oc=5"
     },
     {
-     "ts": 1796705131000,
-     "d": "12/8",
-     "tag": "동향",
-     "title": "테슬라·스페이스X 합병 무산…‘테라팹’ 불확실성에 삼성·SK 입지 커지나",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR21rMFU4SS1TNjlDYmx1cW1qVkRGcW1IcnQzSkVnU0EzYi16RHh6OFpDVEcyNHg5bHNUeFF6b01hX2tOLWQ2dlRESndXbnBucFk2OHlob3R3SHBGbGwyWk9kd25KZlNTbFMxYXhRNTQ4RlVGNDJyZG9hUy1zS1NucWIzTQ?oc=5"
+     "ts": 1796907180000,
+     "d": "12/10",
+     "tag": "투자·보조금",
+     "title": "SpaceX Builds Terafab Chip Plant in Grimes County, Texas, With $16.8 Billion First Phase",
+     "src": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZHFGbW9oV01WNkdXdGROcF8tNC1Nd0JPMUcyOEROMzJyampNLS1IeklpMXBxTUI1VjBmMVRsdUZqQmVlSFBZYWE5V1ZpczBQM05ydjBpSGd4QzRJM1A5WkFFM3ZxM3daMWY2WjF6MUdaNTAwdUhMR0V2NmxDSllKT01Wd1Nld3NxX0lnWQ?oc=5"
     },
     {
-     "ts": 1796691251000,
-     "d": "12/8",
-     "tag": "동향",
-     "title": "테슬라·스페이스X 합병 불발, 반도체 '테라팹'은 유지",
-     "src": "kmjournal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02NTMtMEstQlRaSFMyVm9BcEdiaVctUXd6V2FWMy15VlUyVUFnQ1dLdlFTS0wyN2J6NlQwWEhaTXFjVEVqTTdEX19Ra1dvZDgtanJvM3ZkaVVnMzcwRS1PNTVDMXBNNW1ZSUxN?oc=5"
+     "ts": 1796904698000,
+     "d": "12/10",
+     "tag": "투자·보조금",
+     "title": "They moved to Grimes County for quiet. Then Musk’s $17B Terafab came to town.",
+     "src": "Houston Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3BNM0x2aVJLaHRKblRZWFM0b1NMSXlJQTR5cWVDYm55bWQyaGNBbEJHS2ZoOUdZY1YwczZhSE15MTZWMzg2NHFGNllDYzF0WEwwU1NJQmlSOVZQQUNTVmh4cGM5WVFaZS1Tbko2aU5oRkxtbXhUNDRIenNpUmo0ajI5YXlGLVVJV3dVVDd0WkVuNmZuM1h6Nk9hUEJRM3ZUdTdaRm5XVnluSHBuNEE?oc=5"
     }
    ],
    "rf": [
@@ -562,12 +562,12 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVhLZUlsclJ0YU9paHVlMUFaR0pRQ3dIb3ZhRVpESTVTZ3BOTXYzX1NrZE11TDJ1WjZtZ0c0b1BoVm1hVnZqVVJtZ2o1V2RvT3ZnSzFfQXlBOEdFOFhlYUNDem14X2JvdzNYbnRCb3E5SEd0Mzd0TGd1RFpTd1lSWFhn?oc=5"
     },
     {
-     "ts": 1794038400000,
-     "d": "11/7",
+     "ts": 1794297600000,
+     "d": "11/10",
      "tag": "동향",
-     "title": "Carol Sue Jones Morris Obituary (1947 - 2026) - Sherman, TX - The Herald Democrat",
-     "src": "Legacy obituary",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYV92UGg1aERYMjh2dWFHX3QtTDc4QUp2TmNoN3phMUsyVE9xdjJCXzQxMy1hUHJLN2cwb3ZpMnNHdklpaXBMT1I2RG12ZmlOZ2pJd3EyV2Y0VkkyQUttR0xxeTVVVGREMkFYZjFkdHNLSXFoS2RLWmstWHpQbFhOdjFUWTNCVVVmUm0zN3hCUjZYQi13ZWNVZVN5eTRtaEhZYkE?oc=5"
+     "title": "Carol Sue Morris Obituary (2026) - Sherman, TX - Dannel Funeral Home",
+     "src": "Legacy | Obituary",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHdvVEU5cmZGejNzcGc4M0w3WjY3QVdiWFlWek5FMjl6NFhPRVdTVjY2bnpMZzVwczhnS21IT2xJX0tKXzdodWhULVVzSG4wbTVYd20teWlreExHUEYtZUxOZnBscmlXOVhva1ZWZDcwUEt0SHU0eVY5cEhpNms0Mg?oc=5"
     },
     {
      "ts": 1793952000000,
@@ -576,14 +576,6 @@
      "title": "Salsa Tex-Mex announced for Sherman as more restaurants come, starting with Bubba’s 33",
      "src": "KXII",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGFQRG1zbms3aGUxclpjMFJjNDVxWHMwVXo2OTF6NXFQZzZRU3FPbkV1MFdCTjI4ME56YlpXRmptdWlrc211TTR6Y2Z3blo2R2FwUHdGdTNvTUJfa3FOb2duakNxaU5JaHNscEpNUTZTTUVlbmE5Smgyc2wwcTAyc2FPbXh4TTFXQk5MQVNsdXFtWFB6a3lrQ3Y3cGlYQ0RwVEc1OFdLUGZ5S0FaYjRv0gHDAUFVX3lxTE9aSEFOVzFXSUR4Z0RVa3I5R0lmeDlLTEJfVEZVTXlxbXJVZjd5dDZjTGxCeDVNaE1RaTQweVJFVElHRXpCSFotVE5OSzVFb0pkUG9xRW5URXp5a3ZwNWhFVmluV0VfeGFLcURYcDZlcU5nUXc2dlNVSmNtWE9vZlFaNWY4N18zREdSSHBhMmR0RDJVWnNtYV9uRFNrS0t4UDgydEJHYW1ob2dXcG51M3k3aktSUVoyeGM3RzdmU2lxc1RaTQ?oc=5"
-    },
-    {
-     "ts": 1793865600000,
-     "d": "11/5",
-     "tag": "동향",
-     "title": "Debra Lynn Brownlow DeHorney Obituary | Cravens Funeral Home | Sherman, TX",
-     "src": "Tribute Archive",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tNzJxVlY2ZUttYkxkS0phMmdQTGZTZHNLRVJfcUtnWm15Skw3RTlvTmFzajhqa1hYeU9QZkpyR2VyQUVBanpIQzlnaVQyT0FkZ2lWZ1NkSUZwWXh4enF1NzYtR0I2WG92TGtORkU5djYwNl82aTZJNWRPNTF2eEU?oc=5"
     },
     {
      "ts": 1793606400000,
@@ -600,6 +592,14 @@
      "title": "Sherman Seen for TSMC as Texas Papers Show $45B Two-Fab Plan",
      "src": "FourWeekMBA",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlQtbF8wWkloYS1sVmxHeGxiZEZqYUpiem9iQ2lWMU96V2pnX2xLTHVidFJYVEwxbGkxclpsbnk1MHFuY3lNWDFad0RDd1d4eERBbmVoSnJCdlVtelFWbG1HNlpUYTJ1NE9UaDM2eGFjRDV4aXpPUFA3TFVsbVg0X1NIcFcxVVRlVlJuZk14aTE?oc=5"
+    },
+    {
+     "ts": 1793343600000,
+     "d": "10/30",
+     "tag": "투자·보조금",
+     "title": "TSMC’s eyes Sherman for $45B Texas expansion, potentially adding to North Texas semiconductor hub",
+     "src": "The Real Deal",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDNZdVY4QXNUZy1faHBucmhpN1BJZDBpek1WOElOS3hWM090ODEySDdHZ0JWRTVZUHhpWjNYX1NYTHoyUUVPTzZXdWdnSURjanZsX3JwU2E4UHNjLVhUREtSRnNtM0Y3VE1rSm0xWVAzR01Gdk1JdUdVREFWVXFQc0FmVWNlOWVWdThldTJzS3F6NzhGN2ZhWQ?oc=5"
     }
    ]
   }
@@ -1067,6 +1067,11 @@
     "ym": "2026-10",
     "v": 337.476,
     "pre": false
+   },
+   {
+    "ym": "2026-11",
+    "v": 337.196,
+    "pre": false
    }
   ],
   "CUUR0000SA0": [
@@ -1293,6 +1298,11 @@
    {
     "ym": "2026-10",
     "v": 337.511,
+    "pre": false
+   },
+   {
+    "ym": "2026-11",
+    "v": 336.04,
     "pre": false
    }
   ],
@@ -3386,15 +3396,15 @@
   ]
  },
  "fx": {
-  "v": 1319.26408,
-  "at": "2026-12-10 09:02 (KST) 갱신분",
+  "v": 1325.549175,
+  "at": "2026-12-11 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.1769533157348633,
+  "generationtime_ms": 0.42700767517089844,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3410,69 +3420,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "weather_code": [
+    0,
+    3,
+    51,
+    51,
     3,
     0,
-    51,
-    51,
-    51,
-    3,
-    0
+    3
    ],
    "temperature_2m_max": [
-    66.3,
-    65.7,
-    68.1,
-    77.9,
-    61.4,
-    55.2,
-    63.9
+    67.5,
+    66.4,
+    75.2,
+    68.8,
+    55.9,
+    64.6,
+    72.7
    ],
    "temperature_2m_min": [
-    44.8,
-    43.0,
-    38.8,
-    55.8,
-    41.5,
-    38.6,
-    40.5
+    41.9,
+    36.5,
+    55.9,
+    49.1,
+    40.4,
+    39.7,
+    43.8
    ],
    "precipitation_sum": [
     0.0,
     0.0,
-    0.1,
+    0.2,
     0.4,
-    0.9,
+    0.0,
     0.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    6.2,
-    15.5,
-    17.0,
-    18.9,
-    22.3,
-    25.9,
-    9.0
+    14.0,
+    17.5,
+    23.7,
+    17.9,
+    16.7,
+    12.7,
+    18.1
    ],
    "wind_direction_10m_dominant": [
-    281,
-    338,
-    185,
-    196,
-    350,
-    326,
-    223
+    337,
+    186,
+    200,
+    354,
+    354,
+    204,
+    190
    ]
   }
  },
- "updates_asof": "2026-12-09"
+ "updates_asof": "2026-12-10"
 }
