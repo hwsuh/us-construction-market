@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-15 04:10",
+ "at": "2026-12-16 00:00",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-15",
+   "text": "Bunny Suits and Billion-Dollar Chips: Our Tour of Samsung's Taylor Fab (KEYE)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0sxSGt3aURRRkJXR0VBRnJCWXFsTGV4eVQ2Q1VWSjJPcjF3a2RNZmlWVVExdXBJTDg4c0dZeGY0UzFmTDZxSDllVC1zU3hhVU1VSzJOMHg1RDZmNWR2b3RTcUx3LVktT2xkQnUzeTNqRGFIYl9IMWp0OEM1VklsTVhneXVtLVJudkRGYkdVSFJ0VFpLbWxmeWV6dzJRdW5fVXBz?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797393717000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-15",
+   "text": "TSMC, 애리조나 사막에 세우는 첨단 반도체 클러스터의 명과 암 (글로벌이코노믹)",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1BTa1lvcVdRX2VZRF9OMnR6ZG0tVkdraF85eENHbVJrcmxwQVhBLWt4RExiaTR2OEg3TmhRbVRSSmY3UGR6N0pVSDdCbk54c1VzY3QyaF81X1diNXVkMW5PM3phZ2ExYk9RaHhacDBUWVZuR0pzNVF3Z1dRZ0RvaHhB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797370500000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-15",
+   "text": "Tesla & SpaceX Terafab: $16.8B–$25B Texas AI Chip Foundry, Intel Backup Plan & TSLA Stock Impact (theoptimist.news)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797362628000
+  },
   {
    "company": "TSMC",
    "phase": "",
@@ -91,17 +124,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797132653000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-12",
-   "text": "Tesla Poaches Samsung's 2nm Engineers With $200,000 Salaries, Putting Taylor Plant's Mass-Production Timeline Under Pressure (BigGo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRc2x4UWhhVnBpa080M0Nlc01GQjloaVg4dVZldGk0ZlJIR2taRldTOUgxTXpVYVhKWk5CUUM5VkdsdFk5Y1RCS19MVkZhTURYTHlBaUsyLUxPSHhyZ0o1ZXFGM1hYQmI0bnNmSFZJR0VBMGtaUWc?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797126900000
   },
   {
    "company": "TSMC",
@@ -196,22 +218,11 @@
    "phase": "Phase 1",
    "date": "2026-12-10",
    "text": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks (TradingView)",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbE91M0dzWXlFOHhXT1pZLTNnOWI0NE41NW14dFJpcXdrNmhoMzBCbFlZd2pFajlhcV9YNUIweUVGVzNidThObmducjU0TlN2Sk1INlA1MjhremVIUmMxM2JNSFJ1QXRoYkRDQzBTSFZ6Nm1weGptczduak84YVFOQzJkNTBybGNES2U1MkN6eVE5WEVxSUQ1LVZfbFJrRkZTYTk5TGtSSTF0X2Y0VC1qeUxRVG1fUDVCeEpHeVZkZ2tFR0tDVlZTRG5aVncwZnZsa25sNEstMTdwZXZBQnlZbUhvSktaOGhzNm04LUV6NC05MEpRWjR3YkFKN0ljMVFLaWhnc2Y4b09QSzVyY3dINmpLSGFjTTRVTjkw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMTF5NnJPRU9MRUZ3QlJ0SFBxMG5FMDhFcjhGNmNhZTJTWE5falQ2RjFqTlVRVjBaaWRicmd4V3Jha3RpUlFWNXFNdmoxTzZuWFlsUjhzMGlGT3RfOU5Pd2NoMDZIaWNYMlN4ams0cjFESTV4cDVFS2tJYmxVMEJ3bmdyLURrd05TTFFmNUV1dG5FU21tSms2ajlrWXFuR0tVSWIwUXowVU9YOWpGTFlHTDMxZ1VWMVE0V0F2QVdMUzVTNjFUV3RXVTZsVXJpd21oQVFfY19CVFpDdWp4UnJCX214eTJKdjJnektNZXlEUzN6QUx1dGczUkpIcEo1V0llOWxKNzgwQ2RTZVVyQjBBWkMwYjNOYUI5Z1ZGYQ?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
-   "ts": 1796957224000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-10",
-   "text": "Tesla TeraFab, TSMC Recruit Samsung Engineers in Texas (www.tokenpost.com)",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXMWoxdkxsZXpQcTVfUmtmeHhfSkdBSjhvRU1xdHIxVDQ2X1hrb0FmOENFU3ZSUURqb05OZDZ0NHZQZ3ByTXMxYlloRVZidmxETURrZERfU2E?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796956080000
+   "ts": 1796957220000
   },
   {
    "company": "TSMC",
@@ -223,17 +234,6 @@
    "auto": true,
    "tag": "착공",
    "ts": 1796918419000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-09",
-   "text": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn (Cleanroom Technology)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "착공",
-   "ts": 1796835208000
   },
   {
    "company": "SK하이닉스",
@@ -512,56 +512,48 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-15",
+  "asof": "2026-12-16",
   "items": {
    "tf": [
     {
-     "ts": 1797289620000,
-     "d": "12/14",
+     "ts": 1794729600000,
+     "d": "11/15",
      "tag": "동향",
-     "title": "What to know about Terafab, expected to become the world's largest building",
-     "src": "Bryan College Station Eagle",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NTSWZrNE1pMnQ1SjNRUzFjM21iNzU4QlVCc3doZzdocjlTa1B3WGtadER2X1dfZUZ4YkJfWmdUNC1qaTU4dF9wMzZvakx4bmp6VkJ0MmU3WHRTbmJ0b2V3dTVMVkZpcjZob3hsN0I4cngwOVF2cXhveUNBekxFWlB3T3lwRzFCb3NPQ25SWjI0M2xMaE5JSUFMdHBqV0ln?oc=5"
+     "title": "Musk’s Terafab Rises as Jensen Huang Exit Sparks NVIDIA Backlash",
+     "src": "사이언스모니터",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBRS05cmpCVldqMnpBQXFQZWU0bTJiZW9WbTM3VTMtOTZqSmlEMEN0Z1EzSW04TGtGckNxQWd4QnNaQmVNLThNRlpRZlpORlBkZG9rSnNHNnZiZTVzMWZMeThDdFFDV0pYeHVwYTY4dUkwZUlCMXc?oc=5"
     },
     {
-     "ts": 1797281009000,
-     "d": "12/14",
+     "ts": 1794643200000,
+     "d": "11/14",
+     "tag": "착공",
+     "title": "테라팹 착공·젠슨 황 사임 후폭풍…엔비디아 집단 이직 서한 조작 논란",
+     "src": "사이언스모니터",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWhVSHhqdUl0MnpIR3czV0JRN1lMNkFmdG5WZkhLSmFqRWU0M1Z1YXBUYmJUTjJ4OWExc1F6S0xRbTRMMlZVLVBjSnkxelJiS3c4Rl9kZTJUZklMdWY1RmZ6UU9LOUdxdDhZRWhMUmZvRVlTemtXYzNVcnktX3AtZWp1OGtfMFM4cDFjdVExZGFlZE0wTVZDbkZMMVhrcDQ?oc=5"
+    },
+    {
+     "ts": 1794384000000,
+     "d": "11/11",
      "tag": "동향",
-     "title": "Musk’s Terafab Targets Internal Chip Supply With 2028 Production Goal",
-     "src": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WG50UkZ3VFNGRGZuRHlVdHFKcHhWSTlBZ0dDQVhWMjZUcVVNWXMzYWN2NEVjZXRlcmJTbHlqNkp3eUloZk1wQi1SYWRISWtQTW94d2ZHeXpyd0E?oc=5"
+     "title": "[핫이슈] 머스크 테라팹, 메모리 월 70만장 정조준…삼성 D램 전체 캐파와 맞먹는다",
+     "src": "https://www.the-today.com/",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MUnU4dGNpZFNFY0s0eXJLRXVXQlZWeHdYYmtjdVp1U1YtYzRaLWlaemdvLVNtOWRMVFNaMC1IaHZ4YnE2UlNtVFdyQktINE1PU3ZDX2NCcXQ5ZWdYVVZFWUh0VWE1UjJDUjd3?oc=5"
     },
     {
-     "ts": 1797269763000,
-     "d": "12/14",
-     "tag": "투자·보조금",
-     "title": "Texas Chip War: TSMC and TeraFab Poach Samsung Engineers with $200K Offers",
-     "src": "hi-Tech.ua",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemxaNUZRWFozcHVpbkRwMjR6WjF2dnlqLW9lQ1lnT3Y1SDVPMVZqdU01Uk4xdHlTNDNCQldPTDhHeXJZcnc5Q1N1QnJVT3U1dGt1Rm9KSUVxd0F1RFlqZzVEeFp5MjBMNFJJRWxUZXBMRjM3ZFlKZ0tZQTR3QXVSOE1Sbmp2UlZ4SHF2Sm5fSTJlT3F2S21FZUxlWQ?oc=5"
-    },
-    {
-     "ts": 1797073500000,
-     "d": "12/12",
-     "tag": "가동·양산",
-     "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations — $200,000 pay offers and stock options threaten Taylor fab's 2027 2nm ramp",
-     "src": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXlYY2NDVkFUNC1ZUzh5NTZXTzQ0STdqTWNjMnV5cDNsSVhfeWJmNWVfVTAtRVJ2NzJaclpjVDBHR1JIM3VLVFU2bFVZd0hDNERMa0tsaEZiRjFCYnRjdjBqSi1wdkV2ekkxNTBfOFRKVkxZMHhRYkVGQmYyRDZ1d2lYZTkwNVFuYktvNVFWRG9FTHc?oc=5"
-    },
-    {
-     "ts": 1796984105000,
-     "d": "12/11",
-     "tag": "투자·보조금",
-     "title": "They moved to Grimes County for quiet. Then Musk’s $17B Terafab came to town.",
-     "src": "Houston Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3BNM0x2aVJLaHRKblRZWFM0b1NMSXlJQTR5cWVDYm55bWQyaGNBbEJHS2ZoOUdZY1YwczZhSE15MTZWMzg2NHFGNllDYzF0WEwwU1NJQmlSOVZQQUNTVmh4cGM5WVFaZS1Tbko2aU5oRkxtbXhUNDRIenNpUmo0ajI5YXlGLVVJV3dVVDd0WkVuNmZuM1h6Nk9hUEJRM3ZUdTdaRm5XVnluSHBuNEE?oc=5"
-    },
-    {
-     "ts": 1796958300000,
-     "d": "12/11",
+     "ts": 1794297600000,
+     "d": "11/10",
      "tag": "동향",
-     "title": "Tesla and SpaceX's Terafab Chip Venture Sparks Talent War With Samsung, TSMC in Texas",
-     "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kaEp2aGdMOU96dW9GaE4wVV9vV1ZEUGhVN1ltM0d0N1g0dFluaGJIMnZvdmdQT0thV3RBeGR3bzBYc2c1ZVVyVmxZY1h3YThEb3kyaUs1NEY5OVVQYlc1LTlRdGR6blJQY0RaVWlEVF9qMTZFTHc?oc=5"
+     "title": "일론 머스크의 반도체 ‘테라팹’, RAM 가격 잡을 구원투수 될까",
+     "src": "아이러브PC방",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfd25tQTNfMXhzY29xa0NULUx4MXE3ODlPSkJoUHFzUFBSeEx0MkpHUWEtOUhESXRQNHl0Q0FBS3M2SExSOXFUenFqLV91S1FDYndhd1dOMkwzZU9xbFY2U2pHX3FGRUtfNi0zU1UtUQ?oc=5"
+    },
+    {
+     "ts": 1794211200000,
+     "d": "11/9",
+     "tag": "동향",
+     "title": "테슬라·스페이스X ‘테라팹' 건설 본격화⋯삼성ㆍSK하이닉스 영향은",
+     "src": "엠투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aVHQzQ2x6aG1TeVNjSTc1Uk9OYWhZLUlDUWdQWno1WmwyVHBsUVZMdTczM2psQmVzX05xRUpfTy1zOHp4M0h2Y1hmczFldUZTVTBURFd4VWNOOXFEcU0ydHZKRUJzYk5wbW5oWW14Zw?oc=5"
     }
    ],
    "rf": [
@@ -2005,22 +1997,27 @@
    },
    {
     "ym": "2026-07",
-    "v": 166.692,
-    "pre": true
+    "v": 166.673,
+    "pre": false
    },
    {
     "ym": "2026-08",
-    "v": 169.433,
+    "v": 169.448,
     "pre": true
    },
    {
     "ym": "2026-09",
-    "v": 173.979,
+    "v": 173.983,
     "pre": true
    },
    {
     "ym": "2026-10",
-    "v": 175.212,
+    "v": 174.478,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 173.296,
     "pre": true
    }
   ],
@@ -2238,7 +2235,7 @@
    {
     "ym": "2026-07",
     "v": 374.679,
-    "pre": true
+    "pre": false
    },
    {
     "ym": "2026-08",
@@ -2247,12 +2244,17 @@
    },
    {
     "ym": "2026-09",
-    "v": 389.05,
+    "v": 389.074,
     "pre": true
    },
    {
     "ym": "2026-10",
-    "v": 399.645,
+    "v": 398.942,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 404.979,
     "pre": true
    }
   ],
@@ -2470,7 +2472,7 @@
    {
     "ym": "2026-07",
     "v": 418.922,
-    "pre": true
+    "pre": false
    },
    {
     "ym": "2026-08",
@@ -2485,6 +2487,11 @@
    {
     "ym": "2026-10",
     "v": 442.766,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 440.601,
     "pre": true
    }
   ],
@@ -2702,7 +2709,7 @@
    {
     "ym": "2026-07",
     "v": 258.624,
-    "pre": true
+    "pre": false
    },
    {
     "ym": "2026-08",
@@ -2716,7 +2723,12 @@
    },
    {
     "ym": "2026-10",
-    "v": 248.266,
+    "v": 247.33,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 243.244,
     "pre": true
    }
   ],
@@ -2934,7 +2946,7 @@
    {
     "ym": "2026-07",
     "v": 394.942,
-    "pre": true
+    "pre": false
    },
    {
     "ym": "2026-08",
@@ -2943,12 +2955,17 @@
    },
    {
     "ym": "2026-09",
-    "v": 395.309,
+    "v": 395.392,
     "pre": true
    },
    {
     "ym": "2026-10",
-    "v": 394.843,
+    "v": 394.188,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 397.341,
     "pre": true
    }
   ],
@@ -3166,7 +3183,7 @@
    {
     "ym": "2026-07",
     "v": 264.781,
-    "pre": true
+    "pre": false
    },
    {
     "ym": "2026-08",
@@ -3175,12 +3192,17 @@
    },
    {
     "ym": "2026-09",
-    "v": 277.684,
+    "v": 277.568,
     "pre": true
    },
    {
     "ym": "2026-10",
-    "v": 278.289,
+    "v": 279.976,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 279.994,
     "pre": true
    }
   ],
@@ -3398,35 +3420,40 @@
    {
     "ym": "2026-07",
     "v": 134.799,
-    "pre": true
+    "pre": false
    },
    {
     "ym": "2026-08",
-    "v": 135.412,
+    "v": 135.059,
     "pre": true
    },
    {
     "ym": "2026-09",
-    "v": 135.213,
+    "v": 134.979,
     "pre": true
    },
    {
     "ym": "2026-10",
-    "v": 136.136,
+    "v": 135.328,
+    "pre": true
+   },
+   {
+    "ym": "2026-11",
+    "v": 135.644,
     "pre": true
    }
   ]
  },
  "fx": {
-  "v": 1324.770718,
-  "at": "2026-12-15 09:02 (KST) 갱신분",
+  "v": 1340.713379,
+  "at": "2026-12-16 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.40519237518310547,
+  "generationtime_ms": 1.0324716567993164,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3442,40 +3469,40 @@
   },
   "daily": {
    "time": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "weather_code": [
     0,
-    0,
     3,
     3,
+    3,
     0,
-    0,
-    0
+    3,
+    51
    ],
    "temperature_2m_max": [
-    57.7,
-    67.1,
-    60.3,
-    61.7,
-    63.8,
-    69.7,
-    72.0
+    66.3,
+    57.6,
+    60.7,
+    58.9,
+    64.8,
+    68.4,
+    75.5
    ],
    "temperature_2m_min": [
-    34.8,
-    35.7,
-    41.7,
-    45.2,
-    41.4,
-    44.2,
-    46.4
+    32.5,
+    38.9,
+    43.4,
+    38.1,
+    39.2,
+    44.0,
+    56.0
    ],
    "precipitation_sum": [
     0.0,
@@ -3484,27 +3511,27 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.6
    ],
    "wind_speed_10m_max": [
-    12.1,
-    18.7,
-    9.7,
-    11.8,
-    8.7,
+    21.4,
+    14.3,
+    12.2,
+    11.6,
     12.4,
-    17.3
+    16.4,
+    17.5
    ],
    "wind_direction_10m_dominant": [
-    288,
-    224,
-    23,
-    207,
-    3,
+    216,
+    357,
     199,
-    191
+    348,
+    186,
+    182,
+    169
    ]
   }
  },
- "updates_asof": "2026-12-14"
+ "updates_asof": "2026-12-15"
 }
