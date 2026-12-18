@@ -1,6 +1,6 @@
 {
  "version": 1,
- "at": "2026-12-17 11:58",
+ "at": "2026-12-17 19:33",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
@@ -8,45 +8,78 @@
    "company": "마이크론",
    "phase": "NY 메가팹",
    "date": "2026-12-17",
-   "text": "Micron Doubles Down on New York: Governor Hochul Announces Micron to Establish $25 Billion Semiconductor Advanced Packaging Facility in Oneida County, Further Solidifying New York as the Chip Capital of the Nation | Empire State Development (Empire State Development (.gov))",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWVNqaGJ1Z2RNY1V5ZFJvNTByTFpfRC01TFhnWXZrQlRLeGFnaXFEOEZGT1lhY1VTUVIzTnJPM0NGbWk0LWpJY3hNQl9BX1I2bGV5ZXA3MzI3aTdLZDNHTWdCMVV6a0p2VUN3dkNYS0VqN0k5VzFwREJnT1prOUpzMGtpbktkWDR4WWFaUnlMN2VRZ2VvNmZyM2o1ejNfdjRlSlYzSXdGekg3QmRYVmRnYV9R?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797519647000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "Micron to invest $25B in Marcy, New York for high-bandwidth memory site (TradingView)",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOU5SWm56dnRFbFVkWThzRXdDVDA2cEpyZFBzQmpJemEzM1RLaFVWNGFtekJiZDJTVF9xRVhsTXNTN1ZydlQtTjh5M0ZLdVhrQkdyQS1tZmRXUGZ2TmRZRTNCZ2Q1Nnd2bmZCSG5qYzVOWExib2NzY1hoNzdhSXF3RksyUnhieHB3emFQMjRsZ1VlTEl5eDRYdW5iMzR1R1dWUm1vVWdsSUpVbWRhN1VEZ28wRHU0UXRuSE1OQzdtSUhfQTNHdVhTenkzS3E?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797518784000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론, 뉴욕주에 250억달러 들여 HBM 첨단 패키징 공장 짓는다 (이코노미블록)",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwS1FGX0NfbHdIcW8wV1ZETHh1cDdnSkJNNFpHQ3lXYjg4M0Jqb21aRDdjeEF1QURNb21ZYnlYLWtDaUg2MnFjUkxSNjU?oc=5",
+   "text": "마이크론 매출 366% 증가 … 뉴욕에 패키징 공장 신설 (세이프머니)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfRDY4X2k5X21FX2hJOWJOUkR5Y1FEenBiekc5X0IyVUNDTXNWUGd3OWhPYzZPRTlWcklRMHZLcXFmZm1iVUdCRmlqS1JrZlJjVWI3TGhHd1V6V1Q5aWRRdHJjbkgxaW0wOGJVbE1B?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
-   "ts": 1797517620000
+   "ts": 1797556201000
+  },
+  {
+   "company": "인텔",
+   "phase": "Fab 62",
+   "date": "2026-12-17",
+   "text": "Bechtel Tapped to Finish Intel's Fab 62 in Chandler, Arizona (Briefs Finance)",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDNHWFJHVktWeTdWWVE2V1ZoLWo5bERyQ0Izbk1fMUluZnhFdzE0bjNOSWt0NUF6dVZzUGFISW0wR0puSTBlX29qUGRKMm8xQ1FJcXEzM3paN2dSWHdpUHpWMDFGc1NVSm16MktiTlFUd0tUZ3Q3NmZfMnBCYVl4UV9vSzdzeTVWdjJ0dVJNVDE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797552720000
   },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
    "date": "2026-12-17",
-   "text": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory (Yahoo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHpLcWUxV2VoTGtkTURQVVlJMDcwTGt5YzRxUjFsbG11Q3RyTjdyVVpuR3ZuV1VkMFdYNGotaTRLVzI2RklNUDVHbzZBR3Fkckg2QmE1MWpTUnRZS25UQk1ZY2RtRk1nTFZKSDNEVk5rbmpjUUhJejdVMDdaWmg5UTJBVVdKbHFTNDQyX2ZpN0VLUDA4eVE?oc=5",
+   "text": "마이크론, 美 뉴욕에 HBM 패키징 공장 짓는다...33.5조 투자 (www.fetv.co.kr)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNGREQXJmWDZSOUg1TXpkMk5pQVBxRHZxNU9oMW5FSGJvaFcwYlFLNzROVnpOb3RDT1U3cUJ1WmdLRUlpNHNPemZHSUp6WnhkY05ieVNrSDJqZUxHSVBKSzd0MjhxZkVM?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1797517200000
+   "ts": 1797551148000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-17",
+   "text": "마이크론 매출 366% 급증…美 뉴욕에 33조 패키징 공장 (리드경제)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84Tmh5aGpzTllZRGpHQy1wdUstNktGdGpzZ1Bya1FoMDZxUHQ1cGRaS2ZRczM2a2VqRU1lMURXLVJCZ09GcXh4eTNyS1ppeDk5aGNZdFZ4X1RIWTk4eGhVcWRJRmlJd1JXZmJDQjBlRkg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797548820000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-17",
+   "text": "마이크론, 뉴욕에 美 첫 HBM 패키징 공장 짓는다…33조원 투입 (아이뉴스24)",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VWEs1ZWJJUlJQMkVWUVk5Q0pQblpvVzdjbV92ZWtjSUpOYXdrdVE2bllFRUVxcG5YZDJlY3Azb1RVSktnQ0pxMlBaclk?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797545839000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-17",
+   "text": "마이크론, 안방에 첫 HBM 공장 세운다...뉴욕서 웨이퍼부터 패키징까지 한번에 (서울경제)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QSklnWHdFdnlHLTZwWnFURlNDSXNsWUs2N2FiSWhBTVVYSE9YX1RCb0QxTURwdVJBOHVENW50MThrdkRyYkZ5Rm85ZE5UV29weVHSAVNBVV95cUxPSGEzbmI5OUljNm0wNkw1NEwwN3VQWXR4dXhIQ1VzaGRaRjNWdGhfTHo1N01mU0pNY0wzR2w1S2Z0SlBpdGRac2xqUDFoM0dmQmI4MA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797543865000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-17",
+   "text": "Micron Announces $25 Billion Investment In New York Chip Facility (tippinsights)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLV9INzlZdkE0QTNPSF9seWVyMVluUGZXXzR5THBOd0VUMlh4Ukk4d1lJV0d4ZzloUDlOTFd4YzBfWHFvbGx0TXhNYmRCcmFPQUM4TFVVOC1weEpaaXlLWEY5d2Zsem41Tm92NVlQMkthb2JwY1hEeFVtc1R3WUlRNEt6ZXdsRVVrb1ZYdHdaVVVNak9B?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797540483000
   },
   {
    "company": "삼성전자",
@@ -126,17 +159,6 @@
    "ts": 1797482081000
   },
   {
-   "company": "마이크론",
-   "phase": "ID1·ID2",
-   "date": "2026-12-16",
-   "text": "Micron's Boise Roadworks, Virginia Fab Expansion and a $35 Billion Buyback Backstop All Land in the (AD HOC NEWS)",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUllZcjN5aXNvZDNhSkNkdmh5S2VSN3dZWTBRMlpoUFYyemd4bm1xandhVDhrR2luQzMydU96VmVyLU9NUjFjVjNiSDVlN3dySmJUVGc3bkc1TnVfRE1KNll5RlFPWDlkeDVVeUpkMWdoYV96R2prdHhCdW5uM205eGlCeXdCZ3VkSFpLaDFVWllBaFhwMVlhaE9JNzVNSkJRNEJzMTNuems1SlZjcU0zT0FWU242Mjl0aXJqNXJZcjBQVHlsdlpGbmhYb1hOLTVJcGRockJyQXpmQnJCM05FbUlEZXhqb1VYR3lCbkpJblg5U1ZNLXM0Z2FxTjVqdw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797475388000
-  },
-  {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-12-16",
@@ -168,17 +190,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797465767000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-16",
-   "text": "반도체주 랠리에 나스닥 1.48%↑…마이크론 7.9% 급등[뉴욕마감] (MTN 머니투데이방송)",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wazR2QUxGME92Vlk5aHAycHFReU1EekdmYm5NczYtWlNSWXZ0YWl2cElPdW1UZ0tpcFRpSDNxTWdkN2dLV0NaM3FwRkMzczU1TXZPWlYtVThZdXJlNWow?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797457362000
   },
   {
    "company": "인텔",
@@ -465,17 +476,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1796044620000
-  },
-  {
-   "company": "인텔",
-   "phase": "Ohio One",
-   "date": "2026-11-30",
-   "text": "SK Hynix Eyes Intel’s Delayed Ohio Site for Its First US DRAM Plant: Report (Stocktwits)",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNDlfaXZOT1RZOEJhRjlIZURvaE1IRHlXLTR2Ty1GS1ZETXdwR25qMHJLdVhWb2dWXzNGZUJOWU9ZaHF1bXlsMHh5LTlwV1lTVzhHTU44UzFOTDl2ZFh0eUVDRE5kVEZQSk9xM1ViSjViZ1JVWm1LTmgtTWJCcTlJb293elFUOThEZjBnN1pTekVOVDZJcU85MjBZU0dhaDVJejJjNDdGYkczTXFhVlVxb1lsUm5XbWgxQk10NW5DT3VKdDdsRk1qZ3VYS3FKUDIxblFzend0Yw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "일정 변경",
-   "ts": 1796041200000
   },
   {
    "company": "앰코 (Amkor)",
@@ -3459,15 +3459,15 @@
   ]
  },
  "fx": {
-  "v": 1353.948196,
-  "at": "2026-12-17 09:02 (KST) 갱신분",
+  "v": 1342.947997,
+  "at": "2026-12-18 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.2322664260864258,
+  "generationtime_ms": 1.025557518005371,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3495,55 +3495,55 @@
     3,
     3,
     3,
-    55,
+    53,
     80,
-    51,
-    71
+    53,
+    53
    ],
    "temperature_2m_max": [
-    58.0,
-    64.9,
-    62.1,
-    63.0,
-    65.3,
-    71.6,
-    62.3
+    60.0,
+    64.3,
+    63.4,
+    60.6,
+    71.3,
+    74.3,
+    61.2
    ],
    "temperature_2m_min": [
-    40.3,
-    35.6,
-    39.6,
-    45.3,
+    41.8,
+    36.4,
+    33.9,
+    46.3,
     56.9,
-    55.1,
-    36.2
+    59.4,
+    38.8
    ],
    "precipitation_sum": [
     0.0,
     0.0,
     0.0,
-    3.2,
-    3.0,
-    0.3,
-    0.4
+    2.0,
+    4.3,
+    1.5,
+    1.1
    ],
    "wind_speed_10m_max": [
     13.6,
-    15.6,
-    10.6,
-    10.9,
-    11.0,
-    18.2,
-    23.2
+    17.6,
+    8.4,
+    8.5,
+    15.2,
+    21.0,
+    19.2
    ],
    "wind_direction_10m_dominant": [
-    351,
-    297,
-    91,
-    166,
-    143,
-    183,
-    339
+    350,
+    294,
+    218,
+    155,
+    165,
+    182,
+    335
    ]
   }
  },
