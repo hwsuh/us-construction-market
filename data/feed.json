@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-17 19:33",
+ "at": "2026-12-18 11:46",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-18",
+   "text": "Samsung plans $75 billion investment in three more Taylor chip plants (Austin American-Statesman)",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2dVcDZoVGtJNTZnOTlrNmRjRHJNaHhfSDhtVkgxMHVJUGxfRkRCVFZhSC1KNUJWWnM3dlJfSFRXMEViakc4eTBjaThWVnJncFNmVnFncUNrUW1nTzcybGJHR3VtY0NxSms4MFEtenhVbnZzNjROYTBic2hlVi13Q1NsSFdmTXhIaFhrTWJBaEpjQlJaNjRBdkNlakhHeGQ1WDk5R0l0VTliUGtJ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797595310000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-18",
+   "text": "삼성전자, 美 테일러에 130조 추가 투자…한미 분업으로 주문형 HBM 선점 (위런치)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ISktTT1lGRGJNU1JuNkluMm45dWlwQU9wWU91SnpqdzhuUDhtb3JNcjlYb2xOSVRkMDBwaTVuRG53OVZiUm1EeDFBTVpWSGx5UDByQUE1U2VRRjR1WkpMZXVxSzY?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797578271000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-17",
+   "text": "[위클리오늘] 삼성전자, 미국 반도체 투자 181조원으로 확대…테일러에 첨단공장 3곳 추가 (위클리오늘)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfS1pnNG1IMDF1SWlIS3pqOEkwSkdSWkNqLWFfZGZNNVA0cVhzcmRaTDhfeFZHWE1zeGlPWlpxbjdCemJTMjJwbW56Ym1udzBTS2VFNlpJWEx2YW1obFhZeHJVRHVUZm93RmlBWThR?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797557560000
+  },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
@@ -16,6 +49,17 @@
    "ts": 1797556201000
   },
   {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-17",
+   "text": "삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점 (서울경제)",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYa290S1I5OXVpd1JEYTA3Tk42T0NNV18wSmFzZEVxeW1OdG53LU1VOE9YcW9adjhtVkF5QVR1YjdIWTRLdDJiOVZNNHVXYzNZMVVV0gFTQVVfeXFMUFhrb3RLUjk5dWl3UkRhMDdOTjZPQ01XXzBKYXNkRXF5bU50bnctTVU4T1hxb1p2OG1WQXlBVHViN0hZNEt0MmI5Vk00dVdjM1kxVVU?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797555460000
+  },
+  {
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-17",
@@ -25,6 +69,17 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797552720000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-17",
+   "text": "마이크론, 美 뉴욕에 HBM 패키징 공장 짓는다...33.5조 투자 (FETV)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNGREQXJmWDZSOUg1TXpkMk5pQVBxRHZxNU9oMW5FSGJvaFcwYlFLNzROVnpOb3RDT1U3cUJ1WmdLRUlpNHNPemZHSUp6WnhkY05ieVNrSDJqZUxHSVBKSzd0MjhxZkVM?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797551148000
   },
   {
    "company": "마이크론",
@@ -53,7 +108,7 @@
    "phase": "NY 메가팹",
    "date": "2026-12-17",
    "text": "마이크론, 뉴욕에 美 첫 HBM 패키징 공장 짓는다…33조원 투입 (아이뉴스24)",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VWEs1ZWJJUlJQMkVWUVk5Q0pQblpvVzdjbV92ZWtjSUpOYXdrdVE2bllFRUVxcG5YZDJlY3Azb1RVSktnQ0pxMlBaclk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVdFdSRUlTR0F6SkdaVDdwLWlYNVoxdWZoMmdYUWI0MjVtd1dlMDNFRWhBdlJBSmlmbWlGc1VCNW13Tkw0dEZmaVE5UQ?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
@@ -69,17 +124,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797543865000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "Micron Announces $25 Billion Investment In New York Chip Facility (tippinsights)",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLV9INzlZdkE0QTNPSF9seWVyMVluUGZXXzR5THBOd0VUMlh4Ukk4d1lJV0d4ZzloUDlOTFd4YzBfWHFvbGx0TXhNYmRCcmFPQUM4TFVVOC1weEpaaXlLWEY5d2Zsem41Tm92NVlQMkthb2JwY1hEeFVtc1R3WUlRNEt6ZXdsRVVrb1ZYdHdaVVVNak9B?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797540483000
   },
   {
    "company": "삼성전자",
@@ -113,50 +157,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797496701000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-17",
-   "text": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf (매일경제)",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ZkdGTUg1MUhRVHBpWUowNm91VlNzdmdOemJJemRuMVoySE43UlZXdFA1T3U3T1VMdWpzb2xLck9kR2VZZGtlRGFoS2pmV0tfTTdn?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797496701000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-17",
-   "text": "테일러팹 양산 전에 판 키우는 삼성…빅테크 수주 ‘승부수’ (메트로신문)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByY2szVVhJSjRvN3Y1amJISGQ1NEpsRVp2NHRqMUhjdmZ5eU1qVlktNFJvdEZ0Slk1d1psdkR5SUdvRDd6UmxEbGVYVHdOZVJJcGZ6S0xiMXRlRzJCUGRHRg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "가동·양산",
-   "ts": 1797492459000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-16",
-   "text": "삼성전자, 미국 반도체 투자 1330억 달러로 확대…테일러 공장 3곳 추가 건설 (스타뉴스)",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KNl9oUDljVTZkMm9JTVQzb2VCTDFQRFoxclhQZUNJNzllZTkwYWh5cGdQbTYtX2c0YUMxWF93UlVPYkExMmVBUlU5eDFJQ3hkdE1vZTE1VTlaRGVsZXBWYk5sVl9MbDEtREdQZzdhcl9tR2pUVFZmbVpoVkhtUkk?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797483862000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-16",
-   "text": "삼성전자, 텍사스에 180조원 베팅..테일러 공장 3곳 추가 건설 (한국정경신문)",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83RS13QkJTc0RtRVh0NGxVbEhETlduLVd3dHJHTFlSZ0JXakljVXFpMDJmeGdnby1Ydi1yb3NxSXlMV3ZYa0R4UndoWDhhS0JkdXc?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797482081000
   },
   {
    "company": "글로벌파운드리",
@@ -379,6 +379,17 @@
    "ts": 1797285600000
   },
   {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-12",
+   "text": "장비 지연으로 2028년 칩 양산 계획이 시험대에 오른 가운데, 테라팹이 테슬라-스페이스X 합병 명분을 제공할 수도 (TradingKey)",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFhSOV9BanU2ZlNlSnozbnlIWEFqMmFzYkVpLWlBenJoWjRhd2tjZEtIVThBdlJXc0lQN2diZUJVNTVoSm51TS1BQWcybWpkNFJQSVh6Zk5VdUlsdGt5UUR0X3Q0RUhPb093aWJtVVRpclJYM0xWaDNNRm9qdWZOVXAyZVVTTWFURGl4VVRwN2xYc3VlY0dzNjdfRVlqOGZZbmRVVjIxSUh0NHZ5a3ZYcXkzWmw1RHNxVEN4Y2JPQ1k?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "장비 반입",
+   "ts": 1797120216000
+  },
+  {
    "company": "SK하이닉스",
    "phase": "첨단 패키징 팹",
    "date": "2026-12-12",
@@ -388,17 +399,6 @@
    "auto": true,
    "tag": "착공",
    "ts": 1797109219000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-12",
-   "text": "TSLA Stock Slips Overnight As Cybertruck Makes Way For Cybercab — Terafab Reportedly Eyes 1M Wafers Monthly (Stocktwits)",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa2lGSS1Ic1RBWGtXLUIwNjlEVlp4ZG1KZG9ERzAtQjRJVjYwdElpdzZhVTdtY21GTi1MRkZYZjROcUZyaGJ6VWQzLVBHTFBCYXBCTlQ3R25uSm5za0J6Mjk5Nk85cjhHN0NQcEljZ2gxYUoyQnJUMEpOenNObnVJZG5rMm1pekdlOFhlYzdoT0hDNlJlNUxjazZaM2ZKcTJmdlhjOWZOemdvQWUtQTR5TzlaSGIwRnJVbmJ0U0RweGk3X0RMQU5ZY193?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797081954000
   },
   {
    "company": "SK하이닉스",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-17",
+  "asof": "2026-12-18",
   "items": {
    "tf": [
     {
@@ -578,12 +578,12 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5"
     },
     {
-     "ts": 1797281009000,
+     "ts": 1797289620000,
      "d": "12/14",
      "tag": "동향",
-     "title": "Musk’s Terafab Targets Internal Chip Supply With 2028 Production Goal",
-     "src": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WG50UkZ3VFNGRGZuRHlVdHFKcHhWSTlBZ0dDQVhWMjZUcVVNWXMzYWN2NEVjZXRlcmJTbHlqNkp3eUloZk1wQi1SYWRISWtQTW94d2ZHeXpyd0E?oc=5"
+     "title": "What to know about Terafab, expected to become the world's largest building",
+     "src": "Bryan College Station Eagle",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NTSWZrNE1pMnQ1SjNRUzFjM21iNzU4QlVCc3doZzdocjlTa1B3WGtadER2X1dfZUZ4YkJfWmdUNC1qaTU4dF9wMzZvakx4bmp6VkJ0MmU3WHRTbmJ0b2V3dTVMVkZpcjZob3hsN0I4cngwOVF2cXhveUNBekxFWlB3T3lwRzFCb3NPQ25SWjI0M2xMaE5JSUFMdHBqV0ln?oc=5"
     }
    ],
    "rf": [
@@ -1562,7 +1562,12 @@
    },
    {
     "ym": "2026-10",
-    "v": 38.56,
+    "v": 38.6,
+    "pre": false
+   },
+   {
+    "ym": "2026-11",
+    "v": 38.55,
     "pre": true
    }
   ],
@@ -3467,7 +3472,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.025557518005371,
+  "generationtime_ms": 0.8814334869384766,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3483,69 +3488,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "weather_code": [
     3,
     3,
     3,
-    53,
+    51,
+    51,
     80,
-    53,
-    53
+    3
    ],
    "temperature_2m_max": [
-    60.0,
-    64.3,
-    63.4,
-    60.6,
-    71.3,
-    74.3,
-    61.2
+    65.5,
+    62.1,
+    61.7,
+    75.0,
+    78.5,
+    63.6,
+    54.6
    ],
    "temperature_2m_min": [
-    41.8,
-    36.4,
-    33.9,
-    46.3,
+    32.6,
+    36.8,
+    42.6,
     56.9,
-    59.4,
-    38.8
+    57.2,
+    43.9,
+    40.3
    ],
    "precipitation_sum": [
     0.0,
     0.0,
     0.0,
-    2.0,
-    4.3,
-    1.5,
-    1.1
+    0.1,
+    1.1,
+    2.5,
+    0.0
    ],
    "wind_speed_10m_max": [
-    13.6,
-    17.6,
-    8.4,
-    8.5,
-    15.2,
-    21.0,
-    19.2
+    15.1,
+    10.9,
+    11.1,
+    16.6,
+    17.9,
+    17.1,
+    18.6
    ],
    "wind_direction_10m_dominant": [
-    350,
-    294,
-    218,
-    155,
-    165,
-    182,
-    335
+    297,
+    14,
+    171,
+    168,
+    178,
+    343,
+    348
    ]
   }
  },
- "updates_asof": "2026-12-17"
+ "updates_asof": "2026-12-18"
 }
