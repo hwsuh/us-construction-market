@@ -1,9 +1,53 @@
 {
  "version": 1,
- "at": "2026-12-18 11:46",
+ "at": "2026-12-18 19:25",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-18",
+   "text": "Micron Plans $100 Billion Megafab in Upstate New York (Briefs Finance)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWIwZnE5MHB2dG9VMHhzWWdFaHJ0YnRzVTNtUGlQTHBrUHFvcDBVbU1hRWFIdGJpM3Q4Skk1TUE1MFJZVlN6WG05bmZzQTZDNmF0MFpEUUZUdGxlSi0yYVE4dC1mcFlKZm5iUXQ1RG5zTW45aEhqQWN2OFNSMFJnMzE1Yks5azA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797630480000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-18",
+   "text": "[이슈&논란] 2월엔 한국인 추락사, 12월엔 작업자 부상…삼성물산 시공 美 테일러 공장서 잇따른 사고 (뉴스스페이스)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ba2hnaU5FajgyNUpqeU9vV1VHbFJRX09lWVN4ckU2UEczN3QtdTdqUkZsY0JfaTB5ZEgzMWdWWVlPWlM2bElfY3U1bzVpTENMVXZwd1lXZmZLRmNQLVd0Yg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797629433000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-18",
+   "text": "Micron $100B Megafab Transforms Central New York (Briefs Finance)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUJkdEZGS0Y2YUM4R01kdXN2S1V1YlljNVBtMGd0UkVEN2VZNVJYRWlRM21DZkROUDdrSzhyeTh1bWVud2Y5MVRQNFl1S0JROURRYUNaQmZkakhNNGlLRWZFRlpZeGozT0VFbUhSd1B4RUx4eVNUOWpvekgyUmpHR2hZMHc1Y29hUGNUQ2cxSmc4UQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797627060000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-18",
+   "text": "Micron's $100B megafab planned in Clay, NY (Briefs Finance)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlBFay1YanJCSTdpRll5NHBXMnlEWmFsLWZUTXBqdUt4eUsyeG1LVWdWc1VQQ0V3Qk92Y2FtZWJCOVNYMmRLRE05dldWaHVlZzVvZnQxd3BpNWFzWWlUQkdpdzRIMjVLWVIxNEMxNVBqQW9OWURVVzlLYk00TF9tbDBWaHNQcVV1UldCUE1mMDRVZw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797621540000
+  },
   {
    "company": "삼성전자",
    "phase": "",
@@ -93,39 +137,6 @@
    "ts": 1797551148000
   },
   {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론 매출 366% 급증…美 뉴욕에 33조 패키징 공장 (리드경제)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84Tmh5aGpzTllZRGpHQy1wdUstNktGdGpzZ1Bya1FoMDZxUHQ1cGRaS2ZRczM2a2VqRU1lMURXLVJCZ09GcXh4eTNyS1ppeDk5aGNZdFZ4X1RIWTk4eGhVcWRJRmlJd1JXZmJDQjBlRkg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797548820000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론, 뉴욕에 美 첫 HBM 패키징 공장 짓는다…33조원 투입 (아이뉴스24)",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVdFdSRUlTR0F6SkdaVDdwLWlYNVoxdWZoMmdYUWI0MjVtd1dlMDNFRWhBdlJBSmlmbWlGc1VCNW13Tkw0dEZmaVE5UQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797545839000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론, 안방에 첫 HBM 공장 세운다...뉴욕서 웨이퍼부터 패키징까지 한번에 (서울경제)",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QSklnWHdFdnlHLTZwWnFURlNDSXNsWUs2N2FiSWhBTVVYSE9YX1RCb0QxTURwdVJBOHVENW50MThrdkRyYkZ5Rm85ZE5UV29weVHSAVNBVV95cUxPSGEzbmI5OUljNm0wNkw1NEwwN3VQWXR4dXhIQ1VzaGRaRjNWdGhfTHo1N01mU0pNY0wzR2w1S2Z0SlBpdGRac2xqUDFoM0dmQmI4MA?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797543865000
-  },
-  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-17",
@@ -146,17 +157,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797498445000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-17",
-   "text": "삼성 테일러팹서 '올인원'… 빅테크 안방서 TSMC 맹추격 (매일경제)",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wbVdCb1hYMWVsbmFKbnFHUnYxNk5scFZkeXIxTy1wNUFPUFQyWGxkXzFGOElNbDdwTlYyZTBrYlhuenpwUDRSVkl5Z2hWZnkwbVkxMHFB?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797496701000
   },
   {
    "company": "글로벌파운드리",
@@ -306,7 +306,7 @@
    "phase": "",
    "date": "2026-12-16",
    "text": "대만 TSMC, 美애리조나 이어 텍사스에 공장 건설…30.5조원 투자 (연합뉴스)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycTI2cDYydmpFWlk0Q243dWtjcVhKNjVfdjR0bzdyU0NIRkhHMnFYRHNBWDlLdU12MGFBU2VGbzBGcHlBLS01RS1FenZQMXh3RWxZNnNBc3FpUkHSAWBBVV95cUxNa3NqM1A4X2RsRkI5NGhqblhra1IwU0UtZ2d6em9BRDlOaWtjbDg2VjhyV0RyLWtCRmk3ZnlIQmhweUZCWXcyYVRucUozNFpOV3NfNmZ3TW5zRkJTZVRqWEU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rc2ozUDhfZGxGQjk0aGpuWGtrUjBTRS1nZ3p6b0FEOU5pa2NsODZWOHJXRHIta0JGaTdmeUhCaHB5RkJZdzJhVG5xSjM0Wk5Xc182ZndNbnNGQlNlVGpYRdIBYEFVX3lxTE1rc2ozUDhfZGxGQjk0aGpuWGtrUjBTRS1nZ3p6b0FEOU5pa2NsODZWOHJXRHIta0JGaTdmeUhCaHB5RkJZdzJhVG5xSjM0Wk5Xc182ZndNbnNGQlNlVGpYRQ?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
@@ -346,6 +346,17 @@
    "ts": 1797300556000
   },
   {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-14",
+   "text": "Elon Musk’s Terafab Will Be Earth’s Most Valuable Building, 50x the Size of the Pentagon (BeInCrypto)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYmRYZU5ZcmV3Wlg2SHBSQmlrdVI4Y0o3N3EyZXdRU2hSNG5XcG1yVVF5THFQaldrcWdHTTRNdXdJQjJtZkRpSXJ4R2tNZFJ5blF0ZTlVT3RmQU1vMnM4MU0yUmp6MmJKZ25Z?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797291603000
+  },
+  {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-12-14",
@@ -377,17 +388,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797285600000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-12",
-   "text": "장비 지연으로 2028년 칩 양산 계획이 시험대에 오른 가운데, 테라팹이 테슬라-스페이스X 합병 명분을 제공할 수도 (TradingKey)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFhSOV9BanU2ZlNlSnozbnlIWEFqMmFzYkVpLWlBenJoWjRhd2tjZEtIVThBdlJXc0lQN2diZUJVNTVoSm51TS1BQWcybWpkNFJQSVh6Zk5VdUlsdGt5UUR0X3Q0RUhPb093aWJtVVRpclJYM0xWaDNNRm9qdWZOVXAyZVVTTWFURGl4VVRwN2xYc3VlY0dzNjdfRVlqOGZZbmRVVjIxSUh0NHZ5a3ZYcXkzWmw1RHNxVEN4Y2JPQ1k?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "장비 반입",
-   "ts": 1797120216000
   },
   {
    "company": "SK하이닉스",
@@ -3464,15 +3464,15 @@
   ]
  },
  "fx": {
-  "v": 1342.947997,
-  "at": "2026-12-18 09:02 (KST) 갱신분",
+  "v": 1343.957739,
+  "at": "2026-12-19 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.8814334869384766,
+  "generationtime_ms": 0.38993358612060547,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3498,57 +3498,57 @@
    ],
    "weather_code": [
     3,
-    3,
-    3,
+    2,
     51,
-    51,
-    80,
+    45,
+    95,
+    55,
     3
    ],
    "temperature_2m_max": [
-    65.5,
-    62.1,
-    61.7,
-    75.0,
-    78.5,
-    63.6,
-    54.6
+    67.2,
+    62.5,
+    61.6,
+    68.6,
+    75.7,
+    60.5,
+    53.7
    ],
    "temperature_2m_min": [
     32.6,
-    36.8,
-    42.6,
-    56.9,
-    57.2,
-    43.9,
-    40.3
+    36.9,
+    38.5,
+    57.4,
+    54.7,
+    45.5,
+    40.0
    ],
    "precipitation_sum": [
     0.0,
     0.0,
+    0.4,
     0.0,
-    0.1,
-    1.1,
-    2.5,
+    2.9,
+    1.2,
     0.0
    ],
    "wind_speed_10m_max": [
-    15.1,
-    10.9,
-    11.1,
-    16.6,
-    17.9,
-    17.1,
-    18.6
+    11.8,
+    9.4,
+    10.2,
+    12.4,
+    16.2,
+    17.3,
+    12.9
    ],
    "wind_direction_10m_dominant": [
-    297,
-    14,
-    171,
-    168,
-    178,
-    343,
-    348
+    294,
+    75,
+    166,
+    155,
+    183,
+    350,
+    331
    ]
   }
  },
