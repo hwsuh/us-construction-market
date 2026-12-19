@@ -1,9 +1,75 @@
 {
  "version": 1,
- "at": "2026-12-18 19:25",
+ "at": "2026-12-19 11:12",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Research FAB",
+   "date": "2026-12-19",
+   "text": "Tesla's Terafab R&D chip plant cost jumps 167% to $8B in Texas grant filing (MLQ.ai)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797694586000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-19",
+   "text": "Tesla's Terafab Chip Fab Cost Surges 167% to $8 Billion as Texas Buildout Accelerates (BigGo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMZFMxbDdFdVRGdVNZd2M2VTVYQll0R3V4aGVkTTctU3FveEJ6SHo0OVR5aF9lMVFNOUM0Qzk3d0o2WWxOcnloSWVVam9TemNMTldTUkxlc0x6SHpocFdoVEUxVjlrV0xZek93LUI5ZDM4NUVfMFE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797694500000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Research FAB",
+   "date": "2026-12-19",
+   "text": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex (Tom's Hardware)",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYlk3NTVIS0tYSzJpaHY3RlRJT2RfZDdvS0ZQZVVZdEtPWldTQWJWdTBJVlUyRVE0dzZWd2sxV1hhbXU2a3BFV0VrUEVJZXNPZ2dSQkVYSGpIamxhTENqMUxfZU5CcUozUlhCUlZfb1BEUkFmSnlFVnA2R1VrV0lsMUpVcWVEU3g5U2dTeFRKWS1FY2xBWkNMRjVIRXJtNmo0Sllqa3FpMFdFaXFZNkJWbUZnNFFOR29qelg2TVBnZl9WbDVvdU9XZm1icUZoTW5lSGE2SnZsekJOOS14UXhPMld0UTVqQndqSmV4SFQ1VnFPT2VGQklyam5wNVJZeTVnSnc5UjFacmNVdElHQTVHeDZFaHBvSzJsRWpNMGlKU0d0bXVPZkxKVFV0b0wwMXRnb2ZWSWRoZmR0M0V3dGZydFFhN1kxeDluWlpuTWlKUTYzb2xpajZRcXpn?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797693600000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-19",
+   "text": "Micron breaks ground on a 100 billion dollar memory megafab in upstate New York (Business Upturn)",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGtqeGxTV25WTWNqZnVnakZfaWpjbVhRYWR5OVRSV2lxQzhxVGR1R25wT3NCSVBtUGphOUFONUItR1ZHY0dFOEtDNk9IMXpwb3hibGl5WF9IMTk3dzJlbXdNWkZCN0ZvWlpnUEtwandTcWI2S2RoZnBMNUJJVkw2ckpJNzhWSWxKU0xHQ1J1Z2hpQWFzMk43YUR6bFN4MUN4TldxYmlIbXlKTzBJdjJHdHBwRENRaFdtUHc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1797678976000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-19",
+   "text": "ALL SPACEX Investors Must Know These TeraFab Shocking SECRETS (NextBigFuture.com)",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2RhQzJRRUc3S0t3Y0VQcHJJQi0xbXNFemxXSGxuSjlIWTRPRmFVX0ZubUItdDUtUkJZaWNfYVppaTdNeEtCSUR1ZHBWcVViT2x6VTFyRkc4NUE5c1VQMnJDMVZTR0Ewd0s0YkJhaWNKTjIyVUxNaDhnN1U2UHdtS0szRkVyU1lZY0o2QWFkZVVEUmoyV0hNWlZlcmVvUGNsdVVENVY1MA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797670936000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-18",
+   "text": "Micron $100B Clay Megafab: 70% Local Support, PFAS Suits (explainx.ai)",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1l1bHFrS1FDRUJKMDRiWkgwbGhfTHRjaS1fc0g2RUdibl9pVldneFdFdm1mV3RwTHpNYW1FbnpwVnFTU3ZfOGY3ZTZWMUFaczRNaVdhT2VqQXBoaFVTZWJyZ2IwSUNIcUh4Y2MtZFZFVjR0XzVrMndmT014dEdCcUpYMjV6UXBSRDhMT1liNUF3cm4yY0hmOTJBSnk2NEw0Um1mN2NLcUlMUkNadTc2Z3JEaElxQktFMFNLeHZTQQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797638400000
+  },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
@@ -49,6 +115,17 @@
    "ts": 1797621540000
   },
   {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-18",
+   "text": "Micron’s $100 billion plan to turn New York into an AI chip hub (NewsBreak: Local News & Alerts)",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJUb0VkdFZOenZINHNScmVwdk82dFZLWnlZQnZpYzhvVjFIblFTamgtM3FLVF9rSEcxaE15NlUwRkNKM3V0YnVJNlRIb0U3NDFwMWdzY0tjRW1YWDVJMkJ0Wm1scVF4T2hRVHlRVlkwTmtrRVZNM0pIVFJCUGd4VXZiLVFXQU9vSlJKT0pweVdKaGt1NWpCZm4tMDZsUWQxaDZUd3d3cERNcVU?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797599849000
+  },
+  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-18",
@@ -82,17 +159,6 @@
    "ts": 1797557560000
   },
   {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론 매출 366% 증가 … 뉴욕에 패키징 공장 신설 (세이프머니)",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfRDY4X2k5X21FX2hJOWJOUkR5Y1FEenBiekc5X0IyVUNDTXNWUGd3OWhPYzZPRTlWcklRMHZLcXFmZm1iVUdCRmlqS1JrZlJjVWI3TGhHd1V6V1Q5aWRRdHJjbkgxaW0wOGJVbE1B?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797556201000
-  },
-  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-17",
@@ -115,33 +181,11 @@
    "ts": 1797552720000
   },
   {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론, 美 뉴욕에 HBM 패키징 공장 짓는다...33.5조 투자 (FETV)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNGREQXJmWDZSOUg1TXpkMk5pQVBxRHZxNU9oMW5FSGJvaFcwYlFLNzROVnpOb3RDT1U3cUJ1WmdLRUlpNHNPemZHSUp6WnhkY05ieVNrSDJqZUxHSVBKSzd0MjhxZkVM?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797551148000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-17",
-   "text": "마이크론, 美 뉴욕에 HBM 패키징 공장 짓는다...33.5조 투자 (www.fetv.co.kr)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNGREQXJmWDZSOUg1TXpkMk5pQVBxRHZxNU9oMW5FSGJvaFcwYlFLNzROVnpOb3RDT1U3cUJ1WmdLRUlpNHNPemZHSUp6WnhkY05ieVNrSDJqZUxHSVBKSzd0MjhxZkVM?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797551148000
-  },
-  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-17",
-   "text": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan — adds 2nm-and-below logic, HBM base dies, and packaging support (Tom's Hardware)",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOTBDS3R0Z3pBUzFMUnJ3VFlseGRGUS1xTFZsTHZwT05xUjY0SzBNdzFueEk1MzhYRV9jLVNoQ19WTGVwX3BMTDF4aWp4NUo0bmlkOGxTU2drT0x5ME9peUw0ejU5ZTk0YUd6LWM2TFR0cVVHVFBkbkJmSnVmNjFOaXJ0ZUxjNlRma2p0dXpJSUVSMVdqNnZfSzM1ckhhZVl5cFRhZXM3eHdQa01RZWRRNmFLMGRid1NCQURSS0lqaW9OVjJBY1o3dGV5WEdCTUw5Z1JITERHMEpVdmpYODlQQkVKV3p6UWJaU0JCVE01NjRoaFkwU3VIQlQxdGZ1MUJySlV6NVdJM2ZBVmlaLUNXdTdXR0I5dDYxdjJEaVRoRQ?oc=5",
+   "text": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan — adds 2nm-and-below logic, HBM base dies, and packaging support (Yahoo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVpTUnhaaExTR2l5Z0hOVEw4ME05dUpkT01Qb2dDTzlaVTFMVFJVdGhUQmJaOUZLT24yUzN2RUMzRXJ3YmZiUUlqaTQyZnJFWTJIN0JhekJUVVhGck8zSktrTXdZc3BZV1MwVDhEX0lwQ1k5T0JUYXVFSGtPVG40NVNoNXI3aTh2djZlempDaEhWb3Z2S2lSdDNR?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
@@ -306,55 +350,11 @@
    "phase": "",
    "date": "2026-12-16",
    "text": "대만 TSMC, 美애리조나 이어 텍사스에 공장 건설…30.5조원 투자 (연합뉴스)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rc2ozUDhfZGxGQjk0aGpuWGtrUjBTRS1nZ3p6b0FEOU5pa2NsODZWOHJXRHIta0JGaTdmeUhCaHB5RkJZdzJhVG5xSjM0Wk5Xc182ZndNbnNGQlNlVGpYRdIBYEFVX3lxTE1rc2ozUDhfZGxGQjk0aGpuWGtrUjBTRS1nZ3p6b0FEOU5pa2NsODZWOHJXRHIta0JGaTdmeUhCaHB5RkJZdzJhVG5xSjM0Wk5Xc182ZndNbnNGQlNlVGpYRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycTI2cDYydmpFWlk0Q243dWtjcVhKNjVfdjR0bzdyU0NIRkhHMnFYRHNBWDlLdU12MGFBU2VGbzBGcHlBLS01RS1FenZQMXh3RWxZNnNBc3FpUkHSAWBBVV95cUxNa3NqM1A4X2RsRkI5NGhqblhra1IwU0UtZ2d6em9BRDlOaWtjbDg2VjhyV0RyLWtCRmk3ZnlIQmhweUZCWXcyYVRucUozNFpOV3NfNmZ3TW5zRkJTZVRqWEU?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797409128000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-15",
-   "text": "[인공지능 줌인] \"엔비디아 칩이 최고\"라던 머스크, 자체 칩 생산라인 '테라팹' 구축 이유 (위키리크스한국)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TWUx6WExlWkJxVm8ydmNRVmd2TVRDR0E3Zzd0Q3hDMUJEOFJTQmlzNmlzNTBpWHB4YnJ6OWpjRG9WbXJncDRrLUhSQ3JiRHlNZHIzTmtvbF81Y2xST0JwLW1ybmxxdmdDR01kd0JfWjg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797368640000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-15",
-   "text": "Tesla & SpaceX Terafab: $16.8B–$25B Texas AI Chip Foundry, Intel Backup Plan & TSLA Stock Impact (theoptimist.news)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797362628000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-14",
-   "text": "Tesla and SpaceX aim to cut chip dev time to one month with Terafab (scanx.trade)",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05mejhDcmlJaXVRbGJiQ0xzZkxvTGFkVTE4Wk11c1ptUW8yZG55VVZ1dzQ4M2FOTWxVM1l5Y1pnbXFvcktaNjRuclo1WEJlOS1wZzZpX3hPNThZV1B0eUpzYmNSc0ZqdjF4bW1DWTYwUU9KNGc3NURBaEZ5WTVCX1V4T2c2OGhaNnl6ck1vTFZUQVZmM0VaRTFMTGlQM3FZYi10dV9BNEQxOEhlOXc?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797300556000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-14",
-   "text": "Elon Musk’s Terafab Will Be Earth’s Most Valuable Building, 50x the Size of the Pentagon (BeInCrypto)",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYmRYZU5ZcmV3Wlg2SHBSQmlrdVI4Y0o3N3EyZXdRU2hSNG5XcG1yVVF5THFQaldrcWdHTTRNdXdJQjJtZkRpSXJ4R2tNZFJ5blF0ZTlVT3RmQU1vMnM4MU0yUmp6MmJKZ25Z?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797291603000
   },
   {
    "company": "글로벌파운드리",
@@ -486,7 +486,7 @@
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1795212837000
+   "ts": 1795199149000
   },
   {
    "company": "앰코 (Amkor)",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-18",
+  "asof": "2026-12-19",
   "items": {
    "tf": [
     {
@@ -588,12 +588,12 @@
    ],
    "rf": [
     {
-     "ts": 1792566000000,
-     "d": "10/21",
-     "tag": "동향",
-     "title": "Terafab at Giga Texas: 6 Details That Matter",
-     "src": "BASENOR - Tesla Accessories",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWd2U1RReU5VbTBHTV9ZaXo1Q0tzQVNvLWx3cVZRUG51VTB6cGN4VXJRVkltRDBURTlScldSNTVyNHBvcWJXREdVN2xEbFVaTmN1cTdzekl3dkZmdzBPQTc3ZjRTa3pmeFlZSlplVXFLV0hSUi1kcnhXMGtUUG5LZUxIM05xVDQ?oc=5"
+     "ts": 1797694586000,
+     "d": "12/19",
+     "tag": "투자·보조금",
+     "title": "Tesla's Terafab R&D chip plant cost jumps 167% to $8B in Texas grant filing",
+     "src": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5"
     }
    ],
    "ti": [
@@ -604,6 +604,22 @@
      "title": "Linda K. Wallace Obituary (2026) - Sherman, TX - Waldo Funeral Home - Sherman",
      "src": "Legacy | Obituary",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObW1xdTZqNjRVdWNReFpRX0RXQXFxR294RXpWb2tDVEczZzZKd0VkdzgzbmhhMy1fNU5tR1VkWXJNblI0Q1pHcEVWY0RUaXN6TjJZRnlmQ0t1bEhjNTBzdkdNUXFPN004VlVyN0ZQNTVJeENCdmliVWhwQkpERlhJYlJn?oc=5"
+    },
+    {
+     "ts": 1796342100000,
+     "d": "12/3",
+     "tag": "동향",
+     "title": "Jamestown Square in Sherman takes shape as new phases move forward",
+     "src": "KXII",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEVRcDBEa3dXUE02VFMzMURzWHdMTmtneXhhNDVVQWx4dXVGRkVlTC15aDY4X1RYdGhfWnlDcmhVMG1NUHluX3ZuZi1uVnhGVU1iNWp1d05zZU5vZVNjM0RLZndyNkZmd3Y1UnF4Y1N0RWdYOVo3YUIzakRWNnJfWDlFTDd2a3FPa0xkRzNzVGV1NG1vZ20xQg?oc=5"
+    },
+    {
+     "ts": 1796284800000,
+     "d": "12/3",
+     "tag": "동향",
+     "title": "Mickey Edwin McCollum Obituary (2026) - Sherman, TX - Fisher Funeral Home - Denison",
+     "src": "Legacy | Obituary",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaVVfS0k3WFJQcTUtWlY1U1g5bGF6QmFGbmN1OVE2cUVIVDJvOGlMRTduck9GdE9kaEh5ZzU0b2d2aV93MUhHNGpOc1hzMzVVclVVU3Y4OUNYa1ZNMHVBcGhIWENBLWNaZmdJVEdnalpMd1c2LVZfdnBMRnVzbzE4a0tPVTM?oc=5"
     },
     {
      "ts": 1796201302000,
@@ -3472,7 +3488,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.38993358612060547,
+  "generationtime_ms": 1.1881589889526367,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3488,69 +3504,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "weather_code": [
-    3,
-    2,
-    51,
-    45,
-    95,
+    0,
     55,
+    45,
+    51,
+    3,
+    3,
     3
    ],
    "temperature_2m_max": [
-    67.2,
-    62.5,
-    61.6,
-    68.6,
-    75.7,
-    60.5,
-    53.7
+    63.5,
+    60.7,
+    66.3,
+    77.1,
+    59.3,
+    57.0,
+    63.1
    ],
    "temperature_2m_min": [
-    32.6,
-    36.9,
-    38.5,
-    57.4,
-    54.7,
-    45.5,
-    40.0
+    33.3,
+    41.6,
+    57.3,
+    58.1,
+    45.4,
+    38.4,
+    37.9
    ],
    "precipitation_sum": [
     0.0,
+    1.5,
     0.0,
-    0.4,
+    0.7,
     0.0,
-    2.9,
-    1.2,
+    0.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    11.8,
-    9.4,
-    10.2,
-    12.4,
-    16.2,
-    17.3,
-    12.9
+    6.9,
+    6.9,
+    11.2,
+    19.7,
+    15.7,
+    13.4,
+    16.8
    ],
    "wind_direction_10m_dominant": [
-    294,
-    75,
-    166,
-    155,
-    183,
-    350,
-    331
+    136,
+    162,
+    152,
+    192,
+    345,
+    295,
+    194
    ]
   }
  },
- "updates_asof": "2026-12-18"
+ "updates_asof": "2026-12-19"
 }
