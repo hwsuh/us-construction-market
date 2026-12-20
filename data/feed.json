@@ -1,9 +1,31 @@
 {
  "version": 1,
- "at": "2026-12-19 11:12",
+ "at": "2026-12-19 19:09",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-19",
+   "text": "마이크론, 뉴욕 HBM 패키징 공장에 250억달러 투자 (AMEET MEDIA)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmN3RjaFFpME1talhNLXBzdXM3OUtfMDlCTmxjbFdwY01CQlFvZ1FkeEI4b3ZDNWdoeV9rVmZ2V3h3VHlEMl9wNUt4cE90Q2lIUG0xbF9lYmc2YVh6WE94SnhrQVc2OUs4QXRpQy1ZbW1TZURqckdv?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797722520000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Research FAB",
+   "date": "2026-12-19",
+   "text": "테슬라 테라팹 연구용 팹 비용, 8개월 만에 30억에서 80억 달러로 167% 뛰었다 (위키트리)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abUIwT0FGN0E1eGQ0RENUS3l6NFdkMEZaZTdnU24tQkJXbHJlTmtIaHNJQXMxbl9hYk1zN0lDV0xzTXgyTk1KZnkza3lvaXcwdXRpVkln?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797717600000
+  },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Research FAB",
@@ -13,7 +35,7 @@
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1797694586000
+   "ts": 1797694726000
   },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
@@ -62,6 +84,17 @@
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
+   "date": "2026-12-19",
+   "text": "마이크론, 미국 뉴욕에 250억 달러 베팅…미국 첫 HBM 첨단 패키징 거점 세운다 (한국미디어창업뉴스)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LaWxkUUp2X1ZIRW1xYmlOamNWMTNVS2hMZ0J2aDdIdV9SbWpCMXYwdUJwTm83UHVMMkJ0emZ0WXpzcFNoOWtXaUhpbnN4ZjBUUDRJellzOGJmVlh1akN5QkxtajlCVUREbHJST9IBcEFVX3lxTFBrRndqR1ZxSUN5UXJyNlpMd0dVUER0RlhKYzZ6VnNGY21ueHNIRDd6ajZzZGRvOS1LUlVTbUtsQ0NMUGVsRWJXajVabEVZa1M4aFg2QTJMYklBQXgxcUJzLTlEcU9pLW5mMXZrMzhZZFU?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797665928000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
    "date": "2026-12-18",
    "text": "Micron $100B Clay Megafab: 70% Local Support, PFAS Suits (explainx.ai)",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1l1bHFrS1FDRUJKMDRiWkgwbGhfTHRjaS1fc0g2RUdibl9pVldneFdFdm1mV3RwTHpNYW1FbnpwVnFTU3ZfOGY3ZTZWMUFaczRNaVdhT2VqQXBoaFVTZWJyZ2IwSUNIcUh4Y2MtZFZFVjR0XzVrMndmT014dEdCcUpYMjV6UXBSRDhMT1liNUF3cm4yY0hmOTJBSnk2NEw0Um1mN2NLcUlMUkNadTc2Z3JEaElxQktFMFNLeHZTQQ?oc=5",
@@ -102,28 +135,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797627060000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-18",
-   "text": "Micron's $100B megafab planned in Clay, NY (Briefs Finance)",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlBFay1YanJCSTdpRll5NHBXMnlEWmFsLWZUTXBqdUt4eUsyeG1LVWdWc1VQQ0V3Qk92Y2FtZWJCOVNYMmRLRE05dldWaHVlZzVvZnQxd3BpNWFzWWlUQkdpdzRIMjVLWVIxNEMxNVBqQW9OWURVVzlLYk00TF9tbDBWaHNQcVV1UldCUE1mMDRVZw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797621540000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-18",
-   "text": "Micron’s $100 billion plan to turn New York into an AI chip hub (NewsBreak: Local News & Alerts)",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWJUb0VkdFZOenZINHNScmVwdk82dFZLWnlZQnZpYzhvVjFIblFTamgtM3FLVF9rSEcxaE15NlUwRkNKM3V0YnVJNlRIb0U3NDFwMWdzY0tjRW1YWDVJMkJ0Wm1scVF4T2hRVHlRVlkwTmtrRVZNM0pIVFJCUGd4VXZiLVFXQU9vSlJKT0pweVdKaGt1NWpCZm4tMDZsUWQxaDZUd3d3cERNcVU?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797599849000
   },
   {
    "company": "삼성전자",
@@ -223,17 +234,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797465991000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-16",
-   "text": "스페이스X 자체 AI칩, 테라팹 아닌 TSMC서 생산 추진 (글로벌이코노믹)",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797465767000
   },
   {
    "company": "인텔",
@@ -470,12 +470,12 @@
    "company": "인텔",
    "phase": "Ohio One",
    "date": "2026-11-30",
-   "text": "Leveraging Intel's Ohio campus, SK Hynix plans to build the first Korean-funded DRAM wafer fab in the United States. (Moomoo)",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXg3YmxtZC0wUGxFN0lKWko3S3pzYjZOZnRucHJJaXVtaWlTNzhqaDR0T0kwWFZrRXZZbDJpRFlwYnNENFhEajdVbFloai1waVlWT1ZLSGhuR2VrRkktTDgyT1o3WDZwejh3bWJMUXY5Y0tFeEQ3RUZ3ZlAwZFZhem80dk9pZkl2N3FlVDVyOHpIcXhZZ2otcFJnV244b2M?oc=5",
+   "text": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report (Yahoo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFVJeUtxQkUzaGdiS3FXY25UMDRkS0VDS0F0M1R3bEVkRHo4UTVnS2Y0cWlFekdSdk1TSGVjVFRPbkhNNVdfZ3ZicHVnVlo3S0d1a3hCQ094WWpucUdDVlBJVEJMbHl4di0zY2ZndWpjcm55dGFvQ0tLWnJCajAyZkVjZzVsTzZFeVFQaE5B?oc=5",
    "changed": false,
    "auto": true,
-   "tag": "동향",
-   "ts": 1796044620000
+   "tag": "일정 변경",
+   "ts": 1796025600000
   },
   {
    "company": "앰코 (Amkor)",
@@ -588,12 +588,28 @@
    ],
    "rf": [
     {
-     "ts": 1797694586000,
+     "ts": 1797717600000,
+     "d": "12/19",
+     "tag": "동향",
+     "title": "테슬라 테라팹 연구용 팹 비용, 8개월 만에 30억에서 80억 달러로 167% 뛰었다",
+     "src": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abUIwT0FGN0E1eGQ0RENUS3l6NFdkMEZaZTdnU24tQkJXbHJlTmtIaHNJQXMxbl9hYk1zN0lDV0xzTXgyTk1KZnkza3lvaXcwdXRpVkln?oc=5"
+    },
+    {
+     "ts": 1797694726000,
      "d": "12/19",
      "tag": "투자·보조금",
      "title": "Tesla's Terafab R&D chip plant cost jumps 167% to $8B in Texas grant filing",
      "src": "MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5"
+    },
+    {
+     "ts": 1797693600000,
+     "d": "12/19",
+     "tag": "투자·보조금",
+     "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
+     "src": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYlk3NTVIS0tYSzJpaHY3RlRJT2RfZDdvS0ZQZVVZdEtPWldTQWJWdTBJVlUyRVE0dzZWd2sxV1hhbXU2a3BFV0VrUEVJZXNPZ2dSQkVYSGpIamxhTENqMUxfZU5CcUozUlhCUlZfb1BEUkFmSnlFVnA2R1VrV0lsMUpVcWVEU3g5U2dTeFRKWS1FY2xBWkNMRjVIRXJtNmo0Sllqa3FpMFdFaXFZNkJWbUZnNFFOR29qelg2TVBnZl9WbDVvdU9XZm1icUZoTW5lSGE2SnZsekJOOS14UXhPMld0UTVqQndqSmV4SFQ1VnFPT2VGQklyam5wNVJZeTVnSnc5UjFacmNVdElHQTVHeDZFaHBvSzJsRWpNMGlKU0d0bXVPZkxKVFV0b0wwMXRnb2ZWSWRoZmR0M0V3dGZydFFhN1kxeDluWlpuTWlKUTYzb2xpajZRcXpn?oc=5"
     }
    ],
    "ti": [
@@ -3480,15 +3496,15 @@
   ]
  },
  "fx": {
-  "v": 1343.957739,
-  "at": "2026-12-19 09:02 (KST) 갱신분",
+  "v": 1342.842251,
+  "at": "2026-12-20 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.1881589889526367,
+  "generationtime_ms": 1.085519790649414,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3513,58 +3529,58 @@
     "2026-12-25"
    ],
    "weather_code": [
-    0,
-    55,
-    45,
+    3,
+    3,
+    63,
+    53,
     51,
-    3,
-    3,
-    3
+    0,
+    1
    ],
    "temperature_2m_max": [
-    63.5,
-    60.7,
-    66.3,
-    77.1,
-    59.3,
-    57.0,
-    63.1
+    65.1,
+    61.7,
+    68.1,
+    74.6,
+    61.4,
+    57.8,
+    64.9
    ],
    "temperature_2m_min": [
     33.3,
-    41.6,
-    57.3,
-    58.1,
-    45.4,
-    38.4,
-    37.9
+    44.4,
+    58.0,
+    60.1,
+    41.0,
+    36.3,
+    39.3
    ],
    "precipitation_sum": [
     0.0,
-    1.5,
     0.0,
-    0.7,
-    0.0,
+    5.05,
+    2.2,
+    0.1,
     0.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    6.9,
-    6.9,
-    11.2,
-    19.7,
-    15.7,
-    13.4,
-    16.8
+    7.7,
+    9.5,
+    13.5,
+    18.3,
+    16.8,
+    15.4,
+    21.8
    ],
    "wind_direction_10m_dominant": [
-    136,
-    162,
-    152,
-    192,
-    345,
-    295,
-    194
+    188,
+    164,
+    145,
+    193,
+    336,
+    257,
+    193
    ]
   }
  },
