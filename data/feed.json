@@ -1,9 +1,20 @@
 {
  "version": 1,
- "at": "2026-12-19 19:09",
+ "at": "2026-12-20 11:25",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-19",
+   "text": "머스크 테라팹 투자비 167% 급증…테슬라 반도체 연구시설에 80억 달러 투입 (제민일보)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmdPU1NBU21FV1QzaC1xUUYzTlJqMmh3SDNzaDVhSHRYOGpjd0o5alJZeTd2Zm9DZHZjMTRGa3ZyOGFsanBtR1AzN1o2dDQ5cHNld0RzZDdVcGpuSnUyT3owTzlVblE?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797737259000
+  },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
@@ -71,6 +82,17 @@
    "ts": 1797678976000
   },
   {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-19",
+   "text": "Micron Plans $25 Billion HBM Packaging Plant in New York, Expected to Create 18,000 Jobs｜Semiconductor Geek (note)",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WdzhVcjFwaGlMNXZ3eHZCOU1ndk05WHlLT0dDTDVxS2tNUERCY3pjdzBRMjVQOW1sR2NPQ2RKRGt6OGx6TFl1VU9GTWJHbm9nUTVKTmhXNkNsOGdyTFpsbjZtNjVDdw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797674400000
+  },
+  {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Phase 1",
    "date": "2026-12-19",
@@ -124,17 +146,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797629433000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-18",
-   "text": "Micron $100B Megafab Transforms Central New York (Briefs Finance)",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUJkdEZGS0Y2YUM4R01kdXN2S1V1YlljNVBtMGd0UkVEN2VZNVJYRWlRM21DZkROUDdrSzhyeTh1bWVud2Y5MVRQNFl1S0JROURRYUNaQmZkakhNNGlLRWZFRlpZeGozT0VFbUhSd1B4RUx4eVNUOWpvekgyUmpHR2hZMHc1Y29hUGNUQ2cxSmc4UQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797627060000
   },
   {
    "company": "삼성전자",
@@ -223,17 +234,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797469837000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-16",
-   "text": "스페이스X 자체 AI칩, 테라팹 아닌 TSMC서 생산 추진 (초이스스탁US)",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WcHREakNTLW5pd0NyM1RGNkdsZ0R4Y2lSME85QkZsTXVOMmw5TVg1eFlsdjB1V1dKRlpWWmtvNFJPZWNaN2NpbWxzR3Q4eDZDSjRLVWxJb3V6MjN2YlN5S2RIXzRZVjg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797465991000
   },
   {
    "company": "인텔",
@@ -534,9 +534,17 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-19",
+  "asof": "2026-12-20",
   "items": {
    "tf": [
+    {
+     "ts": 1797737259000,
+     "d": "12/20",
+     "tag": "투자·보조금",
+     "title": "머스크 테라팹 투자비 167% 급증…테슬라 반도체 연구시설에 80억 달러 투입",
+     "src": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmdPU1NBU21FV1QzaC1xUUYzTlJqMmh3SDNzaDVhSHRYOGpjd0o5alJZeTd2Zm9DZHZjMTRGa3ZyOGFsanBtR1AzN1o2dDQ5cHNld0RzZDdVcGpuSnUyT3owTzlVblE?oc=5"
+    },
     {
      "ts": 1797481200000,
      "d": "12/17",
@@ -554,12 +562,12 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5"
     },
     {
-     "ts": 1797394177000,
+     "ts": 1797386400000,
      "d": "12/16",
-     "tag": "동향",
-     "title": "Terafab Texas tax incentives: what each figure means",
-     "src": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
+     "tag": "투자·보조금",
+     "title": "Texas Wins TSMC's Next $22.6 Billion Chip Campus Near Musk's Terafab",
+     "src": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZuekUyZlR1ZzNnTEZyZVBtdGhwb251a1lJZnJqTzJ3R1Fjc1g5SVFUWkhwTjZDVHZVZXh2X1AwUWRfSzlxWTNDNVRyblROa0djTmJoNTBRUG9hZEFlb2tiMUtzMjNzblhsaHBXbFhxWHd1RXdVUGwxUFFCX0pnRG41UUFvaE9Obm5CWk54RlN0WHZhZHdmeFdQUm9FTC1EMzZObDZia0s5akYz?oc=5"
     },
     {
      "ts": 1797368640000,
@@ -576,14 +584,6 @@
      "title": "Tesla & SpaceX Terafab: $16.8B–$25B Texas AI Chip Foundry, Intel Backup Plan & TSLA Stock Impact",
      "src": "theoptimist.news",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5"
-    },
-    {
-     "ts": 1797289620000,
-     "d": "12/14",
-     "tag": "동향",
-     "title": "What to know about Terafab, expected to become the world's largest building",
-     "src": "Bryan College Station Eagle",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NTSWZrNE1pMnQ1SjNRUzFjM21iNzU4QlVCc3doZzdocjlTa1B3WGtadER2X1dfZUZ4YkJfWmdUNC1qaTU4dF9wMzZvakx4bmp6VkJ0MmU3WHRTbmJ0b2V3dTVMVkZpcjZob3hsN0I4cngwOVF2cXhveUNBekxFWlB3T3lwRzFCb3NPQ25SWjI0M2xMaE5JSUFMdHBqV0ln?oc=5"
     }
    ],
    "rf": [
@@ -3504,7 +3504,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.085519790649414,
+  "generationtime_ms": 1.0401010513305664,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3520,67 +3520,67 @@
   },
   "daily": {
    "time": [
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "weather_code": [
-    3,
-    3,
-    63,
     53,
-    51,
+    61,
+    53,
+    80,
     0,
+    3,
     1
    ],
    "temperature_2m_max": [
-    65.1,
-    61.7,
-    68.1,
-    74.6,
-    61.4,
-    57.8,
-    64.9
+    63.6,
+    67.6,
+    76.1,
+    62.7,
+    57.9,
+    65.2,
+    70.2
    ],
    "temperature_2m_min": [
-    33.3,
-    44.4,
-    58.0,
-    60.1,
-    41.0,
-    36.3,
-    39.3
+    48.2,
+    58.8,
+    59.7,
+    40.9,
+    35.0,
+    38.8,
+    49.1
    ],
    "precipitation_sum": [
+    0.7,
+    2.1,
+    1.9,
+    1.3,
     0.0,
-    0.0,
-    5.05,
-    2.2,
-    0.1,
     0.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    7.7,
-    9.5,
-    13.5,
-    18.3,
-    16.8,
-    15.4,
-    21.8
+    9.6,
+    10.6,
+    17.6,
+    21.2,
+    19.3,
+    22.2,
+    16.7
    ],
    "wind_direction_10m_dominant": [
-    188,
-    164,
-    145,
-    193,
-    336,
-    257,
-    193
+    163,
+    171,
+    191,
+    319,
+    269,
+    187,
+    290
    ]
   }
  },
