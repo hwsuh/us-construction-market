@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-20 19:22",
+ "at": "2026-12-21 15:10",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-21",
+   "text": "하청 업체 직원 사고에 테일러 공장 가동 중단?…삼성전자 \"가동 시작조차 한 적 없어\" (리버티코리아포스트)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5TXZkbnNoNmxlVnJoZS0xejNndW5Wb2hvZEZOYlVKYTNfdFZrSHlJZGhLMldxblN6THNld1g3U1JLUWNuS3dUaE1vaU4wb2tWNzZSRDFsTTZ0TkZBOHN1RUdYaHU?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1797838705000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Research FAB",
+   "date": "2026-12-21",
+   "text": "Tesla's Terafab R&D investment surges to US$8 billion (digitimes)",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3MxVzZlb28wMHl6czFwcE02aUp4WFVlYzRuN1NxdFQyR0V0WmxSVlhLbzVSMXZsYVNEWVJDUVNfLVBrTm9KYTVyNFJhQnk0V2JIWF9TREdmYkphb0h0Sl91T3BycHMxZlREMnB6dTNRVm5mcElPRUtkemF2dlBhcTJORWx0WUJaQzdVcUpRMk9DRGc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797835500000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-20",
+   "text": "삼성전자, 美 테일러 캠퍼스 인프라 확장 박차…제2주차동·사무동에 1400억 투입 (더구루)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rclZNVzFHZGxSdDFPTUJYNFRBcmtPSGNJTzdwbDNTTWxKM3NSVEU1ejQtdUE3OHVCSVNkQ3BJckhnTW1BeXFEZlpjc0tkNEhJTWpJYkpVcW9OVnQtaUJ0ZEJzNA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797831108000
+  },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
@@ -14,6 +47,28 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797791700000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-20",
+   "text": "TSLA Stock Slides As Retail Turns Cautious Ahead Of Q3 Deliveries — But Musk’s Terafab Is Moving Fast (Stocktwits)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbExPOG1FUkduOFhoQktDVFZqT1Z4RHd6Y1pzMzdUN1JnQVpKLTlTMXpoOUlfa1lnc3pWb2NDQkVWclBBWjdTTl9zLWlSVmZxMjcxdHUybU9lekFGUWRnTkw3Q2RVME94RWU0WXhHNUhjd25qSmw1VVUwRGFSVFVBXzBINGVxMU1IeGF6Q1ZwOEo1Z20xenNTbHEtbVZ6Zm9kVGUwYWNBZGlTenpYZXdHQnM4c2NmWV9NalRQQ0c3ZWwwSWRyQjQ1QQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797777941000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-12-20",
+   "text": "SK하이닉스 미국 인디애나주 메모리 반도체 패키징 공장 조감도 (전자신문)",
+   "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQYkNwR1NIUmZVLU4tcV9EaC1ub1B0T0lkbi10RXZuRUxaa2NtUmgzX1cwWGkyZ2pHa1FjVkJMeXBrc2ltcU5wU3psZGdWeTFJSlhPekdEeXNDbThmS1lOSS1zWVR3OGExOFFTWHNEWURsU1gyNy1OTEkyYkFZR2FkaVdyNDNoajhPY1lzX1l4WE1NdV95Rzl6bHZ0YnM5T0hFVnFfblc5ZkREdnFHMnVBUE1yQ2NYNWQ1UlBzNUhKbmhLLWgzWVczMnFfTDBKZk9EUEZITkVvN0xHNnJfU3QyZE41QkRjelZlRV9qaU42UGtsRTlCMVZ1dlRqdXR1aHJmU0ZaM3duTzdSUHVidWVzLTAzbVl4RnhaOG90MkY1eFNQS2Q2OUhMbFNTeFJjM0VYWF8ybHlWcU5XZWFRd3MtelVXWDR1MlhGRFltWVYwQnZ1UFY1N29WMk9fMWpiUnRrdkt6bkxpV2VQSnY2YnVITDVTRWpmZ3ZBZ0hIMGhrSldmZjVVUUtGRTUwYXB2WGRRS3RidDV3OUtoY2VzeVBQMlpZY3JmVVY4bzhJSU9qU1V5bjQxRW5qSnh2QzQwTFM1Sk4wOGdjTTFaRHZtbGhINll5YVBmeVQxeldjMkIzUi1UVzgzN0V6aEN4Mzdub0w5cGtkcnppYldacTFqZWZLaWpyQkhRWEpKeDR2dldBUzlfYV93aFc3QktlaG9qRnRoQWNUTk5NLXlFZ2IwQTVRVWhpdUpPTWsyWnNWSXBnNGd0QzZac1Q0Wm01RkpmTDRfRkRrQjJQZEhpaEhuZGtIckRrY29ZTFdZaEpzXzFyYmFsU2hyVm1vYUwyS3FkUFR1b2hBcllPUk5oZVZiVTRyUzJjOFBKUXEzWTFtUWtkNlQzRndPNzVORW1MSkZ6bUg2c3luWnJGNUR3dzE4QkZ5Qk1qYzN4Q2R2Mk5ULXBxbWZEUDAxX1Q1NjJGMWJOVGhZaU5TWWMxVEN2aGVoNmRNSGxJbFFTRzJCUFRGRHFoYW1TeWdBMVhfRE40WmFsWng1R1k3U0lNS3FxNm1ySldUaG9DYi1yUnprUzVFeW1QZi1BUQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797776972000
   },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
@@ -69,28 +124,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797704874000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Research FAB",
-   "date": "2026-12-19",
-   "text": "Tesla's Terafab R&D chip plant cost jumps 167% to $8B in Texas grant filing (MLQ.ai)",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797694726000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-19",
-   "text": "Tesla's Terafab Chip Fab Cost Surges 167% to $8 Billion as Texas Buildout Accelerates (BigGo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMZFMxbDdFdVRGdVNZd2M2VTVYQll0R3V4aGVkTTctU3FveEJ6SHo0OVR5aF9lMVFNOUM0Qzk3d0o2WWxOcnloSWVVam9TemNMTldTUkxlc0x6SHpocFdoVEUxVjlrV0xZek93LUI5ZDM4NUVfMFE?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797694500000
   },
   {
    "company": "마이크론",
@@ -181,17 +214,6 @@
    "ts": 1797557560000
   },
   {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-17",
-   "text": "삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점 (서울경제)",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYa290S1I5OXVpd1JEYTA3Tk42T0NNV18wSmFzZEVxeW1OdG53LU1VOE9YcW9adjhtVkF5QVR1YjdIWTRLdDJiOVZNNHVXYzNZMVVV0gFTQVVfeXFMUFhrb3RLUjk5dWl3UkRhMDdOTjZPQ01XXzBKYXNkRXF5bU50bnctTVU4T1hxb1p2OG1WQXlBVHViN0hZNEt0MmI5Vk00dVdjM1kxVVU?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797555460000
-  },
-  {
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-17",
@@ -203,15 +225,15 @@
    "ts": 1797552720000
   },
   {
-   "company": "삼성전자",
+   "company": "TSMC",
    "phase": "",
    "date": "2026-12-17",
-   "text": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan — adds 2nm-and-below logic, HBM base dies, and packaging support (Tom's Hardware)",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOTBDS3R0Z3pBUzFMUnJ3VFlseGRGUS1xTFZsTHZwT05xUjY0SzBNdzFueEk1MzhYRV9jLVNoQ19WTGVwX3BMTDF4aWp4NUo0bmlkOGxTU2drT0x5ME9peUw0ejU5ZTk0YUd6LWM2TFR0cVVHVFBkbkJmSnVmNjFOaXJ0ZUxjNlRma2p0dXpJSUVSMVdqNnZfSzM1ckhhZVl5cFRhZXM3eHdQa01RZWRRNmFLMGRid1NCQURSS0lqaW9OVjJBY1o3dGV5WEdCTUw5Z1JITERHMEpVdmpYODlQQkVKV3p6UWJaU0JCVE01NjRoaFkwU3VIQlQxdGZ1MUJySlV6NVdJM2ZBVmlaLUNXdTdXR0I5dDYxdjJEaVRoRQ?oc=5",
+   "text": "TSMC Weighs Adding Six More Fabs in Dallas, Texas, After Arizona (BigGo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZURjOGhsLTRPeUFzOTNvNjZuMFhlNlY3ekdYYTNhQ1hiNGxEcVZJMHc5VmpWZnpadVhURWdUVFQweE5LaUpjNjFYb29oNFE1YXhnZnNGaHlwX2xhR2RYVmh5RUlxV05JaV9EcktSR1ZyS25qWWc?oc=5",
    "changed": false,
    "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797512700000
+   "tag": "동향",
+   "ts": 1797533899000
   },
   {
    "company": "인텔",
@@ -346,17 +368,6 @@
    "ts": 1797409260000
   },
   {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-16",
-   "text": "대만 TSMC, 美애리조나 이어 텍사스에 공장 건설…30.5조원 투자 (연합뉴스)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ycTI2cDYydmpFWlk0Q243dWtjcVhKNjVfdjR0bzdyU0NIRkhHMnFYRHNBWDlLdU12MGFBU2VGbzBGcHlBLS01RS1FenZQMXh3RWxZNnNBc3FpUkHSAWBBVV95cUxNa3NqM1A4X2RsRkI5NGhqblhra1IwU0UtZ2d6em9BRDlOaWtjbDg2VjhyV0RyLWtCRmk3ZnlIQmhweUZCWXcyYVRucUozNFpOV3NfNmZ3TW5zRkJTZVRqWEU?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797409128000
-  },
-  {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-12-14",
@@ -404,12 +415,12 @@
    "company": "SK하이닉스",
    "phase": "첨단 패키징 팹",
    "date": "2026-12-09",
-   "text": "SK hynix West Lafayette Invests $55,000 in Scholarships for Ivy Tech Lafayette Students (Newsbug.info)",
+   "text": "SK hynix West Lafayette Invests $55,000 in Scholarships for Ivy Tech Lafayette Students | News (Newsbug.info)",
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZlhoX0xsWEdyaHF4YlJmN0N6WDdqQ3lWNDlrQ3VVZVF4dHQ2Y2gyU2t5U2NqVjBGTTkyZnVfOUZPLVpydVVBMFcxMGZaYzNNZkpsdUxfR1NKdHRzOWNxUjZEa0psOWNGVXFYejhnbVpRczlGWnRBMmNrLXh4aDkyanFMRzhZUUcybmlncHRJbDlFMWE1S2hmajdTcGtDQ3lKWFZUY3pmN3RVYl83MXNHR2NPZTBTMDJQNmxGNk1DZktXYUpGbTVwLUVGS2xiZjhRZ1l2NWNLVkFKcE02eF9ndGFuR21ha3FoQmtUdS0ydnZtYTJCeE01blVBNktXQU1UTGJaYnEwRk1ETV9oZGdlOTFwcV8yaS1mVFQ3cQ?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1796826900000
+   "ts": 1796803200000
   },
   {
    "company": "텍사스 인스트루먼트 (TI)",
@@ -454,17 +465,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1796405400000
-  },
-  {
-   "company": "SK하이닉스",
-   "phase": "첨단 패키징 팹",
-   "date": "2026-12-02",
-   "text": "West Lafayette officials OK SK hynix inspection agreement (Yahoo)",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUZPTFhmRUs5c0I1dDJwZURzNnJvOExDWHl0dktqQmF1b1lNcnVnakh4WFN0UGdYS3haQ0dEQlpGanJkNy1tMW80QnZQTDdNQ0dFdHF4SUF3eXhhcHlxZGdTMlFNc0ZJeWR3WDA4bHBCMjNwN0JscGFfLTZZTXJBTzJnWXBHVko5WWlkcA?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1796226310000
   },
   {
    "company": "인텔",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-21",
   "items": {
    "tf": [
     {
@@ -554,12 +554,12 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmdPU1NBU21FV1QzaC1xUUYzTlJqMmh3SDNzaDVhSHRYOGpjd0o5alJZeTd2Zm9DZHZjMTRGa3ZyOGFsanBtR1AzN1o2dDQ5cHNld0RzZDdVcGpuSnUyT3owTzlVblE?oc=5"
     },
     {
-     "ts": 1797704874000,
+     "ts": 1797706133000,
      "d": "12/19",
      "tag": "투자·보조금",
-     "title": "Musk’s SpaceX and Tesla Commit $16.8 Billion to Massive Texas 'Terafab' AI Chip Plant",
+     "title": "Musk’s Texas Empire Eyes $10 Billion Solar Plant Alongside Historic Terafab Chip Complex",
      "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GYk5uLUVfTm45elVDRnhsa1l2aXpSaUVCNmNQTGxPbDAzaG9FcWtOX3c0UkpGQjJRSkhES0pmX2ljd0VnbUNTRTRqQ3gtSnVoZDBfb2lWNFNBeUY2VjVsYmg0TTBVWWprSXJ4dHRkcDJTQXN6Y1E?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqY2VaMTZwalhTZ05RQ0luWGdLSnE3N3hkRlBMSFBkb2M3UG5FOEVHMVJrNnhPWDY1YlBiLWpJS2owWnV2cUpucC02Tzg3bXllR3NnZ0YtM2tqc0JzLVF6ZmRmc3ZOVENKdjZzM3NJbWhEb0pzRnc?oc=5"
     },
     {
      "ts": 1797481200000,
@@ -614,6 +614,14 @@
    ],
    "ti": [
     {
+     "ts": 1797580800000,
+     "d": "12/18",
+     "tag": "동향",
+     "title": "Lynette Dockery Norvell Obituary (1940 - 2026) - Sherman, TX - The Herald Democrat",
+     "src": "Legacy | Obituary",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGFHZzc2Q0RncUFRejBXem1oTy16SnZCbXlLTU16YWNtR09sVDVhX19BZUxlUmNyZXdmMXQ0R2JscTNzNW5EdkswWTl3TEdMOUVNdHhkdW94OExVcHl5WXZ6LVdUcGlWYlVRWDRYZW9OZXk5SHhwNjhpZURld2g4NElFOGZwcTdIRTFqOHZtSURvTFB1cGZqblJPb1JvajVlUHdn?oc=5"
+    },
+    {
      "ts": 1797287824000,
      "d": "12/14",
      "tag": "동향",
@@ -652,14 +660,6 @@
      "title": "Carol Sue Morris Obituary (2026) - Sherman, TX - Dannel Funeral Home",
      "src": "Legacy | Obituary",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHdvVEU5cmZGejNzcGc4M0w3WjY3QVdiWFlWek5FMjl6NFhPRVdTVjY2bnpMZzVwczhnS21IT2xJX0tKXzdodWhULVVzSG4wbTVYd20teWlreExHUEYtZUxOZnBscmlXOVhva1ZWZDcwUEt0SHU0eVY5cEhpNms0Mg?oc=5"
-    },
-    {
-     "ts": 1793952000000,
-     "d": "11/6",
-     "tag": "동향",
-     "title": "Salsa Tex-Mex announced for Sherman as more restaurants come, starting with Bubba’s 33",
-     "src": "KXII",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGFQRG1zbms3aGUxclpjMFJjNDVxWHMwVXo2OTF6NXFQZzZRU3FPbkV1MFdCTjI4ME56YlpXRmptdWlrc211TTR6Y2Z3blo2R2FwUHdGdTNvTUJfa3FOb2duakNxaU5JaHNscEpNUTZTTUVlbmE5Smgyc2wwcTAyc2FPbXh4TTFXQk5MQVNsdXFtWFB6a3lrQ3Y3cGlYQ0RwVEc1OFdLUGZ5S0FaYjRv0gHDAUFVX3lxTE9aSEFOVzFXSUR4Z0RVa3I5R0lmeDlLTEJfVEZVTXlxbXJVZjd5dDZjTGxCeDVNaE1RaTQweVJFVElHRXpCSFotVE5OSzVFb0pkUG9xRW5URXp5a3ZwNWhFVmluV0VfeGFLcURYcDZlcU5nUXc2dlNVSmNtWE9vZlFaNWY4N18zREdSSHBhMmR0RDJVWnNtYV9uRFNrS0t4UDgydEJHYW1ob2dXcG51M3k3aktSUVoyeGM3RzdmU2lxc1RaTQ?oc=5"
     }
    ]
   }
@@ -3504,7 +3504,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.40209293365478516,
+  "generationtime_ms": 0.3705024719238281,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3520,69 +3520,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
    "weather_code": [
     45,
     51,
-    53,
-    51,
     3,
+    0,
     3,
-    0
+    0,
+    2
    ],
    "temperature_2m_max": [
-    64.7,
-    67.4,
-    75.3,
-    62.7,
-    56.6,
-    63.0,
-    66.2
+    67.5,
+    64.0,
+    59.9,
+    55.9,
+    64.8,
+    73.9,
+    75.9
    ],
    "temperature_2m_min": [
-    48.2,
-    58.3,
-    59.3,
-    41.6,
-    34.1,
-    38.4,
-    48.2
+    60.0,
+    58.4,
+    40.1,
+    33.8,
+    37.6,
+    50.1,
+    53.1
    ],
    "precipitation_sum": [
     0.0,
     0.4,
-    1.73,
-    0.2,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    12.2,
-    11.9,
-    19.1,
-    20.2,
-    20.0,
-    21.3,
-    18.7
+    12.0,
+    14.7,
+    22.5,
+    15.0,
+    22.8,
+    15.3,
+    12.8
    ],
    "wind_direction_10m_dominant": [
-    170,
-    155,
-    188,
-    323,
-    286,
+    164,
+    192,
+    324,
+    302,
     187,
-    321
+    203,
+    187
    ]
   }
  },
- "updates_asof": "2026-12-20"
+ "updates_asof": "2026-12-21"
 }
