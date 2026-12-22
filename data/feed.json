@@ -1,9 +1,20 @@
 {
  "version": 1,
- "at": "2026-12-21 21:23",
+ "at": "2026-12-22 13:28",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "마이크론",
+   "phase": "ID1·ID2",
+   "date": "2026-12-21",
+   "text": "Micron commits $90 million to accelerate Lake Hazel Road Extension and Orchard Street realignment projects in Boise (DQ)",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT0laZnN3NVRBRVdrU0FtSE9uMjFWeEw3dWpoNzBtSmJyRDJ0NzR4SGkta3JZMHJiS0cyYkF0cGQ1MldYMi02R2RnSjQ2Nl9BRUdxTTIyc3VFSVlsRndlV1lCaUhybU84c25wWS1NbmpXQi1HUVhIZzh3RVVXdXM2bF9HeFNrd3B4azJhT2NqRFFrcExpQ3F2RG5UTzRwWWY0Ui16NjA3RXZjVExKSGlxd05EUnJJbW9DcTNCR0JRY0x0N0dqYXhmUDNTTEJmODJQeTF5QUJNMGxzLTVtSkhYUlFDQ2ltSG13c3pzRFk5VU1oV2Ri0gH0AUFVX3lxTE1PSVpmc3c1VEFFV2tTQW1IT24yMVZ4TDd1amg3MG1KYnJEMnQ3NHhIaS1rclkwcmJLRzJiQXRwZDUyV1gyLTZHZGdKNDY2X0FFR3FNMjJzdUVJWWxGd2VXWUJpSHJtTzhzbnBZLU1ualdCLUdRWEhnOHdFVVd1czZsX0d4U2t3cHhrMmFPY2pEUWtwTGlDcXZEblRPNHBZZjRSLXo2MDdFdmNUTEpIaXF3TkRSckltb0NxM0JHQlFjTHQ3R2pheGZQM1NMQmY4MlB5MXlBQk0wbHMtNW1KSFhSUUNDaW1IbXdzenNEWTlVTWhXZGI?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1797908437000
+  },
   {
    "company": "삼성전자",
    "phase": "",
@@ -157,17 +168,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797665928000
-  },
-  {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-18",
-   "text": "Micron $100B Clay Megafab: 70% Local Support, PFAS Suits (explainx.ai)",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1l1bHFrS1FDRUJKMDRiWkgwbGhfTHRjaS1fc0g2RUdibl9pVldneFdFdm1mV3RwTHpNYW1FbnpwVnFTU3ZfOGY3ZTZWMUFaczRNaVdhT2VqQXBoaFVTZWJyZ2IwSUNIcUh4Y2MtZFZFVjR0XzVrMndmT014dEdCcUpYMjV6UXBSRDhMT1liNUF3cm4yY0hmOTJBSnk2NEw0Um1mN2NLcUlMUkNadTc2Z3JEaElxQktFMFNLeHZTQQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797638400000
   },
   {
    "company": "삼성전자",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "items": {
    "tf": [
     {
@@ -552,14 +552,6 @@
      "title": "머스크 테라팹 투자비 167% 급증…테슬라 반도체 연구시설에 80억 달러 투입",
      "src": "제민일보",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmdPU1NBU21FV1QzaC1xUUYzTlJqMmh3SDNzaDVhSHRYOGpjd0o5alJZeTd2Zm9DZHZjMTRGa3ZyOGFsanBtR1AzN1o2dDQ5cHNld0RzZDdVcGpuSnUyT3owTzlVblE?oc=5"
-    },
-    {
-     "ts": 1797706133000,
-     "d": "12/19",
-     "tag": "투자·보조금",
-     "title": "Musk’s Texas Empire Eyes $10 Billion Solar Plant Alongside Historic Terafab Chip Complex",
-     "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqY2VaMTZwalhTZ05RQ0luWGdLSnE3N3hkRlBMSFBkb2M3UG5FOEVHMVJrNnhPWDY1YlBiLWpJS2owWnV2cUpucC02Tzg3bXllR3NnZ0YtM2tqc0JzLVF6ZmRmc3ZOVENKdjZzM3NJbWhEb0pzRnc?oc=5"
     },
     {
      "ts": 1797481200000,
@@ -584,6 +576,14 @@
      "title": "Terafab Texas tax incentives: what each figure means",
      "src": "NeoTeo",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
+    },
+    {
+     "ts": 1797386400000,
+     "d": "12/16",
+     "tag": "투자·보조금",
+     "title": "Texas Wins TSMC's Next $22.6 Billion Chip Campus Near Musk's Terafab",
+     "src": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZuekUyZlR1ZzNnTEZyZVBtdGhwb251a1lJZnJqTzJ3R1Fjc1g5SVFUWkhwTjZDVHZVZXh2X1AwUWRfSzlxWTNDNVRyblROa0djTmJoNTBRUG9hZEFlb2tiMUtzMjNzblhsaHBXbFhxWHd1RXdVUGwxUFFCX0pnRG41UUFvaE9Obm5CWk54RlN0WHZhZHdmeFdQUm9FTC1EMzZObDZia0s5akYz?oc=5"
     }
    ],
    "rf": [
@@ -613,14 +613,6 @@
     }
    ],
    "ti": [
-    {
-     "ts": 1797580800000,
-     "d": "12/18",
-     "tag": "동향",
-     "title": "Lynette Dockery Norvell Obituary (1940 - 2026) - Sherman, TX - The Herald Democrat",
-     "src": "Legacy | Obituary",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGFHZzc2Q0RncUFRejBXem1oTy16SnZCbXlLTU16YWNtR09sVDVhX19BZUxlUmNyZXdmMXQ0R2JscTNzNW5EdkswWTl3TEdMOUVNdHhkdW94OExVcHl5WXZ6LVdUcGlWYlVRWDRYZW9OZXk5SHhwNjhpZURld2g4NElFOGZwcTdIRTFqOHZtSURvTFB1cGZqblJPb1JvajVlUHdn?oc=5"
-    },
     {
      "ts": 1797287824000,
      "d": "12/14",
@@ -3504,7 +3496,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 1.0097026824951172,
+  "generationtime_ms": 0.3349781036376953,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3520,43 +3512,43 @@
   },
   "daily": {
    "time": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weather_code": [
-    61,
-    45,
+    3,
+    3,
     3,
     0,
-    3,
     0,
-    0
+    2,
+    2
    ],
    "temperature_2m_max": [
-    69.3,
-    66.3,
-    57.3,
-    56.3,
-    64.5,
-    73.2,
-    75.7
+    71.9,
+    64.2,
+    57.1,
+    63.8,
+    73.4,
+    68.2,
+    68.7
    ],
    "temperature_2m_min": [
-    60.0,
-    57.3,
-    39.3,
-    34.1,
-    38.2,
-    49.3,
-    55.0
+    60.7,
+    36.1,
+    31.4,
+    37.8,
+    48.8,
+    50.2,
+    45.5
    ],
    "precipitation_sum": [
-    1.8,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -3565,22 +3557,22 @@
     0.0
    ],
    "wind_speed_10m_max": [
-    14.7,
-    16.1,
-    20.4,
-    15.9,
-    23.0,
-    17.1,
-    13.5
+    15.0,
+    20.8,
+    18.5,
+    21.2,
+    19.3,
+    12.1,
+    8.7
    ],
    "wind_direction_10m_dominant": [
-    160,
-    193,
-    332,
-    286,
-    189,
-    197,
-    188
+    191,
+    327,
+    288,
+    191,
+    205,
+    11,
+    61
    ]
   }
  },
