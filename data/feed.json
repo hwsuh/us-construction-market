@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-22 13:28",
+ "at": "2026-12-22 20:37",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-22",
+   "text": "제이엔비, 삼성전자 美 테일러 팹에 진공펌프용 스태커 공급 (팍스경제TV)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oVTkzTTNnaklRaHN2TDdwVW5PRGt0QUVJWkVIRjBfaHZXWTBKNkZlX0xrZmsyRkhGNDc2bkNXRElwa0dwNnJsOHB5amZyWndKTEgwUkNQM0o2aFdhclVBcU8tS3JZRWc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797989925000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-22",
+   "text": "[기자수첩] 테슬라 20만 달러에 흔들린 테일러…삼성전자 2나노 양산 시험대 (센머니)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TF95TGhZUXFaSjBGNndmUnRQOFQtZTNLNnJVdEhfVHhXNjNST21KRmVBVU5Fd3d2dUZwR2RBSnVoSkZMTUJQTnhoRU9rTXBZb0NxRjUzWVkzOXhVaU53YV8zaXJIUDBwc2FYQQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1797984000000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-22",
+   "text": "삼성전자 DS부문 전략회의⋯HBM 증산ㆍ테일러공장 양산 과제 (이투데이)",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9scW1GTEhfTEZESVhiTTlrd0ZMb3FTZXNzVV9kTFlrdkRvRmxVc29NV1dTZlRvVlRJOTZxRjBURGFvcFZtYjZaYi1kMkhIQmRoUEM3MQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1797969600000
+  },
   {
    "company": "마이크론",
    "phase": "ID1·ID2",
@@ -179,39 +212,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797629433000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-18",
-   "text": "Samsung plans $75 billion investment in three more Taylor chip plants (Austin American-Statesman)",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2dVcDZoVGtJNTZnOTlrNmRjRHJNaHhfSDhtVkgxMHVJUGxfRkRCVFZhSC1KNUJWWnM3dlJfSFRXMEViakc4eTBjaThWVnJncFNmVnFncUNrUW1nTzcybGJHR3VtY0NxSms4MFEtenhVbnZzNjROYTBic2hlVi13Q1NsSFdmTXhIaFhrTWJBaEpjQlJaNjRBdkNlakhHeGQ1WDk5R0l0VTliUGtJ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797595310000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-18",
-   "text": "삼성전자, 美 테일러에 130조 추가 투자…한미 분업으로 주문형 HBM 선점 (위런치)",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ISktTT1lGRGJNU1JuNkluMm45dWlwQU9wWU91SnpqdzhuUDhtb3JNcjlYb2xOSVRkMDBwaTVuRG53OVZiUm1EeDFBTVpWSGx5UDByQUE1U2VRRjR1WkpMZXVxSzY?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797578271000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-17",
-   "text": "[위클리오늘] 삼성전자, 미국 반도체 투자 181조원으로 확대…테일러에 첨단공장 3곳 추가 (위클리오늘)",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfS1pnNG1IMDF1SWlIS3pqOEkwSkdSWkNqLWFfZGZNNVA0cVhzcmRaTDhfeFZHWE1zeGlPWlpxbjdCemJTMjJwbW56Ym1udzBTS2VFNlpJWEx2YW1obFhZeHJVRHVUZm93RmlBWThR?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797557560000
   },
   {
    "company": "인텔",
@@ -3488,15 +3488,15 @@
   ]
  },
  "fx": {
-  "v": 1333.076404,
-  "at": "2026-12-22 09:02 (KST) 갱신분",
+  "v": 1337.544435,
+  "at": "2026-12-23 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.3349781036376953,
+  "generationtime_ms": 0.33104419708251953,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3526,26 +3526,26 @@
     3,
     0,
     0,
-    2,
-    2
+    0,
+    0
    ],
    "temperature_2m_max": [
-    71.9,
-    64.2,
-    57.1,
+    72.6,
+    65.3,
+    54.9,
     63.8,
-    73.4,
-    68.2,
-    68.7
+    73.5,
+    63.0,
+    66.4
    ],
    "temperature_2m_min": [
     60.7,
-    36.1,
-    31.4,
-    37.8,
-    48.8,
-    50.2,
-    45.5
+    36.2,
+    28.9,
+    37.7,
+    49.8,
+    43.8,
+    40.2
    ],
    "precipitation_sum": [
     0.0,
@@ -3557,24 +3557,24 @@
     0.0
    ],
    "wind_speed_10m_max": [
-    15.0,
-    20.8,
-    18.5,
-    21.2,
-    19.3,
-    12.1,
-    8.7
+    14.8,
+    23.4,
+    14.4,
+    22.2,
+    19.6,
+    16.1,
+    11.1
    ],
    "wind_direction_10m_dominant": [
     191,
-    327,
-    288,
-    191,
-    205,
-    11,
-    61
+    323,
+    296,
+    189,
+    209,
+    6,
+    243
    ]
   }
  },
- "updates_asof": "2026-12-21"
+ "updates_asof": "2026-12-22"
 }
