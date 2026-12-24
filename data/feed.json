@@ -1,9 +1,20 @@
 {
  "version": 1,
- "at": "2026-12-23 13:09",
+ "at": "2026-12-23 20:47",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-23",
+   "text": "[단독] 삼성전자 공장 덕에…美 테일러시 하수도 요금 인상 미뤘다 (스마트투데이)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNkZCX1o3RjBoNElZVjMxSWV2cEJiejFkSnQtYVd6Tm9Vdk9fMDlKcFIzMzZ2Tm1UM2dac0hmWUYxRkhhQ2lRUDlDbFBSVUpIb0dsaTh1ZmdCMWNfRlJF?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798080060000
+  },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
@@ -113,17 +124,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797835500000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-20",
-   "text": "삼성전자, 美 테일러 캠퍼스 인프라 확장 박차…제2주차동·사무동에 1400억 투입 (더구루)",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rclZNVzFHZGxSdDFPTUJYNFRBcmtPSGNJTzdwbDNTTWxKM3NSVEU1ejQtdUE3OHVCSVNkQ3BJckhnTW1BeXFEZlpjc0tkNEhJTWpJYkpVcW9OVnQtaUJ0ZEJzNA?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797831108000
   },
   {
    "company": "마이크론",
@@ -245,6 +245,17 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797533899000
+  },
+  {
+   "company": "인텔",
+   "phase": "Fab 62",
+   "date": "2026-12-17",
+   "text": "Intel selects Bechtel as the EPC partner to complete Fab 62 (Freightweek)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFRJZGhIRGIxM3ZuSno0MlYwZ1R3bnFXWXpNNmpzbEJFZ1ZLWDlqMVc0WWhpZDVFZnBwSXBCTjRqcWNTU3BsRmRtMFVKekJaX1pQMXpqUEVEaUEyZGhkMmtxRVY3UVBETk1UaWR3ZjM1bFBfNXFWYTR4WWRZd2dnTTJNcjBvZHRCbFZZRHFld19FeUNfQnZONUVtM0tNYXZOOV8zSWJ6cjk3NVdWMm1Idm96bFk?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797500338000
   },
   {
    "company": "인텔",
@@ -465,17 +476,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1796405400000
-  },
-  {
-   "company": "인텔",
-   "phase": "Ohio One",
-   "date": "2026-11-30",
-   "text": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report (Yahoo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFVJeUtxQkUzaGdiS3FXY25UMDRkS0VDS0F0M1R3bEVkRHo4UTVnS2Y0cWlFekdSdk1TSGVjVFRPbkhNNVdfZ3ZicHVnVlo3S0d1a3hCQ094WWpucUdDVlBJVEJMbHl4di0zY2ZndWpjcm55dGFvQ0tLWnJCajAyZkVjZzVsTzZFeVFQaE5B?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "일정 변경",
-   "ts": 1796025600000
   },
   {
    "company": "앰코 (Amkor)",
@@ -3488,15 +3488,15 @@
   ]
  },
  "fx": {
-  "v": 1337.544435,
-  "at": "2026-12-23 09:02 (KST) 갱신분",
+  "v": 1338.187166,
+  "at": "2026-12-24 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.925898551940918,
+  "generationtime_ms": 0.3851652145385742,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3531,21 +3531,21 @@
    ],
    "temperature_2m_max": [
     66.8,
-    53.7,
-    64.1,
-    74.4,
-    61.3,
-    64.4,
-    59.4
+    51.2,
+    60.6,
+    71.7,
+    60.9,
+    63.5,
+    61.1
    ],
    "temperature_2m_min": [
-    37.4,
-    29.4,
-    31.8,
-    49.9,
-    41.2,
-    41.4,
-    43.7
+    39.2,
+    29.7,
+    28.2,
+    47.5,
+    40.6,
+    41.7,
+    43.2
    ],
    "precipitation_sum": [
     0.0,
@@ -3557,22 +3557,22 @@
     0.0
    ],
    "wind_speed_10m_max": [
-    22.3,
-    15.5,
-    22.8,
-    23.0,
-    16.1,
-    20.0,
-    7.4
+    21.8,
+    11.9,
+    20.4,
+    22.0,
+    8.8,
+    21.3,
+    8.5
    ],
    "wind_direction_10m_dominant": [
     330,
-    293,
-    195,
-    244,
-    9,
-    310,
-    13
+    313,
+    196,
+    266,
+    4,
+    314,
+    358
    ]
   }
  },
