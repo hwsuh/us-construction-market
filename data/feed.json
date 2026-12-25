@@ -1,9 +1,53 @@
 {
  "version": 1,
- "at": "2026-12-24 12:58",
+ "at": "2026-12-24 20:39",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-12-24",
+   "text": "Schumer Visits GlobalFoundries Malta, Touts $10B Fab (Hoodline)",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3BNOFlud0NBX2xfa0tTelY3OUJ2Y0JSanJ6VEZmZnRLcG5vWVRWYVFiVWZLTEJtWk9kN3E3aWNCU1ZXT0hNNVBvMnpGTHJMVUg2NXNhOF81ZnU4b1JLQjhKV2lEdC1ZaVZGWnN6b0h5VEQtYU1DU0FtZTN4SzRWclh0OTZMOTJSZGhnM3J4azBLOGNrcXNBMVROcDQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1798154775000
+  },
+  {
+   "company": "SK하이닉스",
+   "phase": "첨단 패키징 팹",
+   "date": "2026-12-24",
+   "text": "SK Hynix's $4B West Lafayette Plant Anchors Korean Firms' $10B Indiana Bet (Hoodline)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFRLam9DeVQweGlyc21uTzZIQ3JmcTg3OWtnd1dlZDd3UmZKcTU0SktxSE1jbXNZVFpMNmJ6R2pCME12ZnRWSHFwS2M1VS0zeFZWVnN5UUM3aERjTDRjaXpJUkNlRm9LZmdXWnFYTnp5clJiYkR3RUVyQS1WS0xHZUpTdkRPQ1BBWGg4UTVrcS1Da3ktVDNKZDhLQl85Q1NfRy04?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1798148144000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-12-24",
+   "text": "GLOBALFOUNDRIES Signs Agreements for Fab 8.2 in Malta, New York Under U.S.-Japan Initiative (Minichart)",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTmg0MlBPWHFwZjhfLTF6d2lhWmItRmZfaDZTNXNCall1czl5RDZFOXVRY0JOSkpyZ29sTEJORFpDNzJxZklHOHgzdS1mUW91ckF6dEt1RXRrRmJZOVpQSjFRNlVmdWdENVBOYVIzSk9GX1FFcFJZVkFpMnd4WGhLNW91QWFud0h4VVptSEFMdnhRQVZJRUpYTl9GZDZIZHNnTTZkdFFzUGpLMDE4MmRlWkViSkxNMzJHNlJkRTB1dXVkOEw0NFBpN3NNc0NYTWVkaVFGZHc3dk42SFBVdTU5c0lia3FtQlRZd0lRRWs0TUdxN3hDSTRuZkl4c3NyVm9C?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798145280000
+  },
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-24",
+   "text": "HBM 품귀 속 마이크론, 美 뉴욕에 250억弗 패키징 공장 신설 (센머니)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BYTE1U25MYmkzRkNOcXpDNWNVeTVLZHN2aXhKMzZ6R0ZJdXRSaXRRenV6SEhnaUdGdGh4RWIxdVVFN0JkZldncjY1a05fNFR0MkphTTZXU1RCdUNiMndqcnNYMDI1WnRZY2RxeA?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798144800000
+  },
   {
    "company": "삼성전자",
    "phase": "",
@@ -214,17 +258,6 @@
    "ts": 1797678976000
   },
   {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-19",
-   "text": "Micron Plans $25 Billion HBM Packaging Plant in New York, Expected to Create 18,000 Jobs｜Semiconductor Geek (note)",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WdzhVcjFwaGlMNXZ3eHZCOU1ndk05WHlLT0dDTDVxS2tNUERCY3pjdzBRMjVQOW1sR2NPQ2RKRGt6OGx6TFl1VU9GTWJHbm9nUTVKTmhXNkNsOGdyTFpsbjZtNjVDdw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797674400000
-  },
-  {
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-17",
@@ -357,22 +390,22 @@
    "ts": 1797413406000
   },
   {
-   "company": "인텔",
-   "phase": "Fab 62",
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
    "date": "2026-12-16",
-   "text": "Bechtel to complete Intel’s Fab 62 chipmaking facility in Arizona (Crypto Briefing)",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rUU9MX2tRUDNOSFZUZUo2Sk1kT1N2QU1LNXNVMWNwZ045M3RLVk1aNWQtYWMyN203SlV1U1RmNE13N2RLWEtmaDlycnJwa29ibmktLTZyMzQyekUwX01DUTRpNDNSSXRMWDBtQWF6QmxzQlU?oc=5",
+   "text": "GlobalFoundries signs 20-year deal to run first Japan-funded Malta fab (MLQ.ai)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVY3MUtHVmo5amFaRlFqYTQxUUNZZ3VSV1Qwc0ZDVDdEdzdhQjMyejVSV1ozR3pGVE9CZXlHcU1UUll3SGlhTkFVUjRiWUhlcXY0UzJQQ3RTZ1BHc1BPR3R4M3doTmYxRG5uZElIYzBnUGpXQ09KNzhJMmlXZXBTdkd4NWxjZ1ZEVVFHdUk5VWpqV1pMa0E?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
    "ts": 1797408000000
   },
   {
-   "company": "글로벌파운드리",
-   "phase": "Fab 8",
+   "company": "인텔",
+   "phase": "Fab 62",
    "date": "2026-12-16",
-   "text": "GlobalFoundries signs 20-year deal to run first Japan-funded Malta fab (MLQ.ai)",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVY3MUtHVmo5amFaRlFqYTQxUUNZZ3VSV1Qwc0ZDVDdEdzdhQjMyejVSV1ozR3pGVE9CZXlHcU1UUll3SGlhTkFVUjRiWUhlcXY0UzJQQ3RTZ1BHc1BPR3R4M3doTmYxRG5uZElIYzBnUGpXQ09KNzhJMmlXZXBTdkd4NWxjZ1ZEVVFHdUk5VWpqV1pMa0E?oc=5",
+   "text": "Bechtel to complete Intel’s Fab 62 chipmaking facility in Arizona (Crypto Briefing)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rUU9MX2tRUDNOSFZUZUo2Sk1kT1N2QU1LNXNVMWNwZ045M3RLVk1aNWQtYWMyN203SlV1U1RmNE13N2RLWEtmaDlycnJwa29ibmktLTZyMzQyekUwX01DUTRpNDNSSXRMWDBtQWF6QmxzQlU?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
@@ -387,17 +420,6 @@
    "changed": false,
    "auto": true,
    "tag": "가동·양산",
-   "ts": 1797285960000
-  },
-  {
-   "company": "글로벌파운드리",
-   "phase": "Fab 8",
-   "date": "2026-12-14",
-   "text": "GlobalFoundries Signs Fab 8.2 Agreements at Malta, NY (kalkine.com)",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3NRbkNpNTFYeGQxQ3BHTEZtMEpud3pMd3hxRVc2c2IzTEZtVjdXTk5CZ2wzSFpHYV9MM0t5N0FyQk1YNjBzTERKeFJaODl6RkdOOE43WDc4LTlJVHN4SHFhb2FwYjQ2UGgzMkdJWDdKdldkM1h3alV6MTg3SGJfVkp3ZWluWjRwTHZfWl95bGwzempw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
    "ts": 1797285960000
   },
   {
@@ -445,17 +467,6 @@
    "ts": 1796716800000
   },
   {
-   "company": "글로벌파운드리",
-   "phase": "Fab 8",
-   "date": "2026-12-06",
-   "text": "GlobalFoundries breaks ground on Malta expansion (The Daily Gazette)",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXUyTy1LT1NBVjJoTmkzVjFtUHVGWFNqM3BWOFJRd21iNW9RdjdIdV9HcEwxSWFfUy1xc1hoRnJaN1FrdFEyLXRNZDFPQ2hNM0FTOURrUldSVlg1M0RCVGJTN0ZiY2dtMENmS2pZc3AtX2hCUVM2WGlsbEZMWndZNTdVajFONWYtUXI4bUVyQkJIbjN1NVM4eVllVkpqY1g2THBSYWJPdTJRV05PdHRTZ0FPOUVRUkhYY1I2elduUQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "착공",
-   "ts": 1796544000000
-  },
-  {
    "company": "SK하이닉스",
    "phase": "첨단 패키징 팹",
    "date": "2026-12-05",
@@ -465,17 +476,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1796457600000
-  },
-  {
-   "company": "SK하이닉스",
-   "phase": "첨단 패키징 팹",
-   "date": "2026-12-04",
-   "text": "[종합] SK하이닉스, 美 뉴욕 낸드공장 계획 철회…인디애나 HBM 투자는 지속 (중앙이코노미뉴스)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2UWRZaGc4eDhhUWh4aG1weWtfVTlYNDYwU3prZ1NCcC04dHF4R09ncVZMX0Z0UEEya2Foc0JMak9mVXdIOUJqaGVtczVVUU5hRTJ5dTd3NGZfRm9lMWYzdHNzQmlET0ZvZmdTWFBlWDVFUQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1796405400000
   },
   {
    "company": "앰코 (Amkor)",
@@ -3488,15 +3488,15 @@
   ]
  },
  "fx": {
-  "v": 1338.187166,
-  "at": "2026-12-24 09:02 (KST) 갱신분",
+  "v": 1334.691173,
+  "at": "2026-12-25 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 4.3392181396484375,
+  "generationtime_ms": 5.388140678405762,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3530,22 +3530,22 @@
     3
    ],
    "temperature_2m_max": [
-    50.3,
-    59.6,
-    69.6,
+    52.0,
     61.4,
-    62.6,
-    57.9,
-    54.6
+    72.2,
+    60.9,
+    62.3,
+    59.6,
+    62.8
    ],
    "temperature_2m_min": [
     29.0,
-    29.6,
-    38.7,
-    41.9,
+    30.4,
+    42.7,
+    41.3,
+    40.9,
     42.0,
-    40.0,
-    38.4
+    42.6
    ],
    "precipitation_sum": [
     0.0,
@@ -3557,24 +3557,24 @@
     0.0
    ],
    "wind_speed_10m_max": [
-    14.6,
-    17.1,
-    15.7,
-    8.6,
-    18.9,
-    12.0,
-    9.2
+    13.7,
+    18.7,
+    21.7,
+    12.3,
+    19.6,
+    8.9,
+    11.2
    ],
    "wind_direction_10m_dominant": [
-    315,
-    198,
-    267,
-    80,
+    303,
+    194,
+    237,
+    38,
     302,
-    337,
-    19
+    197,
+    159
    ]
   }
  },
- "updates_asof": "2026-12-23"
+ "updates_asof": "2026-12-24"
 }
