@@ -1,9 +1,20 @@
 {
  "version": 1,
- "at": "2026-12-24 20:39",
+ "at": "2026-12-25 12:51",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "마이크론",
+   "phase": "NY 메가팹",
+   "date": "2026-12-24",
+   "text": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다[biz-플러스] (서울경제)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oNFFCSnRHRy1xZjZiM0h2c0MyUlpmTmxqdU9rcnl2aGZYZHFrX1NvUVkzQnBJdkFvX1J2RzlaQUdmYXhoQzlGUEtoakdoQ1p2UWfSAVNBVV95cUxPWWFkc256alBrRUVPRDdUNFNxSVNjbnpQRjVFQ21WS3JUNGJCTjB6RjVQZnM1TVQ1TVpVaDB4eTF5MV9IY2hNckpQaE96RHdhRE9PVQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798171200000
+  },
   {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
@@ -247,17 +258,6 @@
    "ts": 1797706133000
   },
   {
-   "company": "마이크론",
-   "phase": "NY 메가팹",
-   "date": "2026-12-19",
-   "text": "Micron breaks ground on a 100 billion dollar memory megafab in upstate New York (Business Upturn)",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGtqeGxTV25WTWNqZnVnakZfaWpjbVhRYWR5OVRSV2lxQzhxVGR1R25wT3NCSVBtUGphOUFONUItR1ZHY0dFOEtDNk9IMXpwb3hibGl5WF9IMTk3dzJlbXdNWkZCN0ZvWlpnUEtwandTcWI2S2RoZnBMNUJJVkw2ckpJNzhWSWxKU0xHQ1J1Z2hpQWFzMk43YUR6bFN4MUN4TldxYmlIbXlKTzBJdjJHdHBwRENRaFdtUHc?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "착공",
-   "ts": 1797678976000
-  },
-  {
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-17",
@@ -360,17 +360,6 @@
    "company": "TSMC",
    "phase": "",
    "date": "2026-12-16",
-   "text": "TSMC, 애리조나 이어 텍사스에 새 공장…31조원 투자 (뉴스1)",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51eEVpMlJVX2RNc3R5bjdIMnp3d2V0TjJsWDhvRGxtem4wbjcwWEZHQ05YWkZPcDBUZkpHWjJ0NWw4TnJrZzlFTFRVRUxETHR1UWhxR2VTQWg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797422852000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-16",
    "text": "TSMC, 美텍사스에 30조원 투자해 새 공장…애리조나 이어 두 번째 (데일리안)",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVXB5ZUE2XzhxclNhclpyYjFKUS1OMU1OUXVFQTVBUG53d3JYLU1yNEtWd2E0MW1EdjZVa2xrWVYwelFfOTFCLWl3d1p0UXJ0ME1hYWtobjZhb29OUVJYOHpWTXRPZ0h4MlpSMkVFaWh4NWJEZDczVXFrV0R5U19Bd0xRM2JRc1J4ZWV6eW8wbUhsRTF2Tm9MWDJvLUg3cVhwYnQ4OE81aVhOaDRqYmFNcE1GVGtheGhhSHFHcTlCZDBSbWNOVnRWM0VNZHh1QVpzaWxGNE1ESTZuUmp5WTZBTjVBYw?oc=5",
    "changed": false,
@@ -398,6 +387,17 @@
    "changed": false,
    "auto": true,
    "tag": "동향",
+   "ts": 1797408000000
+  },
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-16",
+   "text": "TSMC, 애리조나 이어 텍사스에 새 공장…31조원 투자 (뉴스1)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51eEVpMlJVX2RNc3R5bjdIMnp3d2V0TjJsWDhvRGxtem4wbjcwWEZHQ05YWkZPcDBUZkpHWjJ0NWw4TnJrZzlFTFRVRUxETHR1UWhxR2VTQWg?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
    "ts": 1797408000000
   },
   {
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-24",
+  "asof": "2026-12-25",
   "items": {
    "tf": [
     {
@@ -578,12 +578,12 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5"
     },
     {
-     "ts": 1797394177000,
+     "ts": 1797408000000,
      "d": "12/16",
      "tag": "동향",
-     "title": "Terafab Texas tax incentives: what each figure means",
-     "src": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
+     "title": "[인공지능 줌인] \"엔비디아 칩이 최고\"라던 머스크, 자체 칩 생산라인 '테라팹' 구축 이유",
+     "src": "위키리크스한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TWUx6WExlWkJxVm8ydmNRVmd2TVRDR0E3Zzd0Q3hDMUJEOFJTQmlzNmlzNTBpWHB4YnJ6OWpjRG9WbXJncDRrLUhSQ3JiRHlNZHIzTmtvbF81Y2xST0JwLW1ybmxxdmdDR01kd0JfWjg?oc=5"
     }
    ],
    "rf": [
@@ -594,22 +594,6 @@
      "title": "테슬라 테라팹 연구용 팹 비용, 8개월 만에 30억에서 80억 달러로 167% 뛰었다",
      "src": "위키트리",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abUIwT0FGN0E1eGQ0RENUS3l6NFdkMEZaZTdnU24tQkJXbHJlTmtIaHNJQXMxbl9hYk1zN0lDV0xzTXgyTk1KZnkza3lvaXcwdXRpVkln?oc=5"
-    },
-    {
-     "ts": 1797694726000,
-     "d": "12/19",
-     "tag": "투자·보조금",
-     "title": "Tesla's Terafab R&D chip plant cost jumps 167% to $8B in Texas grant filing",
-     "src": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5"
-    },
-    {
-     "ts": 1797693600000,
-     "d": "12/19",
-     "tag": "투자·보조금",
-     "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
-     "src": "Tom's Hardware",
-     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYlk3NTVIS0tYSzJpaHY3RlRJT2RfZDdvS0ZQZVVZdEtPWldTQWJWdTBJVlUyRVE0dzZWd2sxV1hhbXU2a3BFV0VrUEVJZXNPZ2dSQkVYSGpIamxhTENqMUxfZU5CcUozUlhCUlZfb1BEUkFmSnlFVnA2R1VrV0lsMUpVcWVEU3g5U2dTeFRKWS1FY2xBWkNMRjVIRXJtNmo0Sllqa3FpMFdFaXFZNkJWbUZnNFFOR29qelg2TVBnZl9WbDVvdU9XZm1icUZoTW5lSGE2SnZsekJOOS14UXhPMld0UTVqQndqSmV4SFQ1VnFPT2VGQklyam5wNVJZeTVnSnc5UjFacmNVdElHQTVHeDZFaHBvSzJsRWpNMGlKU0d0bXVPZkxKVFV0b0wwMXRnb2ZWSWRoZmR0M0V3dGZydFFhN1kxeDluWlpuTWlKUTYzb2xpajZRcXpn?oc=5"
     }
    ],
    "ti": [
@@ -644,14 +628,6 @@
      "title": "Amy Marie Hernandez Obituary (2026) - Sherman, TX - Waldo Funeral Home - Sherman",
      "src": "Legacy | Obituary",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVhLZUlsclJ0YU9paHVlMUFaR0pRQ3dIb3ZhRVpESTVTZ3BOTXYzX1NrZE11TDJ1WjZtZ0c0b1BoVm1hVnZqVVJtZ2o1V2RvT3ZnSzFfQXlBOEdFOFhlYUNDem14X2JvdzNYbnRCb3E5SEd0Mzd0TGd1RFpTd1lSWFhn?oc=5"
-    },
-    {
-     "ts": 1794297600000,
-     "d": "11/10",
-     "tag": "동향",
-     "title": "Carol Sue Morris Obituary (2026) - Sherman, TX - Dannel Funeral Home",
-     "src": "Legacy | Obituary",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHdvVEU5cmZGejNzcGc4M0w3WjY3QVdiWFlWek5FMjl6NFhPRVdTVjY2bnpMZzVwczhnS21IT2xJX0tKXzdodWhULVVzSG4wbTVYd20teWlreExHUEYtZUxOZnBscmlXOVhva1ZWZDcwUEt0SHU0eVY5cEhpNms0Mg?oc=5"
     }
    ]
   }
@@ -3496,7 +3472,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 5.388140678405762,
+  "generationtime_ms": 0.3777742385864258,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3512,40 +3488,40 @@
   },
   "daily": {
    "time": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "weather_code": [
+    0,
+    0,
+    0,
+    0,
     3,
-    0,
-    0,
-    0,
-    0,
     3,
     3
    ],
    "temperature_2m_max": [
-    52.0,
-    61.4,
-    72.2,
-    60.9,
-    62.3,
-    59.6,
-    62.8
+    61.3,
+    72.5,
+    60.7,
+    65.2,
+    60.8,
+    68.4,
+    71.6
    ],
    "temperature_2m_min": [
-    29.0,
-    30.4,
-    42.7,
-    41.3,
-    40.9,
-    42.0,
-    42.6
+    27.7,
+    42.8,
+    42.6,
+    39.3,
+    39.9,
+    42.1,
+    54.1
    ],
    "precipitation_sum": [
     0.0,
@@ -3557,22 +3533,22 @@
     0.0
    ],
    "wind_speed_10m_max": [
-    13.7,
-    18.7,
-    21.7,
-    12.3,
-    19.6,
-    8.9,
-    11.2
+    21.6,
+    21.0,
+    15.0,
+    10.9,
+    10.2,
+    16.8,
+    14.9
    ],
    "wind_direction_10m_dominant": [
-    303,
-    194,
-    237,
-    38,
-    302,
-    197,
-    159
+    190,
+    226,
+    26,
+    290,
+    130,
+    182,
+    207
    ]
   }
  },
