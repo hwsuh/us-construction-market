@@ -1,6 +1,6 @@
 {
  "version": 1,
- "at": "2026-12-25 12:51",
+ "at": "2026-12-25 20:26",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
@@ -570,20 +570,20 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMVExWE1WckRuRmo5ZUp4M0oxWkU1V0tWbkc1N1NySVI4U0dCMFRVT0ZRMnRmNnI1cndFdTRKaVVBSTh5WGhzaWk1ZmtpN1BkVG0zVkhYXzIxNkl6eEZNSFdwN3k5MHVFUlZOcHljRms5OWJBeF80bVRPb2tyS2RaVm9YVlVIemN4Wkg5SUhtLXRhY2ZJTDRNTnJad3dzZG9qbHZNbFIzWFRWNVpUNVphLUtmZ01QMjAzQkpnak8tM2x0dUU4Q3hBUktn0gHeAUFVX3lxTE9xcGFxbmNRRnByN3cyODczQm9MZ3VzU3NFVHg3Q3VETXpiQ2pRODJRUUV1TURtUGJxZW5OdzJ5S2wtSUdfRnM5bEhWeTAyekZJZHhhT2tYZzRUbllHY0hPWGVqM0RDWm5nZjRfYmtVcDktWllXNEEyclctUG1wemZwdlY1ZC1LdE56QXJJNXhQMTIxUnk4TGJydXZWcVltMHF3R2ZCLXVERC1MM2V5SVMxbmZSbUJJLW40cUtaY2o0UDZOR1V5c0VuSE52THVrekxXTVhtbU1pSTFjSGo1UQ?oc=5"
     },
     {
-     "ts": 1797465767000,
-     "d": "12/17",
-     "tag": "동향",
-     "title": "스페이스X 자체 AI칩, 테라팹 아닌 TSMC서 생산 추진",
-     "src": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5"
-    },
-    {
-     "ts": 1797408000000,
+     "ts": 1797394177000,
      "d": "12/16",
      "tag": "동향",
-     "title": "[인공지능 줌인] \"엔비디아 칩이 최고\"라던 머스크, 자체 칩 생산라인 '테라팹' 구축 이유",
-     "src": "위키리크스한국",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TWUx6WExlWkJxVm8ydmNRVmd2TVRDR0E3Zzd0Q3hDMUJEOFJTQmlzNmlzNTBpWHB4YnJ6OWpjRG9WbXJncDRrLUhSQ3JiRHlNZHIzTmtvbF81Y2xST0JwLW1ybmxxdmdDR01kd0JfWjg?oc=5"
+     "title": "Terafab Texas tax incentives: what each figure means",
+     "src": "NeoTeo",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
+    },
+    {
+     "ts": 1797386400000,
+     "d": "12/16",
+     "tag": "투자·보조금",
+     "title": "Texas Wins TSMC's Next $22.6 Billion Chip Campus Near Musk's Terafab",
+     "src": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZuekUyZlR1ZzNnTEZyZVBtdGhwb251a1lJZnJqTzJ3R1Fjc1g5SVFUWkhwTjZDVHZVZXh2X1AwUWRfSzlxWTNDNVRyblROa0djTmJoNTBRUG9hZEFlb2tiMUtzMjNzblhsaHBXbFhxWHd1RXdVUGwxUFFCX0pnRG41UUFvaE9Obm5CWk54RlN0WHZhZHdmeFdQUm9FTC1EMzZObDZia0s5akYz?oc=5"
     }
    ],
    "rf": [
@@ -594,6 +594,22 @@
      "title": "테슬라 테라팹 연구용 팹 비용, 8개월 만에 30억에서 80억 달러로 167% 뛰었다",
      "src": "위키트리",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abUIwT0FGN0E1eGQ0RENUS3l6NFdkMEZaZTdnU24tQkJXbHJlTmtIaHNJQXMxbl9hYk1zN0lDV0xzTXgyTk1KZnkza3lvaXcwdXRpVkln?oc=5"
+    },
+    {
+     "ts": 1797694726000,
+     "d": "12/19",
+     "tag": "투자·보조금",
+     "title": "Tesla's Terafab R&D chip plant cost jumps 167% to $8B in Texas grant filing",
+     "src": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5"
+    },
+    {
+     "ts": 1797693600000,
+     "d": "12/19",
+     "tag": "투자·보조금",
+     "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
+     "src": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPYlk3NTVIS0tYSzJpaHY3RlRJT2RfZDdvS0ZQZVVZdEtPWldTQWJWdTBJVlUyRVE0dzZWd2sxV1hhbXU2a3BFV0VrUEVJZXNPZ2dSQkVYSGpIamxhTENqMUxfZU5CcUozUlhCUlZfb1BEUkFmSnlFVnA2R1VrV0lsMUpVcWVEU3g5U2dTeFRKWS1FY2xBWkNMRjVIRXJtNmo0Sllqa3FpMFdFaXFZNkJWbUZnNFFOR29qelg2TVBnZl9WbDVvdU9XZm1icUZoTW5lSGE2SnZsekJOOS14UXhPMld0UTVqQndqSmV4SFQ1VnFPT2VGQklyam5wNVJZeTVnSnc5UjFacmNVdElHQTVHeDZFaHBvSzJsRWpNMGlKU0d0bXVPZkxKVFV0b0wwMXRnb2ZWSWRoZmR0M0V3dGZydFFhN1kxeDluWlpuTWlKUTYzb2xpajZRcXpn?oc=5"
     }
    ],
    "ti": [
@@ -606,7 +622,7 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObW1xdTZqNjRVdWNReFpRX0RXQXFxR294RXpWb2tDVEczZzZKd0VkdzgzbmhhMy1fNU5tR1VkWXJNblI0Q1pHcEVWY0RUaXN6TjJZRnlmQ0t1bEhjNTBzdkdNUXFPN004VlVyN0ZQNTVJeENCdmliVWhwQkpERlhJYlJn?oc=5"
     },
     {
-     "ts": 1796342100000,
+     "ts": 1796284800000,
      "d": "12/3",
      "tag": "동향",
      "title": "Jamestown Square in Sherman takes shape as new phases move forward",
@@ -3464,15 +3480,15 @@
   ]
  },
  "fx": {
-  "v": 1334.691173,
-  "at": "2026-12-25 09:02 (KST) 갱신분",
+  "v": 1335.39271,
+  "at": "2026-12-26 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.3777742385864258,
+  "generationtime_ms": 0.3618001937866211,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3498,30 +3514,30 @@
    ],
    "weather_code": [
     0,
-    0,
+    1,
     0,
     0,
     3,
-    3,
-    3
+    1,
+    2
    ],
    "temperature_2m_max": [
-    61.3,
-    72.5,
-    60.7,
-    65.2,
-    60.8,
-    68.4,
-    71.6
+    62.5,
+    72.6,
+    58.8,
+    65.4,
+    61.5,
+    67.9,
+    75.2
    ],
    "temperature_2m_min": [
     27.7,
-    42.8,
-    42.6,
-    39.3,
-    39.9,
-    42.1,
-    54.1
+    42.3,
+    41.3,
+    38.9,
+    41.0,
+    40.3,
+    52.4
    ],
    "precipitation_sum": [
     0.0,
@@ -3533,22 +3549,22 @@
     0.0
    ],
    "wind_speed_10m_max": [
-    21.6,
-    21.0,
-    15.0,
-    10.9,
-    10.2,
-    16.8,
-    14.9
+    18.3,
+    24.2,
+    17.2,
+    10.7,
+    9.5,
+    16.2,
+    20.1
    ],
    "wind_direction_10m_dominant": [
-    190,
-    226,
-    26,
-    290,
-    130,
-    182,
-    207
+    186,
+    231,
+    352,
+    306,
+    69,
+    181,
+    202
    ]
   }
  },
