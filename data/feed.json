@@ -1,6 +1,6 @@
 {
  "version": 1,
- "at": "2026-12-25 20:26",
+ "at": "2026-12-26 11:45",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
@@ -24,7 +24,7 @@
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
-   "ts": 1798154775000
+   "ts": 1798154917000
   },
   {
    "company": "SK하이닉스",
@@ -335,17 +335,6 @@
    "ts": 1797447587000
   },
   {
-   "company": "글로벌파운드리",
-   "phase": "Fab 8",
-   "date": "2026-12-16",
-   "text": "GlobalFoundries (GFS) Stock May Be Near Fair Value On Malta Fab Deal (Yahoo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb09Rb1lvV1hBMDBCa3k1NFB4aGxCc1h2ME9MQjZ0NnYxQkg1RFJRQ0hXU0N5NV9PNGY5Q3I2YjNib3RVZlRDZjlVbWw2d1JaTnFsaUFNQ2ZSaFF6RzRFREQzNjQxLVctWm8xVzVWY0RzN1pjT0hvdmlZZ3NheXlISHRWeE9STVZXRUg3cWJGdHhzWDdOMkM4NGVaMlEzT3FB?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797440967000
-  },
-  {
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-16",
@@ -377,6 +366,17 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1797413406000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-12-16",
+   "text": "GlobalFoundries (GFS) Stock May Be Near Fair Value On Malta Fab Deal (Yahoo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb09Rb1lvV1hBMDBCa3k1NFB4aGxCc1h2ME9MQjZ0NnYxQkg1RFJRQ0hXU0N5NV9PNGY5Q3I2YjNib3RVZlRDZjlVbWw2d1JaTnFsaUFNQ2ZSaFF6RzRFREQzNjQxLVctWm8xVzVWY0RzN1pjT0hvdmlZZ3NheXlISHRWeE9STVZXRUg3cWJGdHhzWDdOMkM4NGVaMlEzT3FB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797408000000
   },
   {
    "company": "글로벌파운드리",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-25",
+  "asof": "2026-12-26",
   "items": {
    "tf": [
     {
@@ -562,14 +562,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTmdPU1NBU21FV1QzaC1xUUYzTlJqMmh3SDNzaDVhSHRYOGpjd0o5alJZeTd2Zm9DZHZjMTRGa3ZyOGFsanBtR1AzN1o2dDQ5cHNld0RzZDdVcGpuSnUyT3owTzlVblE?oc=5"
     },
     {
-     "ts": 1797481200000,
-     "d": "12/17",
-     "tag": "동향",
-     "title": "Satellite images reveal Terafab development amid new Gibbons Creek transmission station plans",
-     "src": "KBTX News 3",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMVExWE1WckRuRmo5ZUp4M0oxWkU1V0tWbkc1N1NySVI4U0dCMFRVT0ZRMnRmNnI1cndFdTRKaVVBSTh5WGhzaWk1ZmtpN1BkVG0zVkhYXzIxNkl6eEZNSFdwN3k5MHVFUlZOcHljRms5OWJBeF80bVRPb2tyS2RaVm9YVlVIemN4Wkg5SUhtLXRhY2ZJTDRNTnJad3dzZG9qbHZNbFIzWFRWNVpUNVphLUtmZ01QMjAzQkpnak8tM2x0dUU4Q3hBUktn0gHeAUFVX3lxTE9xcGFxbmNRRnByN3cyODczQm9MZ3VzU3NFVHg3Q3VETXpiQ2pRODJRUUV1TURtUGJxZW5OdzJ5S2wtSUdfRnM5bEhWeTAyekZJZHhhT2tYZzRUbllHY0hPWGVqM0RDWm5nZjRfYmtVcDktWllXNEEyclctUG1wemZwdlY1ZC1LdE56QXJJNXhQMTIxUnk4TGJydXZWcVltMHF3R2ZCLXVERC1MM2V5SVMxbmZSbUJJLW40cUtaY2o0UDZOR1V5c0VuSE52THVrekxXTVhtbU1pSTFjSGo1UQ?oc=5"
-    },
-    {
      "ts": 1797394177000,
      "d": "12/16",
      "tag": "동향",
@@ -578,12 +570,20 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
     },
     {
-     "ts": 1797386400000,
-     "d": "12/16",
-     "tag": "투자·보조금",
-     "title": "Texas Wins TSMC's Next $22.6 Billion Chip Campus Near Musk's Terafab",
-     "src": "Newswav",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZuekUyZlR1ZzNnTEZyZVBtdGhwb251a1lJZnJqTzJ3R1Fjc1g5SVFUWkhwTjZDVHZVZXh2X1AwUWRfSzlxWTNDNVRyblROa0djTmJoNTBRUG9hZEFlb2tiMUtzMjNzblhsaHBXbFhxWHd1RXdVUGwxUFFCX0pnRG41UUFvaE9Obm5CWk54RlN0WHZhZHdmeFdQUm9FTC1EMzZObDZia0s5akYz?oc=5"
+     "ts": 1797235200000,
+     "d": "12/14",
+     "tag": "동향",
+     "title": "Musk’s Terafab Targets Internal Chip Supply With 2028 Production Goal",
+     "src": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WG50UkZ3VFNGRGZuRHlVdHFKcHhWSTlBZ0dDQVhWMjZUcVVNWXMzYWN2NEVjZXRlcmJTbHlqNkp3eUloZk1wQi1SYWRISWtQTW94d2ZHeXpyd0E?oc=5"
+    },
+    {
+     "ts": 1797062400000,
+     "d": "12/12",
+     "tag": "동향",
+     "title": "TSMC and TeraFab are poaching Samsung engineers in Texas amid a talent shortage",
+     "src": "Mezha",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmM0dzlYSmtBeHJYVG84cHBCMmxjbEFaUGoyUGtNNkxEajR1djA2YWtEX3gxY3ZwQi1uMWgtVGFERUZPYVMxQ25Oc0sxa2twR0VBUkhGZWlLNkx3c3Jva29WdnRKbmZRbFJpSmstMDNVOTJYMV9ueEIxMmliUFkwRDZDbXRyb3VXR29Ud2RqdDY4b19CcEFnNTVDdnXSAaIBQVVfeXFMT000R3hBX09ZN1Nzb1BWMFhHODBGNkdCV0xkVnZUeENEd2hKdWdNcXJtMFVHYUFVbWxTdndBZmtaMkdpSS1nVkZnQmFySmdYRDhxbWxaWjdFQUFQY21jNU5tQjRzRFJTbi1tMjREUWZMMkpLeGc1c0ROMnpPWjBCckRkbmV1UFJpSVJKOWNLWHA2VGdMUjRpam53US1PSWhSM1F3?oc=5"
     }
    ],
    "rf": [
@@ -636,14 +636,6 @@
      "title": "Mickey Edwin McCollum Obituary (2026) - Sherman, TX - Fisher Funeral Home - Denison",
      "src": "Legacy | Obituary",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaVVfS0k3WFJQcTUtWlY1U1g5bGF6QmFGbmN1OVE2cUVIVDJvOGlMRTduck9GdE9kaEh5ZzU0b2d2aV93MUhHNGpOc1hzMzVVclVVU3Y4OUNYa1ZNMHVBcGhIWENBLWNaZmdJVEdnalpMd1c2LVZfdnBMRnVzbzE4a0tPVTM?oc=5"
-    },
-    {
-     "ts": 1796201302000,
-     "d": "12/2",
-     "tag": "동향",
-     "title": "Amy Marie Hernandez Obituary (2026) - Sherman, TX - Waldo Funeral Home - Sherman",
-     "src": "Legacy | Obituary",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVhLZUlsclJ0YU9paHVlMUFaR0pRQ3dIb3ZhRVpESTVTZ3BOTXYzX1NrZE11TDJ1WjZtZ0c0b1BoVm1hVnZqVVJtZ2o1V2RvT3ZnSzFfQXlBOEdFOFhlYUNDem14X2JvdzNYbnRCb3E5SEd0Mzd0TGd1RFpTd1lSWFhn?oc=5"
     }
    ]
   }
@@ -3488,7 +3480,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.3618001937866211,
+  "generationtime_ms": 0.37932395935058594,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3504,40 +3496,40 @@
   },
   "daily": {
    "time": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "weather_code": [
-    0,
-    1,
-    0,
-    0,
+    3,
+    3,
+    3,
+    3,
     3,
     1,
-    2
+    51
    ],
    "temperature_2m_max": [
-    62.5,
-    72.6,
-    58.8,
-    65.4,
-    61.5,
-    67.9,
-    75.2
+    73.4,
+    59.3,
+    64.6,
+    62.9,
+    69.5,
+    76.0,
+    72.4
    ],
    "temperature_2m_min": [
-    27.7,
-    42.3,
-    41.3,
-    38.9,
-    41.0,
-    40.3,
-    52.4
+    40.1,
+    39.4,
+    37.0,
+    41.4,
+    42.8,
+    51.6,
+    61.6
    ],
    "precipitation_sum": [
     0.0,
@@ -3546,25 +3538,25 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.3
    ],
    "wind_speed_10m_max": [
-    18.3,
-    24.2,
-    17.2,
-    10.7,
-    9.5,
-    16.2,
-    20.1
+    23.5,
+    17.9,
+    8.3,
+    10.5,
+    16.8,
+    15.6,
+    16.5
    ],
    "wind_direction_10m_dominant": [
-    186,
-    231,
-    352,
-    306,
-    69,
-    181,
-    202
+    234,
+    348,
+    321,
+    124,
+    176,
+    191,
+    188
    ]
   }
  },
