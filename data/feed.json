@@ -1,9 +1,31 @@
 {
  "version": 1,
- "at": "2026-12-26 19:41",
+ "at": "2026-12-27 12:08",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-27",
+   "text": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date (TechRadar)",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcEhIY2xIT1lFV3o4VFlrdkQ2Y0tUYmlyZWZidnBZN3dHeDBobGpfcVZ4R0dPZXFmUmh3YUF5dWR6YU1KNjNnWmVWYTV1QzRPT2JFb2J0RmFNdEFuSW1KYjloeE1nMnRRUVpYbExtOHpDOWJlM0x6ZE9YUl80STlxZnE3aGRLa0p5OExyNUNwd0NCM3hWS3dDc1FOckdtWExZQi0yQkFRX3RBOFYtcXJXZjZ0aXd1WVdZdEFzNjhsdWp3UEdSZnd1dnNVTTdZMlJJekFLUWxIUjc5Ym9tSF8zcEFSc3ozTDByQl9oUmJQbHgxSS1m?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1798376400000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-26",
+   "text": "장비 지연으로 2028년 칩 양산 계획이 시험대에 오른 가운데, 테라팹이 테슬라-스페이스X 합병 명분을 제공할 수도 (TradingKey)",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFhSOV9BanU2ZlNlSnozbnlIWEFqMmFzYkVpLWlBenJoWjRhd2tjZEtIVThBdlJXc0lQN2diZUJVNTVoSm51TS1BQWcybWpkNFJQSVh6Zk5VdUlsdGt5UUR0X3Q0RUhPb093aWJtVVRpclJYM0xWaDNNRm9qdWZOVXAyZVVTTWFURGl4VVRwN2xYc3VlY0dzNjdfRVlqOGZZbmRVVjIxSUh0NHZ5a3ZYcXkzWmw1RHNxVEN4Y2JPQ1k?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "장비 반입",
+   "ts": 1798287208000
+  },
   {
    "company": "마이크론",
    "phase": "NY 메가팹",
@@ -159,17 +181,6 @@
    "ts": 1797908437000
   },
   {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-21",
-   "text": "하청 업체 직원 사고에 테일러 공장 가동 중단?…삼성전자 \"가동 시작조차 한 적 없어\" (리버티코리아포스트)",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5TXZkbnNoNmxlVnJoZS0xejNndW5Wb2hvZEZOYlVKYTNfdFZrSHlJZGhLMldxblN6THNld1g3U1JLUWNuS3dUaE1vaU4wb2tWNzZSRDFsTTZ0TkZBOHN1RUdYaHU?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "가동·양산",
-   "ts": 1797838705000
-  },
-  {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Research FAB",
    "date": "2026-12-21",
@@ -245,17 +256,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797717600000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-19",
-   "text": "Musk’s Texas Empire Eyes $10 Billion Solar Plant Alongside Historic Terafab Chip Complex (BigGo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqY2VaMTZwalhTZ05RQ0luWGdLSnE3N3hkRlBMSFBkb2M3UG5FOEVHMVJrNnhPWDY1YlBiLWpJS2owWnV2cUpucC02Tzg3bXllR3NnZ0YtM2tqc0JzLVF6ZmRmc3ZOVENKdjZzM3NJbWhEb0pzRnc?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797706133000
   },
   {
    "company": "인텔",
@@ -534,9 +534,17 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-26",
+  "asof": "2026-12-27",
   "items": {
    "tf": [
+    {
+     "ts": 1798287208000,
+     "d": "12/26",
+     "tag": "장비 반입",
+     "title": "장비 지연으로 2028년 칩 양산 계획이 시험대에 오른 가운데, 테라팹이 테슬라-스페이스X 합병 명분을 제공할 수도",
+     "src": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFhSOV9BanU2ZlNlSnozbnlIWEFqMmFzYkVpLWlBenJoWjRhd2tjZEtIVThBdlJXc0lQN2diZUJVNTVoSm51TS1BQWcybWpkNFJQSVh6Zk5VdUlsdGt5UUR0X3Q0RUhPb093aWJtVVRpclJYM0xWaDNNRm9qdWZOVXAyZVVTTWFURGl4VVRwN2xYc3VlY0dzNjdfRVlqOGZZbmRVVjIxSUh0NHZ5a3ZYcXkzWmw1RHNxVEN4Y2JPQ1k?oc=5"
+    },
     {
      "ts": 1798023295000,
      "d": "12/23",
@@ -576,14 +584,6 @@
      "title": "Musk’s Terafab Targets Internal Chip Supply With 2028 Production Goal",
      "src": "www.tokenpost.com",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WG50UkZ3VFNGRGZuRHlVdHFKcHhWSTlBZ0dDQVhWMjZUcVVNWXMzYWN2NEVjZXRlcmJTbHlqNkp3eUloZk1wQi1SYWRISWtQTW94d2ZHeXpyd0E?oc=5"
-    },
-    {
-     "ts": 1797062400000,
-     "d": "12/12",
-     "tag": "동향",
-     "title": "TSMC and TeraFab are poaching Samsung engineers in Texas amid a talent shortage",
-     "src": "Mezha",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmM0dzlYSmtBeHJYVG84cHBCMmxjbEFaUGoyUGtNNkxEajR1djA2YWtEX3gxY3ZwQi1uMWgtVGFERUZPYVMxQ25Oc0sxa2twR0VBUkhGZWlLNkx3c3Jva29WdnRKbmZRbFJpSmstMDNVOTJYMV9ueEIxMmliUFkwRDZDbXRyb3VXR29Ud2RqdDY4b19CcEFnNTVDdnXSAaIBQVVfeXFMT000R3hBX09ZN1Nzb1BWMFhHODBGNkdCV0xkVnZUeENEd2hKdWdNcXJtMFVHYUFVbWxTdndBZmtaMkdpSS1nVkZnQmFySmdYRDhxbWxaWjdFQUFQY21jNU5tQjRzRFJTbi1tMjREUWZMMkpLeGc1c0ROMnpPWjBCckRkbmV1UFJpSVJKOWNLWHA2VGdMUjRpam53US1PSWhSM1F3?oc=5"
     }
    ],
    "rf": [
@@ -604,7 +604,7 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUF3UWdwX011NUtwRFhNa1dhMU5ocGRYeEMzUnE3elU0NWVEUGR6UTdtdjM1cTlCQ3pNWDIyc2lhSlBiR3pteG1nQ1psQ2E3NEY0Z0V0SG9rQ0F6bDl3dkphdzc3dTh3S0xSWGRsaFlaOHBvUnFyNmJJekNjUUtEQkJkWDFxenBmaF9VWENVUmxLemMzWXEw?oc=5"
     },
     {
-     "ts": 1797693600000,
+     "ts": 1797667200000,
      "d": "12/19",
      "tag": "투자·보조금",
      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months — massive 2-million-square-foot fab is larger than America’s largest chip research complex",
@@ -3480,7 +3480,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.8765459060668945,
+  "generationtime_ms": 0.2943277359008789,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3496,40 +3496,40 @@
   },
   "daily": {
    "time": [
-    "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
    "weather_code": [
     3,
-    0,
-    0,
+    3,
     3,
     0,
-    2,
-    45
+    3,
+    51,
+    51
    ],
    "temperature_2m_max": [
-    75.1,
-    59.1,
-    64.6,
-    62.0,
-    70.0,
-    75.6,
-    73.4
+    59.5,
+    63.4,
+    60.7,
+    68.1,
+    75.2,
+    70.6,
+    73.7
    ],
    "temperature_2m_min": [
-    40.1,
-    39.2,
-    31.9,
-    41.1,
-    42.6,
-    53.1,
-    61.3
+    41.0,
+    33.8,
+    38.3,
+    41.3,
+    51.3,
+    58.1,
+    63.3
    ],
    "precipitation_sum": [
     0.0,
@@ -3537,28 +3537,28 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0
+    0.3,
+    1.4
    ],
    "wind_speed_10m_max": [
-    23.9,
-    18.3,
-    8.7,
-    11.9,
-    17.5,
-    14.2,
-    14.8
+    17.0,
+    10.5,
+    9.1,
+    15.4,
+    15.8,
+    12.1,
+    26.7
    ],
    "wind_direction_10m_dominant": [
-    230,
-    351,
-    331,
-    139,
-    191,
-    199,
-    191
+    354,
+    334,
+    141,
+    182,
+    188,
+    180,
+    163
    ]
   }
  },
- "updates_asof": "2026-12-24"
+ "updates_asof": "2026-12-27"
 }
