@@ -1,9 +1,20 @@
 {
  "version": 1,
- "at": "2026-12-29 14:11",
+ "at": "2026-12-29 20:48",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-29",
+   "text": "TSMC Confirms Texas Fab. How Taiwan’s “Plumbers and Electricians” Saved Its Arizona Project (天下雜誌)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aYVA2NU1uY01BUlQ0TkVHSmY3OFA1enRtTHEzdU9ZV0d2dkhLUGk2T1RCUGozU0JEbHhOdUM3OFA2UHRoY3BfM2NiVkl4T0t4ZlVOZ1VHalM1ejE2VURYSlBwMURQTWc?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798585029000
+  },
   {
    "company": "TSMC",
    "phase": "",
@@ -63,8 +74,8 @@
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-27",
-   "text": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date (TechRadar)",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcEhIY2xIT1lFV3o4VFlrdkQ2Y0tUYmlyZWZidnBZN3dHeDBobGpfcVZ4R0dPZXFmUmh3YUF5dWR6YU1KNjNnWmVWYTV1QzRPT2JFb2J0RmFNdEFuSW1KYjloeE1nMnRRUVpYbExtOHpDOWJlM0x6ZE9YUl80STlxZnE3aGRLa0p5OExyNUNwd0NCM3hWS3dDc1FOckdtWExZQi0yQkFRX3RBOFYtcXJXZjZ0aXd1WVdZdEFzNjhsdWp3UEdSZnd1dnNVTTdZMlJJekFLUWxIUjc5Ym9tSF8zcEFSc3ozTDByQl9oUmJQbHgxSS1m?oc=5",
+   "text": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date (Yahoo Finance)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXFaanRhNGhPZ01YU1lDSVFyQXR1dGJWOFc3Ym9jRC1MUjNKTEZJSW84dzcxenBEYTNWTlJfZHJ6UnpwWTFLczNDejA4VEJCd0MzQWY2dkxXM0VQdkJtN1ZKejBUd0tzcktHLWlBRnBnNjdPcEJ2MUhtTjlSSWFfVFdUMFVaZUxuMVNwVEZjYmEtQWZBY3BoVHF3?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
@@ -357,17 +368,6 @@
    "ts": 1797447587000
   },
   {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-16",
-   "text": "TSMC, 美텍사스에 30조원 투자해 새 공장…애리조나 이어 두 번째 (데일리안)",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVXB5ZUE2XzhxclNhclpyYjFKUS1OMU1OUXVFQTVBUG53d3JYLU1yNEtWd2E0MW1EdjZVa2xrWVYwelFfOTFCLWl3d1p0UXJ0ME1hYWtobjZhb29OUVJYOHpWTXRPZ0h4MlpSMkVFaWh4NWJEZDczVXFrV0R5U19Bd0xRM2JRc1J4ZWV6eW8wbUhsRTF2Tm9MWDJvLUg3cVhwYnQ4OE81aVhOaDRqYmFNcE1GVGtheGhhSHFHcTlCZDBSbWNOVnRWM0VNZHh1QVpzaWxGNE1ESTZuUmp5WTZBTjVBYw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1797416760000
-  },
-  {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-12-16",
@@ -546,14 +546,6 @@
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02TVdjZjlaMXZTRTVzbWRuTm0xMlpBUW5jVTBfLXhrNWZ5bGVLemh3ZXN2QVZOQ2oyeXFF?oc=5"
     },
     {
-     "ts": 1798099200000,
-     "d": "12/24",
-     "tag": "동향",
-     "title": "인텔, 일론 머스크의 250억 달러 규모 칩 제조 동맹 테라팹 합류",
-     "src": "다나와 자동차",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaDdOV1JYWVZqME8yTTlROUVMekZidkR5bGc1aTktVWZzOENRdzc1Mnk0MDJqRHc2WGE1R0x3elAxRlQ5ZnFkNVhrdmktTFNoWXVkN3R6S3VLN0kxeXJpelczcElhTlI3YjBfaG9LM0gtYkp4WG1iYmhSMnBta2FXS1F6YjByeXNFSEVQMkh5LUpRVWx0YS1EUjFQQ1VsRy1DbE5Fa1R0MDhIbjVRTU9RUFYxMTJIQjMyVEEwZFo3Yzh5VmJNTGx3Njk1a1pJX0FFN0toYTAyeFczaENjNVBEMnpYLTNzeENnZGxDLTVFNlUtSmJHNkJr?oc=5"
-    },
-    {
      "ts": 1798030465000,
      "d": "12/23",
      "tag": "투자·보조금",
@@ -584,6 +576,14 @@
      "title": "스페이스X 자체 AI칩, 테라팹 아닌 TSMC서 생산 추진",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5"
+    },
+    {
+     "ts": 1797394177000,
+     "d": "12/16",
+     "tag": "동향",
+     "title": "Terafab Texas tax incentives: what each figure means",
+     "src": "NeoTeo",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
     }
    ],
    "rf": [
@@ -606,8 +606,8 @@
    ],
    "ti": [
     {
-     "ts": 1798404377000,
-     "d": "12/27",
+     "ts": 1798272000000,
+     "d": "12/26",
      "tag": "동향",
      "title": "John Robinson Obituary (1943 - 2026) - Sherman, TX - The Herald Democrat",
      "src": "Legacy | Obituary",
@@ -3472,15 +3472,15 @@
   ]
  },
  "fx": {
-  "v": 1338.595884,
-  "at": "2026-12-29 09:02 (KST) 갱신분",
+  "v": 1331.341749,
+  "at": "2026-12-30 09:02 (KST) 갱신분",
   "src": "ExchangeRate-API (open.er-api.com) · 자동 수집",
   "url": "https://www.exchangerate-api.com/docs/free"
  },
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.9766817092895508,
+  "generationtime_ms": 0.47028064727783203,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3511,52 +3511,52 @@
     51,
     3,
     55,
-    3
+    1
    ],
    "temperature_2m_max": [
-    58.4,
-    65.0,
-    72.5,
-    71.6,
-    77.0,
-    72.1,
-    75.4
+    57.9,
+    64.9,
+    71.0,
+    71.1,
+    77.9,
+    76.7,
+    77.5
    ],
    "temperature_2m_min": [
     32.6,
-    38.5,
-    44.7,
-    59.8,
-    60.5,
-    57.7,
-    55.5
+    38.9,
+    44.5,
+    59.4,
+    58.4,
+    58.9,
+    53.5
    ],
    "precipitation_sum": [
     0.0,
     0.0,
     0.0,
-    0.2,
+    0.4,
     0.0,
-    3.7,
+    3.0,
     0.0
    ],
    "wind_speed_10m_max": [
     6.6,
-    9.4,
-    16.2,
-    15.6,
-    21.8,
-    19.1,
-    9.3
+    9.2,
+    14.4,
+    14.8,
+    23.0,
+    16.9,
+    12.5
    ],
    "wind_direction_10m_dominant": [
-    20,
-    163,
-    185,
-    193,
-    173,
-    193,
-    242
+    336,
+    148,
+    186,
+    183,
+    172,
+    210,
+    226
    ]
   }
  },
