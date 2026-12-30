@@ -1,9 +1,31 @@
 {
  "version": 1,
- "at": "2026-12-29 20:48",
+ "at": "2026-12-30 17:18",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-30",
+   "text": "Elon Musk’s Terafab in Texas could become the world’s largest building project (Beinsure)",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2RJX1g1RkNReDRRbm00aGJrZEdtRU5fdDJLU1BzNGQ3N3pyZkxQV1A3bVhvci1mR1RBNFlpZUJqaWZCdE9VZldBazVhbGcwMkl2azVJVURoa3BJR2F4enBkRjY4SlptTFZfRktvelZnQnhHVXZLTGxOUkZKd1ZjSU9kTnl3NWdCa0JYZnJadkJzMlV5Q2FZdGo1a2JwbVM1NXIzbWVn?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798636135000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-29",
+   "text": "Terafab Texas Chip Plant: 100 Million Sq Ft, £43 Billion First Phase (www.mcgoo.com.au)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZlk0X3FaamV6NjV1QllyQTM3WXVvd3dmdnVzMk92bE1FanVaT2VzbUFkWEtBazhOanNaU0FoN1o5UGI1Z2FqUC0tM2MxWVRYQ3hzT1B6OElvbzUwVVRaOGNVSzlUNzVSUDVuZW4tbTJERVdqbXd4YXZ2eW90TXNzX1dFVVJXM3MteUxxWkRhN2YzbnF0Ync?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798599528000
+  },
   {
    "company": "TSMC",
    "phase": "",
@@ -52,6 +74,17 @@
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Phase 1",
    "date": "2026-12-28",
+   "text": "머스크의 다음 승부수 '테라팹' 자동차 넘어 반도체 산업 정조준 (다나와 자동차)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRnRYWnZvOFJ2dmt0LU9CTjgtNV9lcjBpNEdoaWhES0ppU2JXNDE0WlpObXlIMTVuc1FoUVBJdHFvc2RBWEJGUU5KY1drODJUVk1MNzdIQUF3UUZf?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798509732000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2026-12-28",
    "text": "테슬라 테라팹 80억 달러 일정, 2027년 AI5 양산·텍사스 공장 타임라인 : 네이버 블로그 (Howl.Link)",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02TVdjZjlaMXZTRTVzbWRuTm0xMlpBUW5jVTBfLXhrNWZ5bGVLemh3ZXN2QVZOQ2oyeXFF?oc=5",
    "changed": false,
@@ -74,8 +107,8 @@
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-27",
-   "text": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date (Yahoo Finance)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXFaanRhNGhPZ01YU1lDSVFyQXR1dGJWOFc3Ym9jRC1MUjNKTEZJSW84dzcxenBEYTNWTlJfZHJ6UnpwWTFLczNDejA4VEJCd0MzQWY2dkxXM0VQdkJtN1ZKejBUd0tzcktHLWlBRnBnNjdPcEJ2MUhtTjlSSWFfVFdUMFVaZUxuMVNwVEZjYmEtQWZBY3BoVHF3?oc=5",
+   "text": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date (TechRadar)",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcEhIY2xIT1lFV3o4VFlrdkQ2Y0tUYmlyZWZidnBZN3dHeDBobGpfcVZ4R0dPZXFmUmh3YUF5dWR6YU1KNjNnWmVWYTV1QzRPT2JFb2J0RmFNdEFuSW1KYjloeE1nMnRRUVpYbExtOHpDOWJlM0x6ZE9YUl80STlxZnE3aGRLa0p5OExyNUNwd0NCM3hWS3dDc1FOckdtWExZQi0yQkFRX3RBOFYtcXJXZjZ0aXd1WVdZdEFzNjhsdWp3UEdSZnd1dnNVTTdZMlJJekFLUWxIUjc5Ym9tSF8zcEFSc3ozTDByQl9oUmJQbHgxSS1m?oc=5",
    "changed": false,
    "auto": true,
    "tag": "투자·보조금",
@@ -91,17 +124,6 @@
    "auto": true,
    "tag": "장비 반입",
    "ts": 1798287208000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-26",
-   "text": "Elon Musk is planning a $119 BILLION semiconductor mega-factory that could transform AI, robotics, Tesla, and space technology. But can he actually pull it off?💥#ElonMusk #Terafab #ArtificialIntelligence #FutureTechnology #SpaceX #reaction (NewsBreak: Local News & Alerts)",
-   "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPNWNwYjFjWWdzdGQyNTQzak45TXJMYTU5bmIwSTFURjNvd3lSaWY1RG5fUGhJdE5vcmxtLUxPUXdEa1B6Q3ljY1B1bllxQm96VUE1M2QzTVNLTXNZVUUtMXhwQ09GM1IyOTBGSnVFcF9XYWw4TmVkdEZCLS1Pc3c2aTdaV2JsRVZGVVlFMkRkVkdncUVDT1ZldEh0QUJJOEFNZjhZcFk0VlVvb1pnamVweE1fN25WdEtfSF9DSVF6LTZlSE04ZTA5TW5oR2ZBOUwzdlJNbXk1OUN1bVdwV3JjWDVwcGFKT0ZPa0NERUFUYjliZktaY2pYZWhLSExzS1NwNWNhRUg3QlV0empqQ3JsUHQ3VjROSTlMV0JqVkRzTFVOY0pIRkI4Q0tKLTBoTzhrb2hjNmxhVGxnTVlkRmcxazhWbDdKU0VnZDJkcXRPSnhfZ1hjUDhrTHhrQUxhejlWcEQydlVsWEJFb2c4bmN6UUdZLTZNT2xtMlZHOGZkUEpjNUdIMTBGS1M4cloxS0JLc2NMN1VCVk5FQUE?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1798274285000
   },
   {
    "company": "마이크론",
@@ -181,17 +203,6 @@
    "ts": 1798114843000
   },
   {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-24",
-   "text": "인텔, 일론 머스크의 250억 달러 규모 칩 제조 동맹 테라팹 합류 (다나와 자동차)",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaDdOV1JYWVZqME8yTTlROUVMekZidkR5bGc1aTktVWZzOENRdzc1Mnk0MDJqRHc2WGE1R0x3elAxRlQ5ZnFkNVhrdmktTFNoWXVkN3R6S3VLN0kxeXJpelczcElhTlI3YjBfaG9LM0gtYkp4WG1iYmhSMnBta2FXS1F6YjByeXNFSEVQMkh5LUpRVWx0YS1EUjFQQ1VsRy1DbE5Fa1R0MDhIbjVRTU9RUFYxMTJIQjMyVEEwZFo3Yzh5VmJNTGx3Njk1a1pJX0FFN0toYTAyeFczaENjNVBEMnpYLTNzeENnZGxDLTVFNlUtSmJHNkJr?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1798099200000
-  },
-  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-23",
@@ -223,17 +234,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1798047338000
-  },
-  {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-23",
-   "text": "Tesla & SpaceX Terafab: $16.8B–$25B Texas AI Chip Foundry, Intel Backup Plan & TSLA Stock Impact (theoptimist.news)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "투자·보조금",
-   "ts": 1798030465000
   },
   {
    "company": "TSMC",
@@ -534,9 +534,25 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-29",
+  "asof": "2026-12-30",
   "items": {
    "tf": [
+    {
+     "ts": 1798658168000,
+     "d": "12/30",
+     "tag": "동향",
+     "title": "Elon Musk has started building what is set to become the largest building in human history—and the construction site is already visible from space 😯\n\nBack in March 2026, Elon Musk unveiled plans for a vast microchip manufacturing plant called Terafab.\n\nNow, around nine months later, satellite images from the Earth observation mission Sentinel-2 show the site in Texas has expanded from 26 acres in July to 851 acres as of December 16.\n\nOnce finished, the facility is expected to cover 100 million square feet (9.3 million m2).\n\nThat is more than three times the size of the City of London, and almost twice the size of central Manchester inside the inner ring road 🤯\n\nMusk's firms worked out that even if Tesla and SpaceX bought up every available chip from manufacturers like TSMC and Samsung, they would still fall woefully short of what they need.\n\nDuring an X livestream, Musk said current worldwide AI computing capacity is only around 2% of what his businesses will eventually need.\n\nInitial",
+     "src": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHc2bGZweUlPZ0tiVkJCeVNtdW9Rdm1sR0xidkhHRktSaUIwNnlFYnkxa2tpU0k5U0FKZ21FN3BLUWNTdl9leDk3WDVJQ21EUmVsbVZMS19Xb1RXS2hJSTZXdzVWdEdkcVA4QjZLaUFkYm92bnAxb25tRWN6NHU2WHRsWmhwMC15QXlGSlYybXhQa0RKU2w3VTRIRWZ0Q0hTWlgtZXBvM1RNUEVXR0RzZk5vc1NsNTdKR0puT2pvVVcyOEY1SGI0UUJfRFYxeTc3V1JWU2NacDBaRDIwYWlWV2huNWFQbFk?oc=5"
+    },
+    {
+     "ts": 1798509732000,
+     "d": "12/29",
+     "tag": "동향",
+     "title": "머스크의 다음 승부수 '테라팹' 자동차 넘어 반도체 산업 정조준",
+     "src": "다나와 자동차",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRnRYWnZvOFJ2dmt0LU9CTjgtNV9lcjBpNEdoaWhES0ppU2JXNDE0WlpObXlIMTVuc1FoUVBJdHFvc2RBWEJGUU5KY1drODJUVk1MNzdIQUF3UUZf?oc=5"
+    },
     {
      "ts": 1798496998000,
      "d": "12/28",
@@ -554,14 +570,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5"
     },
     {
-     "ts": 1798023295000,
-     "d": "12/23",
-     "tag": "가동·양산",
-     "title": "머스크, 엔비디아 구매 수주 중단 보도…테라팹 양산 목표",
-     "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zdXZsN3FXTXRnQ2lyMTdTRTdoblRlTWs3bjVCeWJ6S2Z1VTFQNnduX193YlZjOXFVWFUxdTRQWGtPUWJnV25aYkF3VlZSVDJ6bkItZkl6V0HSAV5BVV95cUxQTFA1ZlZwbmdhUnk4ZW1Dc3NCTkNMN2FTaTRLS3cybW9SM09vcHFBRkY4ZlpkejVoQ1ZOVUR3VGtiSWRhcHc1ZjJyZ3kzWFptTWtmRHdNY3ZmcVBmTnJ3?oc=5"
-    },
-    {
      "ts": 1797737259000,
      "d": "12/20",
      "tag": "투자·보조금",
@@ -576,14 +584,6 @@
      "title": "스페이스X 자체 AI칩, 테라팹 아닌 TSMC서 생산 추진",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5"
-    },
-    {
-     "ts": 1797394177000,
-     "d": "12/16",
-     "tag": "동향",
-     "title": "Terafab Texas tax incentives: what each figure means",
-     "src": "NeoTeo",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTRqWkZjSkhteDlnUlFWZExGU012SHlfSUJ4bS1BaVBCMkZPdExKOTZ1Z19qNlI2RkdVT1RnSkplYk1tazlxN29CNjVObWhPN2F5RG9ZWUw2QzlrVXF0dXBFQjNzRFBCVEZEeGt1U1FraWZsSjdyMnFBRWZHdHh5TG9R?oc=5"
     }
    ],
    "rf": [
@@ -606,8 +606,8 @@
    ],
    "ti": [
     {
-     "ts": 1798272000000,
-     "d": "12/26",
+     "ts": 1798404377000,
+     "d": "12/27",
      "tag": "동향",
      "title": "John Robinson Obituary (1943 - 2026) - Sherman, TX - The Herald Democrat",
      "src": "Legacy | Obituary",
@@ -3480,7 +3480,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.47028064727783203,
+  "generationtime_ms": 0.48744678497314453,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3496,69 +3496,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
    ],
    "weather_code": [
-    3,
     3,
     45,
     51,
     3,
-    55,
-    1
+    80,
+    3,
+    3
    ],
    "temperature_2m_max": [
-    57.9,
-    64.9,
-    71.0,
-    71.1,
-    77.9,
-    76.7,
-    77.5
+    65.9,
+    68.6,
+    71.8,
+    75.4,
+    67.4,
+    75.0,
+    70.7
    ],
    "temperature_2m_min": [
-    32.6,
-    38.9,
-    44.5,
-    59.4,
-    58.4,
-    58.9,
-    53.5
+    36.4,
+    45.2,
+    52.7,
+    59.6,
+    54.7,
+    52.3,
+    54.0
    ],
    "precipitation_sum": [
     0.0,
     0.0,
+    0.1,
     0.0,
-    0.4,
+    7.2,
     0.0,
-    3.0,
     0.0
    ],
    "wind_speed_10m_max": [
-    6.6,
     9.2,
-    14.4,
-    14.8,
-    23.0,
-    16.9,
-    12.5
+    12.9,
+    15.5,
+    23.1,
+    16.2,
+    12.4,
+    8.7
    ],
    "wind_direction_10m_dominant": [
-    336,
-    148,
-    186,
-    183,
-    172,
-    210,
-    226
+    163,
+    188,
+    189,
+    166,
+    197,
+    251,
+    14
    ]
   }
  },
- "updates_asof": "2026-12-29"
+ "updates_asof": "2026-12-30"
 }
