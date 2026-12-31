@@ -1,6 +1,6 @@
 {
  "version": 1,
- "at": "2026-12-30 20:50",
+ "at": "2026-12-31 13:59",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
@@ -346,17 +346,6 @@
    "ts": 1797469837000
   },
   {
-   "company": "인텔",
-   "phase": "Fab 62",
-   "date": "2026-12-16",
-   "text": "Intel Selects Bechtel to Complete Fab 62 Semiconductor Facility in Arizona (citybiz)",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTNveF9nUjdKcXhEUFNPTG1LeGt3WVJWY21Bc252ODExWGZIdmU1YTExZFNJYU5BVWFhSXBBbV9uU3p3eEpOYVhmLVItMVo1QlpzSFk1ZHNaaGdFTWZVZk12c3VLMmttTGZJeDZPX2tSNjVIT1lmOWpiNHlXUU9mblRuLXpBNlZ3M2h1dk43cU9wcmh5QW43WVZzS3E5UEtydWMtZldlREQ0T3pMdEtpVkVtaw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797456175000
-  },
-  {
    "company": "TSMC",
    "phase": "",
    "date": "2026-12-16",
@@ -393,6 +382,17 @@
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-16",
+   "text": "Intel Selects Bechtel to Complete Fab 62 Semiconductor Facility in Arizona (citybiz)",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTNveF9nUjdKcXhEUFNPTG1LeGt3WVJWY21Bc252ODExWGZIdmU1YTExZFNJYU5BVWFhSXBBbV9uU3p3eEpOYVhmLVItMVo1QlpzSFk1ZHNaaGdFTWZVZk12c3VLMmttTGZJeDZPX2tSNjVIT1lmOWpiNHlXUU9mblRuLXpBNlZ3M2h1dk43cU9wcmh5QW43WVZzS3E5UEtydWMtZldlREQ0T3pMdEtpVkVtaw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1797408000000
+  },
+  {
+   "company": "인텔",
+   "phase": "Fab 62",
+   "date": "2026-12-16",
    "text": "Intel Selects Bechtel to Complete Arizona Fab 62 Construction (Securities.io)",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGY3N01iTTBFUkdGSHFjXzlPeFNUYS1TNVdtT25ETGFJU2hwTEpMdTVpRW5OaTBPb0JMY2pzT29KakZIQnJtbGkxajRDczQ1b05vdmJwNnBxUk51UnhjVEZOSXdZd1kyUWNPZy02SnluZ1RwZ2tnWUl3NDdMZXBSdmpuNkEwY3lhODhOcHRSVHhNZw?oc=5",
    "changed": false,
@@ -404,8 +404,8 @@
    "company": "인텔",
    "phase": "Fab 62",
    "date": "2026-12-16",
-   "text": "Bechtel to complete Intel’s Fab 62 chipmaking facility in Arizona (Crypto Briefing)",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rUU9MX2tRUDNOSFZUZUo2Sk1kT1N2QU1LNXNVMWNwZ045M3RLVk1aNWQtYWMyN203SlV1U1RmNE13N2RLWEtmaDlycnJwa29ibmktLTZyMzQyekUwX01DUTRpNDNSSXRMWDBtQWF6QmxzQlU?oc=5",
+   "text": "Intel selects Bechtel as EPC partner to complete Fab 62 in Arizona (scanx.trade)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHFGY2ktQUpNa2pycnNrc19jWmxQNUh4MHZvOVVGdDZyVjI1bmdsSE1GaWtJN0NwZ3MwZlJNOWFtZFVwQUdZR1lBZHRQTkZvMlBDS3JtdkgydkpZSGU1bWZ4LTk3MGhzMDFiZDVqVHVYTVRnRU5DVGdaTUFwaTRPVE1OeENhcEIwbE5LX3o5QVVIOE1SYTE0TGRkMlR1YkU0d1AwNFJXWWJMc1RSM21VX0tJNGY?oc=5",
    "changed": false,
    "auto": true,
    "tag": "동향",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-30",
+  "asof": "2026-12-31",
   "items": {
    "tf": [
     {
@@ -554,14 +554,6 @@
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02TVdjZjlaMXZTRTVzbWRuTm0xMlpBUW5jVTBfLXhrNWZ5bGVLemh3ZXN2QVZOQ2oyeXFF?oc=5"
     },
     {
-     "ts": 1798030465000,
-     "d": "12/23",
-     "tag": "투자·보조금",
-     "title": "Tesla & SpaceX Terafab: $16.8B–$25B Texas AI Chip Foundry, Intel Backup Plan & TSLA Stock Impact",
-     "src": "theoptimist.news",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5"
-    },
-    {
      "ts": 1797737259000,
      "d": "12/20",
      "tag": "투자·보조금",
@@ -576,6 +568,14 @@
      "title": "스페이스X 자체 AI칩, 테라팹 아닌 TSMC서 생산 추진",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd05KTy03M1JnSkVxSTY2QmlWS2xLOG1kNU1NMVFmUlloOHhvRXp2eTVwQjJMVi1mZzVlSFNRd2tWNmx1MjNKY0d4TUNlUnlPakc4WjgzcGltY3dHSXg4QWE4anZmY3U0bjBHZkdjaXR5WlIxajlQMVFmU3RGcllVUmFR?oc=5"
+    },
+    {
+     "ts": 1797408000000,
+     "d": "12/16",
+     "tag": "동향",
+     "title": "Satellite images reveal Terafab development amid new Gibbons Creek transmission station plans",
+     "src": "KBTX News 3",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMVExWE1WckRuRmo5ZUp4M0oxWkU1V0tWbkc1N1NySVI4U0dCMFRVT0ZRMnRmNnI1cndFdTRKaVVBSTh5WGhzaWk1ZmtpN1BkVG0zVkhYXzIxNkl6eEZNSFdwN3k5MHVFUlZOcHljRms5OWJBeF80bVRPb2tyS2RaVm9YVlVIemN4Wkg5SUhtLXRhY2ZJTDRNTnJad3dzZG9qbHZNbFIzWFRWNVpUNVphLUtmZ01QMjAzQkpnak8tM2x0dUU4Q3hBUktn0gHeAUFVX3lxTE9xcGFxbmNRRnByN3cyODczQm9MZ3VzU3NFVHg3Q3VETXpiQ2pRODJRUUV1TURtUGJxZW5OdzJ5S2wtSUdfRnM5bEhWeTAyekZJZHhhT2tYZzRUbllHY0hPWGVqM0RDWm5nZjRfYmtVcDktWllXNEEyclctUG1wemZwdlY1ZC1LdE56QXJJNXhQMTIxUnk4TGJydXZWcVltMHF3R2ZCLXVERC1MM2V5SVMxbmZSbUJJLW40cUtaY2o0UDZOR1V5c0VuSE52THVrekxXTVhtbU1pSTFjSGo1UQ?oc=5"
     },
     {
      "ts": 1797408000000,
@@ -606,8 +606,8 @@
    ],
    "ti": [
     {
-     "ts": 1798404377000,
-     "d": "12/27",
+     "ts": 1798712778000,
+     "d": "12/31",
      "tag": "동향",
      "title": "John Robinson Obituary (1943 - 2026) - Sherman, TX - The Herald Democrat",
      "src": "Legacy | Obituary",
@@ -3488,7 +3488,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.530242919921875,
+  "generationtime_ms": 0.48661231994628906,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -3504,67 +3504,67 @@
   },
   "daily": {
    "time": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
-    "2027-01-05"
+    "2027-01-05",
+    "2027-01-06"
    ],
    "weather_code": [
-    3,
     45,
-    51,
-    51,
+    45,
+    3,
     81,
     3,
-    51
+    3,
+    3
    ],
    "temperature_2m_max": [
-    66.7,
-    68.5,
-    73.4,
-    74.4,
-    74.8,
-    74.6,
-    69.3
+    67.4,
+    72.4,
+    72.4,
+    66.6,
+    74.2,
+    74.7,
+    68.6
    ],
    "temperature_2m_min": [
-    36.4,
-    44.0,
-    51.6,
-    59.9,
-    55.9,
-    54.1,
-    52.7
+    49.0,
+    53.6,
+    64.2,
+    54.4,
+    52.1,
+    55.1,
+    57.4
    ],
    "precipitation_sum": [
     0.0,
     0.0,
-    0.4,
-    0.2,
-    6.3,
     0.0,
-    0.3
+    14.8,
+    0.0,
+    0.0,
+    0.0
    ],
    "wind_speed_10m_max": [
-    9.2,
-    15.8,
-    13.8,
-    23.3,
-    14.5,
-    9.8,
-    12.8
+    16.0,
+    14.8,
+    20.1,
+    16.6,
+    11.4,
+    9.6,
+    10.0
    ],
    "wind_direction_10m_dominant": [
+    195,
+    200,
+    169,
+    178,
+    250,
     164,
-    194,
-    190,
-    166,
-    199,
-    227,
-    336
+    60
    ]
   }
  },
