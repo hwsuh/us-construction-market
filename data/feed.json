@@ -1,9 +1,42 @@
 {
  "version": 1,
- "at": "2026-12-31 20:54",
+ "at": "2027-01-01 14:06",
  "tz": "America/Chicago",
  "errs": [],
  "updates": [
+  {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2027-01-01",
+   "text": "TSMC continues its historic $265 billion investment, breaking ground on its fifth fab, unveiling South Campus in Phoenix (AZ Big Media)",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3lCNW43RnZJRGlab1d1RGlHMTNjbmd5c1MxeW5hcW9VWWxnQUZrQkdzaUo3MXRHV3lrdm5lOXhoSGZaZ0FwZWlwdVRYYmRvUTI2emJNTVVfbTNXbXY5WE9YdzktVHpndWxleHFkWnJSQTBNbktpNW82dzNBcUZLSUI0NEVrWk5zVDA1NS1DamJHSW1jbmNmbFljeDlGM1Q4bGcyVUNSS3RzWTlZVkI2dU9qNXJZSG12Y1FaLUNxQ0VHQnRHZjNhRWN2MElWXzlFbWFkQmJKTzBkT1dvZ2pkM1lVb1Q?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1798815790000
+  },
+  {
+   "company": "테라팹 (Tesla·SpaceX·Intel)",
+   "phase": "Phase 1",
+   "date": "2027-01-01",
+   "text": "Key facts: Tesla ends SpaceX talks; invests in Terafab with SpaceX; delivers first Cybercab (TradingView)",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNEhUcGVIYkE1ckg4YlFtVnhjbmtSSFM2XzY1bVFsNlFpSzdmMU9uU0YzOWxwSURYc01zSGxHXzlzS3U5b2lmclAwRWVNQ0R4UlE4dm1EWVdwVDl5YVJxZm8xOUFQVHBsMWRua0VjNUpvZ0dBQUtsdVVpYWF4cVM2SHk2RnV6azZvNVFyTXhmX0VFWXNYU2lud2JmbG1FLVpQY0s1S1hOd3R2LVNtWnplZ0RVQXVfR3NnR2YydzdRQXlzTlVFNjg1eTdVSEZndVFjem9HREtWMllBUEZma3JMOFM0dXM?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "투자·보조금",
+   "ts": 1798790400000
+  },
+  {
+   "company": "삼성전자",
+   "phase": "",
+   "date": "2026-12-31",
+   "text": "삼성전자, 美 테일러 2나노 양산 채비…승부처는 수율 (솔루션뉴스)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QdWRLb3c3YnFqUHhMSHdyZV94X1RQN1FYajBqOVVXRHk0SXN4dGw1bmtubS1Fb2JpRklrM2s1U0pQNWFoTW4yaDlHeEJOd25HeEdMako2WlFnczVjM1I0S1RYd1ZZUnBUbXFB?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "가동·양산",
+   "ts": 1798781504000
+  },
   {
    "company": "테라팹 (Tesla·SpaceX·Intel)",
    "phase": "Phase 1",
@@ -104,17 +137,6 @@
    "ts": 1798496998000
   },
   {
-   "company": "테라팹 (Tesla·SpaceX·Intel)",
-   "phase": "Phase 1",
-   "date": "2026-12-27",
-   "text": "Semiconductors 2027: Who Leads and Where Terafab Fits (Live Trading News)",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT084UG9xTXU4M3JIbjZxWm9mNXVNN3dsN3Z4LUFOMGlCWlQ0WFNwUmVxN0ZOaS0xYXY4RUNUN2RMNjZEUG1Rd1Z6THQ5U0tqNHlGUHh6QzJJMnJwYUJ6QUItMlRqUy1MOE5PNEJTSDU0Zm1JNW90WWhOTV9ObC1XQjhWelBJQVlHSkluQQ?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1798424307000
-  },
-  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-27",
@@ -124,6 +146,17 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1798376400000
+  },
+  {
+   "company": "글로벌파운드리",
+   "phase": "Fab 8",
+   "date": "2026-12-26",
+   "text": "GlobalFoundries breaks ground on Malta expansion (The Daily Gazette)",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXUyTy1LT1NBVjJoTmkzVjFtUHVGWFNqM3BWOFJRd21iNW9RdjdIdV9HcEwxSWFfUy1xc1hoRnJaN1FrdFEyLXRNZDFPQ2hNM0FTOURrUldSVlg1M0RCVGJTN0ZiY2dtMENmS2pZc3AtX2hCUVM2WGlsbEZMWndZNTdVajFONWYtUXI4bUVyQkJIbjN1NVM4eVllVkpqY1g2THBSYWJPdTJRV05PdHRTZ0FPOUVRUkhYY1I2elduUQ?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "착공",
+   "ts": 1798272000000
   },
   {
    "company": "마이크론",
@@ -203,6 +236,17 @@
    "ts": 1798114843000
   },
   {
+   "company": "TSMC",
+   "phase": "",
+   "date": "2026-12-24",
+   "text": "[차이나 브리프] TSMC, 12월 4일 애리조나 공장 증설 기념식 (디일렉)",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwRmhYWG9DMHZhYnppT2I4czk5UlhDcU8ydDlNQnhsSFhQTUZEUWg1UkZOZFRHaTVoYzB4SlpqeWZ3MUFHNkV3TlQ4RFgxVVZhbUhNbnhfQUpLRFVOaU5XQVZiTzZEdw?oc=5",
+   "changed": false,
+   "auto": true,
+   "tag": "동향",
+   "ts": 1798099200000
+  },
+  {
    "company": "삼성전자",
    "phase": "",
    "date": "2026-12-23",
@@ -212,17 +256,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1798080060000
-  },
-  {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-23",
-   "text": "[차이나 브리프] TSMC, 12월 4일 애리조나 공장 증설 기념식 (디일렉)",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwRmhYWG9DMHZhYnppT2I4czk5UlhDcU8ydDlNQnhsSFhQTUZEUWg1UkZOZFRHaTVoYzB4SlpqeWZ3MUFHNkV3TlQ4RFgxVVZhbUhNbnhfQUpLRFVOaU5XQVZiTzZEdw?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1798067141000
   },
   {
    "company": "마이크론",
@@ -244,7 +277,7 @@
    "changed": false,
    "auto": true,
    "tag": "동향",
-   "ts": 1798019821000
+   "ts": 1798012800000
   },
   {
    "company": "삼성전자",
@@ -256,17 +289,6 @@
    "auto": true,
    "tag": "투자·보조금",
    "ts": 1798012800000
-  },
-  {
-   "company": "삼성전자",
-   "phase": "",
-   "date": "2026-12-22",
-   "text": "삼성전자, 美 테일러 일대 자산평가액 '껑충'…애플·델 합산액 3배 (www.ebn.co.kr)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3d05mbmxMbU9pQ2Q3WTNtenRRMWhYWFc1al9ad0xEY2h5M1hEbkRINE9LWnlqYmwtMUVvaHhIQ3ZSTXJ2WkNpdUxxdFNPNTRJcjlCS3kyaGZoY0dwUDVIT0hyQVY5Rnly?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1798003807000
   },
   {
    "company": "마이크론",
@@ -346,17 +368,6 @@
    "ts": 1797469837000
   },
   {
-   "company": "TSMC",
-   "phase": "",
-   "date": "2026-12-16",
-   "text": "News | Advanced chipmaker TSMC picks Texas for first major US expansion outside of Arizona (CoStar)",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0ZkdGYxNFlaWkc4NEZQWU9DOVBVNmtaTmNTSUUwc3ItQXlkTzJpWjhXOEFyYXFmeE5mc2dKM2Z0ajRUVnVCZ3NaeEtTWjdHaDEyUFRtN3pXMWZhMUdiaVJzYWZVdmhjdHZhNlJDSTBucGs0dy0zNG1FSVhwRk5VM0hfQVN6XzBFbXNFYWp4dHZNVmlyQnBsWUJiLVZFdUZjT1ZuS0ZlcFV6RjR6S1ExR1ZiMDc1Y2l2S1FxcnZGeGRTU0k?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "동향",
-   "ts": 1797447587000
-  },
-  {
    "company": "글로벌파운드리",
    "phase": "Fab 8",
    "date": "2026-12-16",
@@ -410,17 +421,6 @@
    "auto": true,
    "tag": "동향",
    "ts": 1797408000000
-  },
-  {
-   "company": "글로벌파운드리",
-   "phase": "Fab 8",
-   "date": "2026-12-14",
-   "text": "GlobalFoundries Finalizes Fab 8.2 Construction and Operation Deals at Malta, NY Site (Kalkine Media)",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2ZiWTZpS0JCY0w3d041bFFPZ3JlRGxWV1p3Ukdad0x1MmIwX210c3l0ZlJUcVg1c0o3d3hKYVNkcXlUWGZEOXVUV0dEeURXY2ExVGdPUGd1d1BQcmw0ZzF3bklJOWlrUU4ycUpGc1dRd2NvMExYcklYZlBOUGNjV05vVFUtTm1pTHlmZlhWcjcxZmU0QUE1bThvamlLd2dIbU9EdVBIMkJZMzRZMHlTY0NyVzAzdnpQRnpRVHp1MGw3QU9kLVV1Vg?oc=5",
-   "changed": false,
-   "auto": true,
-   "tag": "가동·양산",
-   "ts": 1797285960000
   },
   {
    "company": "SK하이닉스",
@@ -534,7 +534,7 @@
   }
  ],
  "tx_news": {
-  "asof": "2026-12-31",
+  "asof": "2027-01-01",
   "items": {
    "tf": [
     {
@@ -554,12 +554,12 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRnRYWnZvOFJ2dmt0LU9CTjgtNV9lcjBpNEdoaWhES0ppU2JXNDE0WlpObXlIMTVuc1FoUVBJdHFvc2RBWEJGUU5KY1drODJUVk1MNzdIQUF3UUZf?oc=5"
     },
     {
-     "ts": 1798496998000,
-     "d": "12/28",
-     "tag": "가동·양산",
-     "title": "테슬라 테라팹 80억 달러 일정, 2027년 AI5 양산·텍사스 공장 타임라인 : 네이버 블로그",
-     "src": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02TVdjZjlaMXZTRTVzbWRuTm0xMlpBUW5jVTBfLXhrNWZ5bGVLemh3ZXN2QVZOQ2oyeXFF?oc=5"
+     "ts": 1798012800000,
+     "d": "12/23",
+     "tag": "투자·보조금",
+     "title": "Tesla & SpaceX Terafab: $16.8B–$25B Texas AI Chip Foundry, Intel Backup Plan & TSLA Stock Impact",
+     "src": "theoptimist.news",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PYXBuTHcycG9lWXlGOGpkbG1hRXZZSlBCWWdvRkd3bU80NU1OOGZ3Y2w3VjdJcFFaY1dEbUlmYzltbG9pdXE3eEUteVkwYmhoaGMzZWhUUHNwcF82RXdJd1BjcFIwTDIt?oc=5"
     },
     {
      "ts": 1797737259000,
@@ -606,12 +606,12 @@
    ],
    "ti": [
     {
-     "ts": 1798712778000,
-     "d": "12/31",
+     "ts": 1798574982000,
+     "d": "12/29",
      "tag": "동향",
-     "title": "John Robinson Obituary (1943 - 2026) - Sherman, TX - The Herald Democrat",
+     "title": "Dr. John Thomas Robinson Obituary (2026) - Sherman, TX - Dannel Funeral Home",
      "src": "Legacy | Obituary",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEdjT3c2TFRLbkltUEFLTkxwNjVzcTJoMVNla1NESGlGWG5JeHliNDRPRWZwOHhFUlhpVGs4NDNIZkY5eXE4R29MRHduemFkbE5Pb3BtdkpBZ0YtUHBCc0lsZUtfdXYwU1pUeFptNUduSC1wOGtIb1hwcGVOMElUckYyYUxqZnV3WVNBY3MybFFySWw3SVE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRkNwTXd2d0FZejV5Y1FzeGNYN2ctaW5iRjJFYlVTQ1hOMVdybzRia2JfaTdkRVJsalVIaFhhRXEybFJQWlBXZi01X19VNTJJcG5nOFVKVzRfUUVaeUt3Uk5BV2RoNmJoYVFZSVJZUWJRN3FleFFNNHRMUllRWlJHOUxB?oc=5"
     },
     {
      "ts": 1797494400000,
@@ -2768,7 +2768,7 @@
  "om": {
   "latitude": 30.563335,
   "longitude": -97.412865,
-  "generationtime_ms": 0.44476985931396484,
+  "generationtime_ms": 0.44214725494384766,
   "utc_offset_seconds": -21600,
   "timezone": "America/Chicago",
   "timezone_abbreviation": "GMT-6",
@@ -2784,69 +2784,69 @@
   },
   "daily": {
    "time": [
-    "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
     "2027-01-05",
-    "2027-01-06"
+    "2027-01-06",
+    "2027-01-07"
    ],
    "weather_code": [
-    45,
-    45,
     3,
-    81,
+    3,
+    61,
+    3,
     3,
     51,
-    80
+    3
    ],
    "temperature_2m_max": [
-    71.5,
-    72.2,
-    74.9,
-    66.7,
-    74.8,
-    74.7,
-    69.8
+    76.5,
+    74.6,
+    72.0,
+    74.5,
+    75.4,
+    75.4,
+    78.3
    ],
    "temperature_2m_min": [
-    49.0,
-    59.5,
-    64.1,
-    55.3,
-    50.9,
-    54.3,
-    58.0
+    61.0,
+    62.6,
+    56.2,
+    51.0,
+    55.2,
+    60.7,
+    59.5
    ],
    "precipitation_sum": [
     0.0,
     0.0,
+    6.03,
     0.0,
-    12.7,
     0.0,
-    0.6,
-    9.9
+    0.9,
+    0.0
    ],
    "wind_speed_10m_max": [
-    15.8,
-    15.3,
-    21.1,
-    18.3,
-    11.4,
-    8.7,
-    7.5
+    16.7,
+    20.8,
+    16.1,
+    10.6,
+    8.1,
+    7.4,
+    11.2
    ],
    "wind_direction_10m_dominant": [
-    192,
-    202,
+    199,
     174,
-    187,
-    223,
-    158,
-    12
+    194,
+    220,
+    168,
+    154,
+    175
    ]
   }
  },
- "updates_asof": "2026-12-30"
+ "updates_asof": "2027-01-01"
 }
